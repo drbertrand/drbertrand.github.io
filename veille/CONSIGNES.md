@@ -73,7 +73,8 @@ La page `veille/index.html` affiche les fichiers de `veille/data/` ; il n'y a ri
     { "theme": "Pharmacie clinique", "articles": [
       { "revue": "…", "type": "Essai randomisé | Cohorte | Revue systématique | Recommandations | Cas clinique | …",
         "titre": "titre original, NON traduit",
-        "interet": "une phrase sur l'intérêt pour la pratique", "doi": "10.xxxx/…" }
+        "interet": "une phrase sur l'intérêt pour la pratique", "doi": "10.xxxx/…",
+        "date": "AAAA-MM-JJ (date de mise en ligne : published-online, sinon created dans Crossref)" }
     ]}
   ],
   "revues": [ { "revue": "…", "paru": 12, "retenu": 2, "note": "facultatif" } ]

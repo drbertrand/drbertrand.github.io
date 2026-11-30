@@ -71,6 +71,7 @@ section h2 { font-size: 28px; }
 .item { display: grid; gap: 3px; min-width: 0; }
 .tag { font: 500 11px/1.3 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
 .tag .ty { color: var(--warm); }
+.tag .dt { color: var(--muted); }
 .item .t { font-weight: 600; line-height: 1.45; }
 .item .o { color: var(--muted); font-size: 14px; font-style: italic; }
 .item .i { font-size: 15px; }
@@ -111,6 +112,11 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
     return e;
   }
   function fdate(s) { try { return new Date(s + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }); } catch (e) { return s; } }
+  function pdate(d) {
+    if (!d) return "";
+    var m = ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."], x = d.split("-");
+    return x.length === 3 ? (+x[2]) + " " + m[+x[1] - 1] + " " + x[0] : m[+x[1] - 1] + " " + x[0];
+  }
   function link(a) {
     var href = a.url || (a.doi ? "https://doi.org/" + a.doi : "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(a.titre));
     return el("a", { href: href, target: "_blank", rel: "noopener", text: a.url || a.doi ? "Lire l’article ↗" : "Rechercher dans PubMed ↗" });
@@ -118,7 +124,7 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
   function item(a, withTheme) {
     return el("article", { "class": "item" }, [
       withTheme && a.theme ? el("span", { "class": "flag", "data-t": a.theme, text: a.theme }) : null,
-      el("div", { "class": "tag" }, [a.revue + " · ", el("span", { "class": "ty", text: a.type || "" })]),
+      el("div", { "class": "tag" }, [a.revue + " · ", el("span", { "class": "ty", text: a.type || "" }), a.date ? el("span", { "class": "dt", text: " · " + pdate(a.date) }) : null]),
       el("div", { "class": "t", text: a.titre || a.titre_fr }),
       a.interet ? el("div", { "class": "i", text: a.interet }) : null,
       el("div", { "class": "links" }, [link(a)])
