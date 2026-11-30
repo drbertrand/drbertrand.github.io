@@ -74,7 +74,8 @@ La page `veille/index.html` affiche les fichiers de `veille/data/` ; il n'y a ri
       { "revue": "…", "type": "Essai randomisé | Cohorte | Revue systématique | Recommandations | Cas clinique | …",
         "titre": "titre original, NON traduit",
         "interet": "une phrase sur l'intérêt pour la pratique", "doi": "10.xxxx/…",
-        "date": "AAAA-MM-JJ (date de mise en ligne : published-online, sinon created dans Crossref)" }
+        "date": "AAAA-MM-JJ (date de mise en ligne : published-online, sinon created dans Crossref)",
+        "readcube": { "dossier": "chemin exact d'un dossier ReadCube (liste ci-dessous)", "tags": ["#dci", "…"] } }
     ]}
   ],
   "revues": [ { "revue": "…", "paru": 12, "retenu": 2, "note": "facultatif" } ]
@@ -83,3 +84,20 @@ La page `veille/index.html` affiche les fichiers de `veille/data/` ; il n'y a ri
 
 Thèmes dans cet ordre : Pharmacie clinique, Oncologie, Infectiologie, Réanimation, Revues générales, Transversal (omettre un thème vide).
 Entrée à ajouter en tête de `data/semaines.json` : `{ "semaine": "…", "du": "…", "au": "…", "fichier": "AAAA-MM-JJ.json", "nb": <nombre total d'articles retenus> }`.
+
+
+## Proposition ReadCube (bouton « → ReadCube » de la page)
+
+Pour chaque article retenu, propose dans `readcube` le dossier où Benjamin le rangerait et les tags #. Il valide ou corrige dans ReadCube avant l'envoi.
+
+**Logique de rangement** : par pathologie pour l'infectiologie (ID) et l'oncologie (ONCO), par type d'activité pharmaceutique pour la pharmacie (PHARM). Un seul dossier, le plus précis possible. En cas de doute : `À trier`.
+
+**Tags** : un tag `#` par médicament étudié, en DCI anglaise minuscule, en réutilisant ses graphies (#pip-taz, #cefta-avi, #ceftolo-taz, #T-DXd, #T-DM1, #HCQ, #TMP-SMX, #amikacine, #cefepim, #amphoB, #5FU…). Toutes les chimiothérapies cytotoxiques classiques sont regroupées sous `#cytotox` (pas de tag par molécule) ; les conjugués anticorps-médicament gardent leur nom. Autres tags existants utilisables : #DDI, #oncOral, #IPP, #PRO, #adherence, #deprescribing, #PIM, #allergy, #ATBduration, #BLactam, #stability, #guidelines, #biosimilar, #CAR-T.
+
+**Dossiers ReadCube** (chemins exacts) :
+- `À trier` · `IA` · `IA > IA Geriatric`
+- ID : `ID > ABSSSI`, `ID > AEs ATB`, `ID > antisepsis`, `ID > BMR`, `ID > BSI`, `ID > BU ATB`, `ID > BU ATB > Allergy`, `ID > BU ATB > AMS`, `ID > BU ATB > BU ATF`, `ID > BU ATB > miscellaneous BU ATB`, `ID > BU ATB > OPAT`, `ID > BU ATB > Panel PCR`, `ID > BU ATB > pharm AMS`, `ID > BU ATB > SIVO`, `ID > C diff`, `ID > COVID` (et sous-dossiers : `cohorte COVID`, `Long COVID`, `onco COVID`, `physiopath COVID`, `treatment COVID` et ses sous-dossiers par traitement, `vaccine` et ses sous-dossiers, `Variants`, `z divers COVID`), `ID > ecotoxicity`, `ID > FN`, `ID > HIV`, `ID > IAI`, `ID > IAI > cholecystitis cholangitis`, `ID > IAI > cIAI`, `ID > IAI > diarrhea`, `ID > ICU`, `ID > IE`, `ID > IOI`, `ID > IST`, `ID > microbiology`, `ID > MKP`, `ID > myco`, `ID > myco > aspergillosis`, `ID > myco > candidiasis`, `ID > myco > z_miscellaneous myco`, `ID > NCS`, `ID > PK ATB`, `ID > respiratory`, `ID > respiratory > AECOPD`, `ID > respiratory > CAP`, `ID > respiratory > cystic fibrosis`, `ID > respiratory > HAP`, `ID > respiratory > influenzae`, `ID > respiratory > respiratory microbiome`, `ID > respiratory > upper`, `ID > respiratory > VAP`, `ID > septic shock`, `ID > UTI`, `ID > UTI > cUTI`, `ID > UTI > cystitis`, `ID > UTI > IU à répétition`, `ID > UTI > protatitis`, `ID > vaccines`, `ID > z_miscellaneous ID`
+- ONCO : `ONCO > $$$`, `ONCO > AEs onco` (sous-dossiers : `alopecia`, `cardiac`, `digestive AEs onco`, `DPD`, `extravasation`, `fatigue`, `foot & hand`, `hemato`, `ICI AE`, `infusion reaction`, `neuropathy`, `oncoral AE`, `pain`, `PRO`, `TXT colitis`, `z miscellaneous AE onco`), `ONCO > biliary tract`, `ONCO > bladder`, `ONCO > breast`, `ONCO > CAM`, `ONCO > cervical`, `ONCO > CNS`, `ONCO > CRC`, `ONCO > endometrial`, `ONCO > gastric gastroesophageal`, `ONCO > H&N`, `ONCO > haematol`, `ONCO > HCC`, `ONCO > IA Onco`, `ONCO > lymphoma`, `ONCO > melanoma`, `ONCO > mesothelioma`, `ONCO > MM`, `ONCO > NSCLC`, `ONCO > oesophag`, `ONCO > oral therapy`, `ONCO > oral therapy > DDI`, `ONCO > oral therapy > gestion oral therap`, `ONCO > oral therapy > PK oral`, `ONCO > ovarian`, `ONCO > palliative`, `ONCO > pancreatic`, `ONCO > PRO`, `ONCO > prostate`, `ONCO > RCC`, `ONCO > SCLC`, `ONCO > soins support`, `ONCO > TDM`, `ONCO > thyroid`, `ONCO > urothelial`, `ONCO > uterine`, `ONCO > z_immunotherapy`, `ONCO > z_miscellaneous onco`
+- PHARM : `PHARM > Cannabis`, `PHARM > clin pharm` (sous-dossiers : `ClinPharm adherence`, `ClinPharm bilan medication`, `ClinPharm chirurgie`, `ClinPharm CTM`, `ClinPharm deprescription`, `ClinPharm ED`, `ClinPharm enseignement`, `ClinPharm generality`, `ClinPharm LADP`, `ClinPharm lien V-H-V`, `ClinPharm médecine`, `ClinPharm miscellaneous`, `ClinPharm pneumo`, `ClinPharm sujet âgé`, `ClinPharm ward rounds`, `consult onco`, `DDI`, `exciting tools`, `prioritisation`, `revue therapeutique`, `Validation / precription`), `PHARM > CPP`, `PHARM > Drone`, `PHARM > ED`, `PHARM > ED > ED Pharm`, `PHARM > gastro`, `PHARM > gynecol obst`, `PHARM > hemostasis`, `PHARM > ICU`, `PHARM > ICU > ICU Clin Pharm`, `PHARM > ICU > ICU pharm`, `PHARM > Logistic`, `PHARM > Medico-eco`, `PHARM > Pediatric`, `PHARM > SDIS`, `PHARM > stability / compatibility`, `PHARM > UCPC`, `PHARM > z miscellaneous pharm`, `PHARM > Zet`
+
+Écrire les sous-dossiers avec leur chemin complet, par exemple `PHARM > clin pharm > ClinPharm sujet âgé` ou `ONCO > AEs onco > neuropathy`.

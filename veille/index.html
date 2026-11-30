@@ -82,6 +82,17 @@ th { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .08e
 td.num { font-variant-numeric: tabular-nums; text-align: right; }
 details summary { cursor: pointer; font-weight: 500; }
 .empty { color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; }
+.rcb { font: 500 12px var(--mono); color: var(--accent); background: var(--accent-soft); border: 1px solid transparent; border-radius: 99px; padding: 3px 10px; cursor: pointer; }
+.rcb:hover { border-color: var(--accent); }
+dialog { border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; max-width: 560px; background: var(--surface); color: var(--ink); }
+dialog::backdrop { background: rgba(10, 20, 16, .45); }
+dialog h3 { font-size: 20px; margin-bottom: 10px; }
+dialog ol { padding-left: 20px; display: grid; gap: 8px; margin: 12px 0; }
+.bm { display: inline-block; font: 600 14px var(--body); background: var(--accent); color: #fff; padding: 7px 14px; border-radius: 99px; text-decoration: none; cursor: grab; }
+.dact { display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px; }
+.dact button { font: 500 14px var(--body); border-radius: 99px; padding: 7px 14px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.dact button.go { background: var(--accent); border-color: var(--accent); color: #fff; }
 footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1px solid var(--line); }
 </style>
 </head>
@@ -95,15 +106,46 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
     </div>
     <div class="eyebrow">Semaines</div>
     <nav class="weeks" id="weeks" aria-label="Choisir une semaine"></nav>
+    <button class="btn" id="rcHelp" type="button">Marque-page ReadCube</button>
     <a class="btn" href="https://github.com/drbertrand/drbertrand.github.io/blob/main/veille/CONSIGNES.md" target="_blank" rel="noopener">Consignes de la veille ↗</a>
     <a class="back" href="../">← drbertrand.github.io</a>
   </aside>
   <main id="main"><p class="empty">Chargement…</p></main>
 </div>
+<dialog id="rcDlg">
+  <h3>Envoyer vers ReadCube</h3>
+  <p>La page de veille ne peut pas écrire directement dans ReadCube : l’envoi passe par un marque-page à installer une seule fois.</p>
+  <ol>
+    <li>Affichez la barre de favoris de Chrome (Ctrl/Cmd + Maj + B).</li>
+    <li>Faites glisser ce bouton dans la barre de favoris : <a class="bm" id="bmLink" href="#">Ajouter à ReadCube</a></li>
+    <li>Ensuite, à chaque article : cliquez sur « → ReadCube ». Votre bibliothèque s’ouvre ; cliquez sur le marque-page « Ajouter à ReadCube », vérifiez le dossier et les tags #, puis « Envoyer vers ReadCube ».</li>
+  </ol>
+  <p class="meta">L’article est importé par son DOI, rangé dans le dossier choisi et tagué. S’il est déjà dans votre bibliothèque, il n’est pas réimporté.</p>
+  <div class="dact"><button type="button" id="rcClose">Fermer</button><button type="button" class="go" id="rcGo">C’est installé, continuer</button></div>
+</dialog>
 <script>
 (function () {
   var main = document.getElementById("main"), weeksNav = document.getElementById("weeks");
   var state = { theme: "Tous", q: "" }, current = null;
+  var RC_URL = "https://app.readcube.com/library/08103f59-ecd9-4563-b323-ae632b53b58f/all";
+  var BOOKMARKLET = "javascript:(function(){var s=document.createElement('script');s.src='https://drbertrand.github.io/veille/readcube.js?v='+Date.now();document.body.appendChild(s);})();";
+  var dlg = document.getElementById("rcDlg"), pending = null;
+  document.getElementById("bmLink").setAttribute("href", BOOKMARKLET);
+  document.getElementById("bmLink").addEventListener("click", function (e) { e.preventDefault(); alert("Faites glisser ce bouton dans votre barre de favoris (ne cliquez pas dessus ici)."); });
+  function b64url(str) { return btoa(unescape(encodeURIComponent(str))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
+  function openRC(a) {
+    var rc = a.readcube || {};
+    var payload = { items: [{ doi: a.doi || "", titre: a.titre, revue: a.revue, date: a.date || "", dossier: rc.dossier || "", tags: rc.tags || [] }] };
+    window.open(RC_URL + "#veille=" + b64url(JSON.stringify(payload)), "readcube");
+  }
+  function sendToRC(a) {
+    var ok = false; try { ok = localStorage.getItem("veilleRcSetup") === "1"; } catch (e) {}
+    if (ok) { openRC(a); return; }
+    pending = a; dlg.showModal();
+  }
+  document.getElementById("rcHelp").onclick = function () { pending = null; dlg.showModal(); };
+  document.getElementById("rcClose").onclick = function () { dlg.close(); };
+  document.getElementById("rcGo").onclick = function () { try { localStorage.setItem("veilleRcSetup", "1"); } catch (e) {} dlg.close(); if (pending) openRC(pending); };
 
   function el(tag, attrs, kids) {
     var e = document.createElement(tag);
@@ -127,7 +169,7 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
       el("div", { "class": "tag" }, [a.revue + " · ", el("span", { "class": "ty", text: a.type || "" }), a.date ? el("span", { "class": "dt", text: " · " + pdate(a.date) }) : null]),
       el("div", { "class": "t", text: a.titre || a.titre_fr }),
       a.interet ? el("div", { "class": "i", text: a.interet }) : null,
-      el("div", { "class": "links" }, [link(a)])
+      el("div", { "class": "links" }, [link(a), (function () { var b = el("button", { "class": "rcb", type: "button", title: "Ajouter à ma bibliothèque ReadCube" + (a.readcube && a.readcube.dossier ? " (proposé : " + a.readcube.dossier + ")" : ""), text: "→ ReadCube" }); b.onclick = function () { sendToRC(a); }; return b; })()])
     ]);
   }
 

@@ -13,14 +13,27 @@
       "titre": "Prevalence and Characteristics of Potential QT-Interval-Prolonging Drug–Drug Interactions in Patients Receiving Oral Anticancer Drugs",
       "interet": "Directement utile pour les consultations pharmaceutiques en thérapies orales et l'analyse des interactions.",
       "theme": "Oncologie",
-      "date": "2026-11-15"
+      "date": "2026-11-15",
+      "readcube": {
+        "dossier": "ONCO > oral therapy > DDI",
+        "tags": [
+          "#DDI",
+          "#oncOral"
+        ]
+      }
     },
     {
       "revue": "Journal of Oncology Pharmacy Practice",
       "type": "Cohorte",
       "titre": "Impact of UGT1A1 genotyping on the safety of sacituzumab govitecan in metastatic triple-negative breast cancer",
       "interet": "Argument pour un génotypage pré-thérapeutique, comme pour l'irinotécan.",
-      "theme": "Oncologie"
+      "theme": "Oncologie",
+      "readcube": {
+        "dossier": "ONCO > breast",
+        "tags": [
+          "#sacituzumab"
+        ]
+      }
     },
     {
       "revue": "Clinical Microbiology and Infection",
@@ -28,7 +41,13 @@
       "titre": "Duration of antibiotic therapy for bacteraemia in immune compromised hosts — a post-hoc subgroup analysis of the BALANCE randomized clinical trial",
       "interet": "Soutient les durées courtes y compris chez l'immunodéprimé : utile pour le bon usage.",
       "theme": "Infectiologie",
-      "date": "2026-12"
+      "date": "2026-12",
+      "readcube": {
+        "dossier": "ID > BSI",
+        "tags": [
+          "#ATBduration"
+        ]
+      }
     },
     {
       "revue": "European Journal of Hospital Pharmacy",
@@ -36,7 +55,13 @@
       "titre": "Support for deprescribing in European clinical practice guidelines: a systematic review",
       "interet": "Base argumentaire pour les bilans de médication et la déprescription chez le sujet âgé.",
       "theme": "Pharmacie clinique",
-      "date": "2026-11"
+      "date": "2026-11",
+      "readcube": {
+        "dossier": "PHARM > clin pharm > ClinPharm deprescription",
+        "tags": [
+          "#deprescribing"
+        ]
+      }
     },
     {
       "revue": "Intensive Care Medicine",
@@ -44,7 +69,12 @@
       "titre": "Principles of drug dosing for obese patients in the intensive care unit",
       "interet": "Référence pratique pour la validation pharmaceutique en réanimation.",
       "theme": "Réanimation",
-      "date": "2026-10-22"
+      "date": "2026-10-22",
+      "readcube": {
+        "dossier": "PHARM > ICU > ICU pharm",
+        "tags": []
+      },
+      "doi": "10.1007/s00134-026-08628-7"
     },
     {
       "revue": "Le Pharmacien Clinicien",
@@ -52,7 +82,13 @@
       "titre": "Sécurisation du circuit des anticancéreux : mise en place du contrôle gravimétrique in process couplé à une traçabilité par codes Datamatrix",
       "interet": "Retour d'expérience transposable à l'UCPC.",
       "theme": "Oncologie",
-      "date": "2026-11-25"
+      "date": "2026-11-25",
+      "readcube": {
+        "dossier": "PHARM > UCPC",
+        "tags": [
+          "#cytotox"
+        ]
+      }
     }
   ],
   "themes": [
@@ -64,69 +100,119 @@
           "type": "Revue systématique",
           "titre": "Support for deprescribing in European clinical practice guidelines: a systematic review",
           "interet": "Base argumentaire pour les bilans de médication.",
-          "date": "2026-11"
+          "date": "2026-11",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm deprescription",
+            "tags": [
+              "#deprescribing"
+            ]
+          }
         },
         {
           "revue": "European Journal of Hospital Pharmacy",
           "type": "Étude pilote",
           "titre": "A pilot study investigating the clinical and financial impact of a pharmacist discharge service in a hospital setting",
           "interet": "Données médico-économiques pour la conciliation de sortie.",
-          "date": "2026-11"
+          "date": "2026-11",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm CTM",
+            "tags": []
+          }
         },
         {
           "revue": "International Journal of Clinical Pharmacy",
           "type": "Revue de la portée",
           "titre": "Instruments for assessing healthcare professionals' knowledge, attitudes and practices regarding deprescribing: a scoping review",
           "interet": "Outils pour évaluer ou former l'équipe.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm deprescription",
+            "tags": [
+              "#deprescribing"
+            ]
+          }
         },
         {
           "revue": "International Journal of Clinical Pharmacy",
           "type": "Consensus",
           "titre": "Development of a Core Outcome Measurement Set for studies of community pharmacist-led medication reviews in older patients with multimorbidity and polypharmacy",
           "interet": "Utile pour structurer une évaluation des bilans partagés de médication.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm bilan medication",
+            "tags": []
+          }
         },
         {
           "revue": "International Journal of Clinical Pharmacy",
           "type": "Cohorte",
           "titre": "Evaluation of clinical interventions made by pharmacists, doctors and nurses in a hospital post-discharge telephone service: a retrospective cohort study",
           "interet": "Modèle de lien ville-hôpital.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm lien V-H-V",
+            "tags": []
+          }
         },
         {
           "revue": "Annales Pharmaceutiques Françaises",
           "type": "Enquête transversale",
           "titre": "Perceptions et pratiques des pharmaciens d'officine français concernant la déprescription et la collaboration interprofessionnelle",
-          "interet": "Éclaire le versant ville des projets CEPPIM."
+          "interet": "Éclaire le versant ville des projets CEPPIM.",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm deprescription",
+            "tags": [
+              "#deprescribing"
+            ]
+          }
         },
         {
           "revue": "Journal of Clinical Pharmacy and Therapeutics",
           "type": "Étude transversale",
           "titre": "Evaluation of Potentially Inappropriate Medication Use in Patients Aged ≥ 80 Years With Atrial Fibrillation According to STOPP Criteria Version 3 and 2023 Beers Criteria",
           "interet": "Application des outils de détection en gériatrie.",
-          "date": "2026-08-24"
+          "date": "2026-08-24",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm sujet âgé",
+            "tags": [
+              "#PIM"
+            ]
+          }
         },
         {
           "revue": "Pharmacotherapy",
           "type": "Revue de la portée",
           "titre": "Antiplatelet Use in the Setting of Therapeutic Anticoagulation: A Scoping Review",
           "interet": "Situation fréquente en validation pharmaceutique.",
-          "date": "2026-11-18"
+          "date": "2026-11-18",
+          "readcube": {
+            "dossier": "PHARM > hemostasis",
+            "tags": []
+          }
         },
         {
           "revue": "Journal of Clinical Pharmacy and Therapeutics",
           "type": "Cas-témoins",
           "titre": "Evaluating the Direct Costs of Clinically Relevant Medication Errors in Hospitalized Patients: A Case–Control Study From a Swiss Hospital Group",
           "interet": "Argument médico-économique pour la pharmacie clinique.",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "readcube": {
+            "dossier": "PHARM > Medico-eco",
+            "tags": []
+          }
         },
         {
           "revue": "European Journal of Hospital Pharmacy",
           "type": "Synthèse",
           "titre": "ICU Y-site compatibility at standardised infusion concentrations: method-stratified synthesis and practical chart",
           "interet": "Outil directement utilisable par l'équipe.",
-          "date": "2026-11"
+          "date": "2026-11",
+          "readcube": {
+            "dossier": "PHARM > stability / compatibility",
+            "tags": [
+              "#stability"
+            ]
+          }
         }
       ]
     },
@@ -138,110 +224,212 @@
           "type": "Étude observationnelle",
           "titre": "Prevalence and Characteristics of Potential QT-Interval-Prolonging Drug–Drug Interactions in Patients Receiving Oral Anticancer Drugs",
           "interet": "Consultations en thérapies orales.",
-          "date": "2026-11-15"
+          "date": "2026-11-15",
+          "readcube": {
+            "dossier": "ONCO > oral therapy > DDI",
+            "tags": [
+              "#DDI",
+              "#oncOral"
+            ]
+          }
         },
         {
           "revue": "Journal of Oncology Pharmacy Practice",
           "type": "Cohorte",
           "titre": "Impact of UGT1A1 genotyping on the safety of sacituzumab govitecan in metastatic triple-negative breast cancer",
-          "interet": "Pharmacogénétique en pratique."
+          "interet": "Pharmacogénétique en pratique.",
+          "readcube": {
+            "dossier": "ONCO > breast",
+            "tags": [
+              "#sacituzumab"
+            ]
+          }
         },
         {
           "revue": "Journal of Oncology Pharmacy Practice",
           "type": "Méta-analyse et pharmacovigilance",
           "titre": "Proton pump inhibitors use and the efficacy and safety of immune checkpoint inhibitors in non-small cell lung cancer: A meta-analysis and FAERS pharmacovigilance study",
-          "interet": "Argument pour déprescrire les IPP sous immunothérapie."
+          "interet": "Argument pour déprescrire les IPP sous immunothérapie.",
+          "readcube": {
+            "dossier": "ONCO > NSCLC",
+            "tags": [
+              "#IPP",
+              "#DDI"
+            ]
+          }
         },
         {
           "revue": "Journal of Oncology Pharmacy Practice",
           "type": "Étude observationnelle",
           "titre": "The association between anti-acid use and tyrosine kinase inhibitor–induced hepatotoxicity",
           "interet": "Interactions des thérapies orales.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ONCO > oral therapy > DDI",
+            "tags": [
+              "#IPP",
+              "#oncOral"
+            ]
+          }
         },
         {
           "revue": "Cancer Chemotherapy and Pharmacology",
           "type": "Revue",
           "titre": "Restriction and uncertainty burden in 2020–2025 FDA-approved oral targeted small-molecule anticancer agents: the acid-reducing agent phenotype framework",
           "interet": "Grille utile pour les consultations.",
-          "date": "2026-11-26"
+          "date": "2026-11-26",
+          "readcube": {
+            "dossier": "ONCO > oral therapy > DDI",
+            "tags": [
+              "#IPP",
+              "#oncOral"
+            ]
+          }
         },
         {
           "revue": "Journal of Oncology Pharmacy Practice",
           "type": "Démarche qualité",
           "titre": "Improved oral anticancer medication (OAM) adherence/toxicity assessment documentation: A quality improvement initiative",
           "interet": "Transposable à l'hôpital de jour thérapies orales.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ONCO > oral therapy > gestion oral therap",
+            "tags": [
+              "#oncOral",
+              "#adherence"
+            ]
+          }
         },
         {
           "revue": "Journal of Oncology Pharmacy Practice",
           "type": "Étude descriptive",
           "titre": "Pharmacist-led interventions associated with symptoms identified by electronic patient-reported outcome battery: A descriptive study",
           "interet": "Télésuivi des patients sous thérapies orales.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ONCO > PRO",
+            "tags": [
+              "#PRO"
+            ]
+          }
         },
         {
           "revue": "Journal of Oncology Pharmacy Practice",
           "type": "Étude rétrospective",
           "titre": "Characteristics and management of oxaliplatin hypersensitivity",
           "interet": "Gestion des réactions en hôpital de jour.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ONCO > AEs onco > infusion reaction",
+            "tags": [
+              "#cytotox"
+            ]
+          }
         },
         {
           "revue": "Cancer Chemotherapy and Pharmacology",
           "type": "Série de cas",
           "titre": "Same-day, one-bag rapid desensitization for pertuzumab hypersensitivity: a case series",
           "interet": "Protocole simple à évaluer localement.",
-          "date": "2026-11-26"
+          "date": "2026-11-26",
+          "readcube": {
+            "dossier": "ONCO > AEs onco > infusion reaction",
+            "tags": [
+              "#pertuzumab"
+            ]
+          }
         },
         {
           "revue": "Annals of Oncology",
           "type": "Essai de phase III (mise à jour)",
           "titre": "Sustained benefit of adjuvant olaparib in women with germline BRCA1- and BRCA2-associated high-risk HER2-negative early breast cancer: updated results from the OlympiA phase III trial",
           "interet": "Thérapie orale suivie en consultation.",
-          "date": "2026-11"
+          "date": "2026-11",
+          "readcube": {
+            "dossier": "ONCO > breast",
+            "tags": [
+              "#olaparib"
+            ]
+          }
         },
         {
           "revue": "Journal of Clinical Oncology",
           "type": "Étude nationale",
           "titre": "Insurance and Cost-Related Access Barriers to Specialty Oral Anticancer Medications for Blood Cancers in a Nationwide Sample of Medicare and Commercially Insured Patients",
           "interet": "Contexte américain, mais réflexion sur l'accès aux thérapies orales.",
-          "date": "2026-11-20"
+          "date": "2026-11-20",
+          "readcube": {
+            "dossier": "ONCO > $$$",
+            "tags": [
+              "#oncOral"
+            ]
+          }
         },
         {
           "revue": "NEJM",
           "type": "Essai randomisé",
           "titre": "Sacituzumab Tirumotecan plus Pembrolizumab in PD-L1–Negative Advanced NSCLC",
           "interet": "Nouvelle option thérapeutique dans le CBNPC.",
-          "date": "2026-11-26"
+          "date": "2026-11-26",
+          "readcube": {
+            "dossier": "ONCO > NSCLC",
+            "tags": [
+              "#sacituzumab-tirumotecan",
+              "#pembrolizumab"
+            ]
+          }
         },
         {
           "revue": "Lancet Oncology",
           "type": "Recommandations",
           "titre": "Reporting health-related quality of life in randomised clinical trials evaluating adjuvant systemic therapy: recommendations of Common-Sense Oncology and the European Organisation for Research and Treatment of Cancer",
           "interet": "Soins de support et lecture critique.",
-          "date": "2026-11"
+          "date": "2026-11",
+          "readcube": {
+            "dossier": "ONCO > PRO",
+            "tags": [
+              "#PRO"
+            ]
+          }
         },
         {
           "revue": "Le Pharmacien Clinicien",
           "type": "Article original",
           "titre": "Sécurisation du circuit des anticancéreux : mise en place du contrôle gravimétrique in process couplé à une traçabilité par codes Datamatrix",
           "interet": "Sécurisation de l'UCPC.",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "readcube": {
+            "dossier": "PHARM > UCPC",
+            "tags": [
+              "#cytotox"
+            ]
+          }
         },
         {
           "revue": "Journal of Oncology Pharmacy Practice",
           "type": "Étude multicentrique",
           "titre": "Canadian monitoring program of the surface contamination with 11 antineoplastic drugs in 131 centres",
           "interet": "Sécurité du personnel en UCPC.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "PHARM > UCPC",
+            "tags": [
+              "#cytotox"
+            ]
+          }
         },
         {
           "revue": "European Journal of Hospital Pharmacy",
           "type": "Revue",
           "titre": "Drug–drug interactions in adjuvant and neoadjuvant breast cancer therapy",
           "interet": "Consultations en oncologie mammaire.",
-          "date": "2026-11"
+          "date": "2026-11",
+          "readcube": {
+            "dossier": "ONCO > breast",
+            "tags": [
+              "#DDI"
+            ]
+          }
         }
       ]
     },
@@ -253,103 +441,184 @@
           "type": "Analyse en sous-groupe",
           "titre": "Duration of antibiotic therapy for bacteraemia in immune compromised hosts — a post-hoc subgroup analysis of the BALANCE randomized clinical trial",
           "interet": "Durées courtes.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ID > BSI",
+            "tags": [
+              "#ATBduration"
+            ]
+          }
         },
         {
           "revue": "Clinical Microbiology and Infection",
           "type": "Cohorte nationale",
           "titre": "Impact of repeated auditing in antimicrobial stewardship programs on prescribing appropriateness: a ten-year observational cohort study of a national surveillance program",
           "interet": "Méthode d'évaluation du bon usage.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ID > BU ATB > AMS",
+            "tags": []
+          }
         },
         {
           "revue": "Clinical Microbiology and Infection",
           "type": "Commentaire",
           "titre": "Delabelling is necessary but not sufficient: the implementation gap in β-lactam allergy management",
           "interet": "Mise en œuvre de la délabellisation.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ID > BU ATB > Allergy",
+            "tags": [
+              "#allergy"
+            ]
+          }
         },
         {
           "revue": "Clinical Microbiology and Infection",
           "type": "PK de population",
           "titre": "Optimizing dalbavancin dosing for complicated methicillin-resistant Staphylococcus aureus infections: a multicentre population pharmacokinetic study",
           "interet": "Schémas d'administration de la dalbavancine.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#dalbavancin"
+            ]
+          }
         },
         {
           "revue": "Journal of Antimicrobial Chemotherapy",
           "type": "Étude PK",
           "titre": "Rethinking amoxicillin dosing in the ICU: the predominant role of renal function in drug exposure",
           "interet": "Adaptation des doses en réanimation.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#amoxicillin"
+            ]
+          }
         },
         {
           "revue": "Journal of Antimicrobial Chemotherapy",
           "type": "Étude comparative",
           "titre": "Early enteral versus continued intravenous trimethoprim/sulfamethoxazole for Pneumocystis jirovecii pneumonia in critically ill adults: a comparative effectiveness study",
           "interet": "Relais IV-oral.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ID > BU ATB > SIVO",
+            "tags": [
+              "#TMP-SMX"
+            ]
+          }
         },
         {
           "revue": "Journal of Antimicrobial Chemotherapy",
           "type": "Émulation d'essai cible",
           "titre": "Ceftriaxone versus amikacin for the treatment of complicated urinary tract infections: a target trial emulation study",
           "interet": "Choix de l'antibiothérapie probabiliste.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ID > UTI > cUTI",
+            "tags": [
+              "#ceftriaxone",
+              "#amikacine"
+            ]
+          }
         },
         {
           "revue": "Journal of Antimicrobial Chemotherapy",
           "type": "Enquête internationale",
           "titre": "Suppressive antibiotic therapy in severe infections: a global survey of current prescribing trends and practices",
           "interet": "Infections ostéo-articulaires et sur matériel.",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ID > IOI",
+            "tags": []
+          }
         },
         {
           "revue": "Pharmacotherapy",
           "type": "Cohorte",
           "titre": "Cefepime Pharmacodynamic Target Attainment and Neurotoxicity Thresholds in Critical Illness",
           "interet": "Suivi des concentrations en réanimation.",
-          "date": "2026-11-29"
+          "date": "2026-11-29",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#cefepim"
+            ]
+          }
         },
         {
           "revue": "Pharmacotherapy",
           "type": "Score prédictif",
           "titre": "Development and External Validation of a Clinical Risk Score for Amikacin-Associated Acute Kidney Injury",
           "interet": "Sécurisation des aminosides.",
-          "date": "2026-11-29"
+          "date": "2026-11-29",
+          "readcube": {
+            "dossier": "ID > AEs ATB",
+            "tags": [
+              "#amikacine"
+            ]
+          }
         },
         {
           "revue": "International Journal of Antimicrobial Agents",
           "type": "Cohorte",
           "titre": "Do predictors of vancomycin trough concentration non-attainment differ for subtherapeutic and supratherapeutic levels? A 9-year stratified analysis in critically ill patients",
-          "interet": "Suivi thérapeutique de la vancomycine."
+          "interet": "Suivi thérapeutique de la vancomycine.",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#vancomycin"
+            ]
+          }
         },
         {
           "revue": "Antimicrobial Agents and Chemotherapy",
           "type": "Modélisation",
           "titre": "A machine learning framework for precision dosing of daptomycin across diverse disease states",
           "interet": "IA appliquée à l'adaptation des doses.",
-          "date": "2026-11"
+          "date": "2026-11",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#daptomycin"
+            ]
+          }
         },
         {
           "revue": "Infectious Diseases Now",
           "type": "Article original",
           "titre": "Parenteral administration of antibiotics: time-consuming and costly?",
-          "interet": "Argument pour le relais oral."
+          "interet": "Argument pour le relais oral.",
+          "readcube": {
+            "dossier": "ID > BU ATB > SIVO",
+            "tags": []
+          }
         },
         {
           "revue": "Clinical Infectious Diseases",
           "type": "Cohorte",
           "titre": "A New Paradigm for Clostridioides difficile Infection: Atypical Presentations Correlating to Acute Gastrointestinal Dysmotility Are Associated With Increased Mortality",
           "interet": "Penser au diagnostic devant un iléus.",
-          "date": "2026-11-15"
+          "date": "2026-11-15",
+          "readcube": {
+            "dossier": "ID > C diff",
+            "tags": []
+          }
         },
         {
           "revue": "Lancet Infectious Diseases",
           "type": "Essai randomisé",
           "titre": "Nirmatrelvir–ritonavir targeting viral persistence in post-COVID-19 condition (long COVID) in the USA (RECOVER-VITAL): a randomised, double-blind, placebo-controlled, phase 2 trial",
           "interet": "Antiviraux et interactions (ritonavir).",
-          "date": "2026-12"
+          "date": "2026-12",
+          "readcube": {
+            "dossier": "ID > COVID > Long COVID",
+            "tags": []
+          }
         }
       ]
     },
@@ -361,65 +630,112 @@
           "type": "Revue",
           "titre": "Principles of drug dosing for obese patients in the intensive care unit",
           "interet": "Validation pharmaceutique.",
-          "date": "2026-10-22"
+          "date": "2026-10-22",
+          "readcube": {
+            "dossier": "PHARM > ICU > ICU pharm",
+            "tags": []
+          },
+          "doi": "10.1007/s00134-026-08628-7"
         },
         {
           "revue": "Intensive Care Medicine",
           "type": "Essai randomisé",
           "titre": "Efficacy and safety of oliceridine versus remifentanil for analgesia in mechanically ventilated critically ill adults (CO-ROAM)",
           "interet": "Analgésie-sédation en réanimation.",
-          "date": "2026-11-10"
+          "date": "2026-11-10",
+          "readcube": {
+            "dossier": "PHARM > ICU > ICU pharm",
+            "tags": []
+          }
         },
         {
           "revue": "Intensive Care Medicine",
           "type": "Méta-analyse",
           "titre": "Sodium bicarbonate therapy for metabolic acidosis in critically ill patients: a Bayesian systematic review and meta-analysis of randomised controlled trials",
           "interet": "Bon usage d'un médicament fréquent.",
-          "date": "2026-11-02"
+          "date": "2026-11-02",
+          "readcube": {
+            "dossier": "PHARM > ICU > ICU pharm",
+            "tags": []
+          }
         },
         {
           "revue": "Critical Care",
           "type": "Méta-analyse",
           "titre": "Impact of early beta-lactam renal dosing on the clinical outcomes of septic critically ill patients having sepsis-related acute kidney injury",
           "interet": "Ne pas sous-doser les 48 premières heures.",
-          "date": "2026-11-25"
+          "date": "2026-11-25",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#BLactam"
+            ]
+          }
         },
         {
           "revue": "Critical Care",
           "type": "Commentaire",
           "titre": "Limited antimicrobial sequestration during ECMO does not exclude clinically relevant underexposure: the role of therapeutic drug monitoring",
           "interet": "Suivi thérapeutique sous ECMO.",
-          "date": "2026-11-23"
+          "date": "2026-11-23",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": []
+          }
         },
         {
           "revue": "Annals of Intensive Care",
           "type": "Cohorte",
           "titre": "High-dose versus standard-dose intermittent meropenem in critically ill patients: An observational cohort study",
-          "interet": "Posologie des carbapénèmes."
+          "interet": "Posologie des carbapénèmes.",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#meropenem"
+            ]
+          }
         },
         {
           "revue": "Annals of Intensive Care",
           "type": "Essai de phase 3",
           "titre": "Efficacy and safety of ilaprazole for stress ulcer-associated upper gastrointestinal bleeding prophylaxis in critically ill patients",
-          "interet": "Prévention de l'ulcère de stress."
+          "interet": "Prévention de l'ulcère de stress.",
+          "readcube": {
+            "dossier": "PHARM > ICU > ICU pharm",
+            "tags": [
+              "#IPP"
+            ]
+          }
         },
         {
           "revue": "Médecine Intensive Réanimation",
           "type": "Mise au point",
           "titre": "Gestion des immunosuppresseurs chez les transplantés rénaux en réanimation",
-          "interet": "Interactions et suivi des concentrations."
+          "interet": "Interactions et suivi des concentrations.",
+          "readcube": {
+            "dossier": "PHARM > ICU > ICU pharm",
+            "tags": []
+          }
         },
         {
           "revue": "Médecine Intensive Réanimation",
           "type": "Mise au point",
           "titre": "Anticorps bispécifiques en onco-hématologie",
-          "interet": "Toxicités (relargage cytokinique) vues en réanimation."
+          "interet": "Toxicités (relargage cytokinique) vues en réanimation.",
+          "readcube": {
+            "dossier": "ONCO > haematol",
+            "tags": []
+          }
         },
         {
           "revue": "Resuscitation",
           "type": "Registre",
           "titre": "Amiodarone after conversion from a non-shockable to a shockable rhythm in out-of-hospital cardiac arrest: A propensity score-matched analysis from the German resuscitation registry",
-          "interet": "Médicaments de l'urgence vitale."
+          "interet": "Médicaments de l'urgence vitale.",
+          "readcube": {
+            "dossier": "PHARM > SDIS",
+            "tags": []
+          }
         }
       ]
     },
@@ -431,33 +747,55 @@
           "type": "Article original",
           "titre": "Evaluating supervised learning for predicting medication non-adherence using prescription data alone: An analysis of the PREMAGE cohort",
           "interet": "IA appliquée au médicament : en lien avec le COPIL IA.",
-          "date": "2026-11-21"
+          "date": "2026-11-21",
+          "readcube": {
+            "dossier": "IA",
+            "tags": [
+              "#adherence"
+            ]
+          }
         },
         {
           "revue": "JAPhA",
           "type": "Étude d'évaluation",
           "titre": "Performance of large language models on narrow therapeutic index drug monitoring: Implications for clinical pharmacy practice",
-          "interet": "Limites et apports des LLM en pharmacie clinique."
+          "interet": "Limites et apports des LLM en pharmacie clinique.",
+          "readcube": {
+            "dossier": "IA",
+            "tags": []
+          }
         },
         {
           "revue": "Journal de Pharmacie Clinique",
           "type": "Article",
           "titre": "Pharmaticiens : faire le pont entre pharmacie clinique et informatique de santé",
           "interet": "Systèmes d'information et entrepôt de données.",
-          "date": "2026-09"
+          "date": "2026-09",
+          "readcube": {
+            "dossier": "IA",
+            "tags": []
+          }
         },
         {
           "revue": "Resuscitation",
           "type": "Étude observationnelle",
           "titre": "Survival after out of hospital cardiac arrest in relation to AED usage in a multi response system including AED equipped drones",
-          "interet": "Drones et réponse préhospitalière."
+          "interet": "Drones et réponse préhospitalière.",
+          "readcube": {
+            "dossier": "PHARM > Drone",
+            "tags": []
+          }
         },
         {
           "revue": "European Journal of Hospital Pharmacy",
           "type": "Lettre",
           "titre": "Drug shortages: A critical challenge in the era of automated intravenous compounding",
           "interet": "Ruptures d'approvisionnement.",
-          "date": "2026-11"
+          "date": "2026-11",
+          "readcube": {
+            "dossier": "PHARM > Logistic",
+            "tags": []
+          }
         }
       ]
     }
