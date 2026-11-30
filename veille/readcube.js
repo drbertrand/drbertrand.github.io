@@ -44,7 +44,7 @@
     if (state.doiIndex) return Promise.resolve(state.doiIndex);
     var idx = {}, sid = null, n = 0;
     function page() {
-      return api("/collections/" + state.cid + "/items?size=100" + (sid ? "&scroll_id=" + encodeURIComponent(sid) : "")).then(function (j) {
+      return api("/collections/" + state.cid + "/items?size=200" + (sid ? "&scroll_id=" + encodeURIComponent(sid) : "")).then(function (j) {
         (j.items || []).forEach(function (it) { if (!it.deleted && it.ext_ids && it.ext_ids.doi) idx[it.ext_ids.doi.toLowerCase()] = it.id; });
         n += (j.items || []).length; sid = j.scroll_id;
         if (j.items && j.items.length && n < (j.total || 0)) return page();
@@ -122,7 +122,7 @@
       var b = shell("Ajouter à ReadCube", "Aucun article à ajouter. Cliquez sur « → ReadCube » à côté d'un article de la page de veille, puis sur ce marque-page.");
       b.appendChild(el("div", { "class": "act" }, [el("button", { text: "Fermer" })])); b.querySelector("button").onclick = close; return;
     }
-    var box = shell("Ajouter à ReadCube", "Chargement de vos dossiers et de vos tags…");
+    var box = shell("Ajouter à ReadCube", "Chargement de vos dossiers, de vos tags et vérification des doublons (10 à 20 secondes)…");
     loadContext().then(function () { return buildDoiIndex().catch(function () { return {}; }); }).then(function () { form(payload.items); })
       .catch(function (e) { box.appendChild(el("p", { "class": "ko", text: "Erreur : " + e.message })); });
   }
