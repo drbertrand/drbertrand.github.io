@@ -93,6 +93,8 @@ dialog ol { padding-left: 20px; display: grid; gap: 8px; margin: 12px 0; }
 .dact { display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px; }
 .dact button { font: 500 14px var(--body); border-radius: 99px; padding: 7px 14px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
 .dact button.go { background: var(--accent); border-color: var(--accent); color: #fff; }
+#toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; transition: .25s; background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: 14px; max-width: min(560px, 92vw); z-index: 50; pointer-events: none; }
+#toast.on { opacity: 1; transform: translate(-50%, 0); }
 footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1px solid var(--line); }
 </style>
 </head>
@@ -136,7 +138,13 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
   function openRC(a) {
     var rc = a.readcube || {};
     var payload = { items: [{ doi: a.doi || "", titre: a.titre, revue: a.revue, date: a.date || "", dossier: rc.dossier || "", tags: rc.tags || [] }] };
-    window.open(RC_URL + "#veille=" + b64url(JSON.stringify(payload)), "readcube");
+    var w = window.open(RC_URL + "#veille=" + b64url(JSON.stringify(payload)), "_blank");
+    if (!w) { location.href = RC_URL + "#veille=" + b64url(JSON.stringify(payload)); return; }
+    toast("ReadCube s’ouvre dans un nouvel onglet : cliquez-y sur le marque-page « Ajouter à ReadCube ».");
+  }
+  function toast(msg) {
+    var t = document.getElementById("toast"); if (!t) { t = el("div", { id: "toast" }); document.body.appendChild(t); }
+    t.textContent = msg; t.className = "on"; clearTimeout(t._h); t._h = setTimeout(function () { t.className = ""; }, 7000);
   }
   function sendToRC(a) {
     var ok = false; try { ok = localStorage.getItem("veilleRcSetup") === "1"; } catch (e) {}
