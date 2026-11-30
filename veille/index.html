@@ -95,6 +95,17 @@ dialog ol { padding-left: 20px; display: grid; gap: 8px; margin: 12px 0; }
 .dact button.go { background: var(--accent); border-color: var(--accent); color: #fff; }
 #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; transition: .25s; background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: 14px; max-width: min(560px, 92vw); z-index: 50; pointer-events: none; }
 #toast.on { opacity: 1; transform: translate(-50%, 0); }
+.item { position: relative; }
+.item .st { position: absolute; right: 0; top: 0; width: 24px; height: 24px; border-radius: 50%; display: none; place-items: center; font: 700 14px/1 var(--body); color: #fff; }
+.prio > .item .st { right: 14px; top: 14px; }
+.item[data-st="ok"] .st { display: grid; background: #1d8a4e; }
+.item[data-st="non"] .st { display: grid; background: #c0392b; }
+.item[data-st="wait"] .st { display: grid; background: var(--muted); }
+.item[data-st="non"] .t, .item[data-st="non"] .i { opacity: .5; }
+.item .t { padding-right: 30px; }
+.nrb { font: 500 12px var(--mono); color: #b0451f; background: transparent; border: 1px solid #e3c2b6; border-radius: 99px; padding: 3px 10px; cursor: pointer; }
+.nrb:hover { border-color: #b0451f; }
+.item[data-st="ok"] .rcb { background: #dff2e6; color: #1d6b4e; }
 footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1px solid var(--line); }
 </style>
 </head>
@@ -137,11 +148,41 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
   function b64url(str) { return btoa(unescape(encodeURIComponent(str))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
   function openRC(a) {
     var rc = a.readcube || {};
-    var payload = { items: [{ doi: a.doi || "", titre: a.titre, revue: a.revue, date: a.date || "", dossier: rc.dossier || "", tags: rc.tags || [] }] };
+    var payload = { items: [{ key: keyOf(a), doi: a.doi || "", titre: a.titre, revue: a.revue, date: a.date || "", dossier: rc.dossier || "", tags: rc.tags || [] }] };
     var w = window.open(RC_URL + "#veille=" + b64url(JSON.stringify(payload)), "_blank");
     if (!w) { location.href = RC_URL + "#veille=" + b64url(JSON.stringify(payload)); return; }
+    if ((loadStatus()[keyOf(a)] || {}).s !== "ok") setStatus(keyOf(a), "wait");
     toast("ReadCube s’ouvre dans un nouvel onglet : cliquez-y sur le marque-page « Ajouter à ReadCube ».");
   }
+  /* Statut d'intégration (stocké dans ce navigateur) : ok = intégré dans ReadCube, non = non retenu, wait = envoi lancé */
+  var SKEY = "veilleStatus";
+  function keyOf(a) { return (a.doi ? "doi:" + a.doi.toLowerCase() : "t:" + (a.titre || "").toLowerCase().replace(/[^a-z0-9à-ÿ]/g, "").slice(0, 120)); }
+  function loadStatus() { try { return JSON.parse(localStorage.getItem(SKEY) || "{}"); } catch (e) { return {}; } }
+  function setStatus(k, s) { var m = loadStatus(); if (s) m[k] = { s: s, d: new Date().toISOString().slice(0, 10) }; else delete m[k]; try { localStorage.setItem(SKEY, JSON.stringify(m)); } catch (e) {} refreshStatus(); }
+  function refreshStatus() {
+    var m = loadStatus();
+    Array.prototype.forEach.call(document.querySelectorAll("[data-key]"), function (node) {
+      var st = (m[node.getAttribute("data-key")] || {}).s || "";
+      node.setAttribute("data-st", st);
+      var ic = node.querySelector(".st"), nb = node.querySelector(".nrb"), rb = node.querySelector(".rcb");
+      ic.textContent = st === "ok" ? "✓" : st === "non" ? "✕" : st === "wait" ? "…" : "";
+      ic.title = st === "ok" ? "Intégré dans ReadCube" : st === "non" ? "Non retenu" : st === "wait" ? "Envoi vers ReadCube lancé, en attente de confirmation" : "";
+      nb.textContent = st === "non" ? "Annuler « non retenu »" : "Non retenu";
+      rb.textContent = st === "ok" ? "✓ Dans ReadCube" : "→ ReadCube";
+    });
+    var c = document.getElementById("counts");
+    if (c && current) {
+      var keys = {}, ok = 0, non = 0, tot = 0;
+      (current.themes || []).forEach(function (t) { (t.articles || []).forEach(function (a) { var k = keyOf(a); if (keys[k]) return; keys[k] = 1; tot++; var st = (m[k] || {}).s; if (st === "ok") ok++; else if (st === "non") non++; }); });
+      c.textContent = ok + " intégré" + (ok > 1 ? "s" : "") + " · " + non + " non retenu" + (non > 1 ? "s" : "") + " · " + (tot - ok - non) + " à traiter";
+    }
+  }
+  window.addEventListener("message", function (e) {
+    if (e.origin !== "https://app.readcube.com" || !e.data || e.data.source !== "veille-rc") return;
+    if (e.data.key) setStatus(e.data.key, e.data.ok ? "ok" : null);
+    if (e.data.ok) toast("Intégré dans ReadCube ✓");
+  });
+  window.addEventListener("storage", function (e) { if (e.key === SKEY) refreshStatus(); });
   function toast(msg) {
     var t = document.getElementById("toast"); if (!t) { t = el("div", { id: "toast" }); document.body.appendChild(t); }
     t.textContent = msg; t.className = "on"; clearTimeout(t._h); t._h = setTimeout(function () { t.className = ""; }, 7000);
@@ -172,12 +213,13 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
     return el("a", { href: href, target: "_blank", rel: "noopener", text: a.url || a.doi ? "Lire l’article ↗" : "Rechercher dans PubMed ↗" });
   }
   function item(a, withTheme) {
-    return el("article", { "class": "item" }, [
+    return el("article", { "class": "item", "data-key": keyOf(a) }, [
+      el("span", { "class": "st", "aria-live": "polite" }),
       withTheme && a.theme ? el("span", { "class": "flag", "data-t": a.theme, text: a.theme }) : null,
       el("div", { "class": "tag" }, [a.revue + " · ", el("span", { "class": "ty", text: a.type || "" }), a.date ? el("span", { "class": "dt", text: " · " + pdate(a.date) }) : null]),
       el("div", { "class": "t", text: a.titre || a.titre_fr }),
       a.interet ? el("div", { "class": "i", text: a.interet }) : null,
-      el("div", { "class": "links" }, [link(a), (function () { var b = el("button", { "class": "rcb", type: "button", title: "Ajouter à ma bibliothèque ReadCube" + (a.readcube && a.readcube.dossier ? " (proposé : " + a.readcube.dossier + ")" : ""), text: "→ ReadCube" }); b.onclick = function () { sendToRC(a); }; return b; })()])
+      el("div", { "class": "links" }, [link(a), (function () { var b = el("button", { "class": "rcb", type: "button", title: "Ajouter à ma bibliothèque ReadCube" + (a.readcube && a.readcube.dossier ? " (proposé : " + a.readcube.dossier + ")" : ""), text: "→ ReadCube" }); b.onclick = function () { sendToRC(a); }; return b; })(), (function () { var b = el("button", { "class": "nrb", type: "button", title: "Marquer cet article comme non retenu", text: "Non retenu" }); b.onclick = function () { var k = keyOf(a); setStatus(k, (loadStatus()[k] || {}).s === "non" ? null : "non"); }; return b; })()])
     ]);
   }
 
@@ -189,6 +231,7 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
     var head = el("section", {}, [el("header", {}, [
       el("div", { "class": "eyebrow", text: "Semaine du " + fdate(w.periode.du) + " au " + fdate(w.periode.au) }),
       el("h2", { text: all.length + " articles retenus" }),
+      el("p", { "class": "meta", id: "counts" }),
       w.note ? el("p", { "class": "meta", text: w.note }) : null
     ])]);
     main.appendChild(head);
@@ -222,6 +265,7 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
         list.appendChild(el("div", { "class": "theme" }, [el("h3", { text: t.theme }), el("div", { "class": "items" }, arts.map(function (a) { return item(a, false); }))]));
       });
       if (!shown) list.appendChild(el("p", { "class": "empty", text: "Aucun article ne correspond." }));
+      refreshStatus();
     }
     drawList();
 
@@ -233,6 +277,7 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
     }
     main.appendChild(el("footer", { text: "Sélection générée automatiquement chaque lundi à partir des métadonnées déposées par les éditeurs (Crossref) et des flux des revues, puis filtrée selon mes centres d’intérêt. Mise à jour : " + (w.genere_le || "") + "." }));
     Array.prototype.forEach.call(weeksNav.children, function (b) { b.setAttribute("aria-current", String(b.dataset.s === w.semaine)); });
+    refreshStatus();
   }
 
   fetch("data/semaines.json").then(function (r) { return r.json(); }).then(function (idx) {

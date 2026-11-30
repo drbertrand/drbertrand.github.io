@@ -165,6 +165,7 @@
           r.status.textContent = "Envoi…"; r.status.className = "";
           var tags = r.tags.value.split(/[,;\s]+/).map(function (t) { return t.trim(); }).filter(Boolean).map(function (t) { return t.charAt(0) === "#" ? t : "#" + t; });
           return sendOne(r.it, r.sel.value, tags).then(function (res) {
+            try { if (window.opener && r.it.key) window.opener.postMessage({ source: "veille-rc", key: r.it.key, ok: !!res.ok }, "https://drbertrand.github.io"); } catch (e) {}
             if (res.ok) { okN++; r.status.className = "ok"; r.status.textContent = (res.dup ? "Déjà présent : rangé" : "Importé et rangé") + (r.sel.value ? " dans « " + r.sel.options[r.sel.selectedIndex].text + " »" : "") + (tags.length ? " · " + tags.join(" ") : "") + " ✓"; }
             else { r.status.className = "ko"; r.status.textContent = "Échec : " + res.msg; }
           });
