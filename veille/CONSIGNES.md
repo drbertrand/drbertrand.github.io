@@ -101,3 +101,8 @@ Pour chaque article retenu, propose dans `readcube` le dossier où Benjamin le r
 - PHARM : `PHARM > Cannabis`, `PHARM > clin pharm` (sous-dossiers : `ClinPharm adherence`, `ClinPharm bilan medication`, `ClinPharm chirurgie`, `ClinPharm CTM`, `ClinPharm deprescription`, `ClinPharm ED`, `ClinPharm enseignement`, `ClinPharm generality`, `ClinPharm LADP`, `ClinPharm lien V-H-V`, `ClinPharm médecine`, `ClinPharm miscellaneous`, `ClinPharm pneumo`, `ClinPharm sujet âgé`, `ClinPharm ward rounds`, `consult onco`, `DDI`, `exciting tools`, `prioritisation`, `revue therapeutique`, `Validation / precription`), `PHARM > CPP`, `PHARM > Drone`, `PHARM > ED`, `PHARM > ED > ED Pharm`, `PHARM > gastro`, `PHARM > gynecol obst`, `PHARM > hemostasis`, `PHARM > ICU`, `PHARM > ICU > ICU Clin Pharm`, `PHARM > ICU > ICU pharm`, `PHARM > Logistic`, `PHARM > Medico-eco`, `PHARM > Pediatric`, `PHARM > SDIS`, `PHARM > stability / compatibility`, `PHARM > UCPC`, `PHARM > z miscellaneous pharm`, `PHARM > Zet`
 
 Écrire les sous-dossiers avec leur chemin complet, par exemple `PHARM > clin pharm > ClinPharm sujet âgé` ou `ONCO > AEs onco > neuropathy`.
+
+## Tenir compte des choix de Benjamin
+
+Ses décisions sont enregistrées sur la branche `statuts` du dépôt (fichier `veille/statuts.json`) : pour chaque article, `"s": "ok"` = intégré dans ReadCube, `"s": "non"` = non retenu. Les clés sont `doi:<doi en minuscules>` ou, sans DOI, `t:<titre simplifié>`.
+Avant de sélectionner, lis ce fichier (`git fetch --depth 1 origin statuts && git show FETCH_HEAD:veille/statuts.json`) et rapproche-le des fichiers `veille/data/*.json` pour voir quels types d'articles il garde ou écarte. Sers-t'en pour affiner la sélection et la priorisation, sans jamais modifier cette branche.

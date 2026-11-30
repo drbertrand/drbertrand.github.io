@@ -93,6 +93,8 @@ dialog ol { padding-left: 20px; display: grid; gap: 8px; margin: 12px 0; }
 .dact { display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px; }
 .dact button { font: 500 14px var(--body); border-radius: 99px; padding: 7px 14px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
 .dact button.go { background: var(--accent); border-color: var(--accent); color: #fff; }
+#syncBtn[data-s="ok"] { color: #1d6b4e; }
+#syncBtn[data-s="off"], #syncBtn[data-s="err"] { color: #b0451f; border-color: #e3c2b6; }
 #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); opacity: 0; transition: .25s; background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: 14px; max-width: min(560px, 92vw); z-index: 50; pointer-events: none; }
 #toast.on { opacity: 1; transform: translate(-50%, 0); }
 .item { position: relative; }
@@ -120,11 +122,25 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
     <div class="eyebrow">Semaines</div>
     <nav class="weeks" id="weeks" aria-label="Choisir une semaine"></nav>
     <button class="btn" id="rcHelp" type="button">Marque-page ReadCube</button>
+    <button class="btn" id="syncBtn" type="button">Synchronisation…</button>
     <a class="btn" href="https://github.com/drbertrand/drbertrand.github.io/blob/main/veille/CONSIGNES.md" target="_blank" rel="noopener">Consignes de la veille ↗</a>
     <a class="back" href="../">← drbertrand.github.io</a>
   </aside>
   <main id="main"><p class="empty">Chargement…</p></main>
 </div>
+<dialog id="syncDlg">
+  <h3>Enregistrer les coches sur tous vos appareils</h3>
+  <p>Les coches sont enregistrées dans un fichier de votre dépôt GitHub (branche « statuts »). Pour que la page puisse y écrire, collez une clé d’accès GitHub limitée à ce dépôt. À faire une fois par navigateur.</p>
+  <ol>
+    <li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com › Settings › Fine-grained tokens › Generate new token</a>.</li>
+    <li>Nom : « Veille statuts » ; expiration au choix ; <em>Repository access</em> : « Only select repositories » → <strong>drbertrand.github.io</strong>.</li>
+    <li><em>Permissions</em> → <em>Repository permissions</em> → <strong>Contents : Read and write</strong> (rien d’autre).</li>
+    <li>Générez la clé, copiez-la et collez-la ici :</li>
+  </ol>
+  <input id="tokIn" type="password" autocomplete="off" placeholder="github_pat_…" style="width:100%;font:14px var(--mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)">
+  <p class="meta">La clé reste dans ce navigateur ; elle ne permet que de modifier les fichiers de ce dépôt. Le fichier des statuts est public, comme le reste du site.</p>
+  <div class="dact"><button type="button" id="tokDel">Retirer la clé</button><button type="button" id="syncClose">Fermer</button><button type="button" class="go" id="tokSave">Enregistrer</button></div>
+</dialog>
 <dialog id="rcDlg">
   <h3>Envoyer vers ReadCube</h3>
   <p>La page de veille ne peut pas écrire directement dans ReadCube : l’envoi passe par un marque-page à installer une seule fois.</p>
@@ -155,10 +171,57 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
     toast("ReadCube s’ouvre dans un nouvel onglet : cliquez-y sur le marque-page « Ajouter à ReadCube ».");
   }
   /* Statut d'intégration (stocké dans ce navigateur) : ok = intégré dans ReadCube, non = non retenu, wait = envoi lancé */
-  var SKEY = "veilleStatus";
+  var SKEY = "veilleStatus2", TKEY = "veilleGhToken";
+  var GH = { repo: "drbertrand/drbertrand.github.io", branch: "statuts", path: "veille/statuts.json" };
   function keyOf(a) { return (a.doi ? "doi:" + a.doi.toLowerCase() : "t:" + (a.titre || "").toLowerCase().replace(/[^a-z0-9à-ÿ]/g, "").slice(0, 120)); }
-  function loadStatus() { try { return JSON.parse(localStorage.getItem(SKEY) || "{}"); } catch (e) { return {}; } }
-  function setStatus(k, s) { var m = loadStatus(); if (s) m[k] = { s: s, d: new Date().toISOString().slice(0, 10) }; else delete m[k]; try { localStorage.setItem(SKEY, JSON.stringify(m)); } catch (e) {} refreshStatus(); }
+  function rawStatus() {
+    var m = {}; try { m = JSON.parse(localStorage.getItem(SKEY) || "{}"); } catch (e) {}
+    try { var old = JSON.parse(localStorage.getItem("veilleStatus") || "null"); if (old) { var now = new Date().toISOString(); for (var k in old) if (!m[k] && old[k].s !== "wait") m[k] = { s: old[k].s, t: now }; localStorage.setItem(SKEY, JSON.stringify(m)); localStorage.removeItem("veilleStatus"); dirty = true; } } catch (e) {}
+    return m;
+  }
+  function loadStatus() { var m = rawStatus(), out = {}; for (var k in m) if (m[k] && m[k].s) out[k] = m[k]; return out; }
+  function saveRaw(m) { try { localStorage.setItem(SKEY, JSON.stringify(m)); } catch (e) {} }
+  function token() { try { return localStorage.getItem(TKEY) || ""; } catch (e) { return ""; } }
+  function merge(a, b) { var m = {}, k; for (k in a) m[k] = a[k]; for (k in b) if (!m[k] || (b[k].t || "") > (m[k].t || "")) m[k] = b[k]; return m; }
+  function b64e(str) { return btoa(unescape(encodeURIComponent(str))); }
+  function b64d(str) { return decodeURIComponent(escape(atob(str.replace(/\s/g, "")))); }
+  var dirty = false, pushTimer = null, syncState = "";
+  function setSync(st, msg) { syncState = st; var b = document.getElementById("syncBtn"); if (b) { b.textContent = msg; b.setAttribute("data-s", st); } }
+  function ghGet() {
+    var t = token();
+    if (t) return fetch("https://api.github.com/repos/" + GH.repo + "/contents/" + GH.path + "?ref=" + GH.branch + "&_=" + Date.now(), { headers: { Authorization: "Bearer " + t, Accept: "application/vnd.github+json" }, cache: "no-store" })
+      .then(function (r) { if (r.status === 401 || r.status === 403) throw new Error("clé refusée"); if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (j) { return { sha: j.sha, data: JSON.parse(b64d(j.content)) }; });
+    return fetch("https://raw.githubusercontent.com/" + GH.repo + "/" + GH.branch + "/" + GH.path + "?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (d) { return { sha: null, data: d }; });
+  }
+  function pull() {
+    return ghGet().then(function (g) {
+      saveRaw(merge(rawStatus(), (g.data && g.data.statuts) || {})); refreshStatus();
+      if (!token()) setSync("off", "Synchronisation : à activer");
+      else if (dirty) push(); else setSync("ok", "Synchronisé ✓");
+    }).catch(function (e) { setSync("err", "Synchronisation : erreur (" + e.message + ")"); });
+  }
+  function push(retry) {
+    var t = token(); if (!t) { setSync("off", "Synchronisation : à activer"); return; }
+    setSync("busy", "Synchronisation…");
+    ghGet().then(function (g) {
+      var loc = rawStatus(), m0 = {}; for (var k in loc) if (!loc[k] || loc[k].s !== "wait") m0[k] = loc[k];
+      var m = merge((g.data && g.data.statuts) || {}, m0); for (var k2 in loc) if (loc[k2] && loc[k2].s === "wait" && !(m[k2] && m[k2].s)) m[k2] = loc[k2]; saveRaw(m);
+      var pub = {}; for (var k3 in m) if (!m[k3] || m[k3].s !== "wait") pub[k3] = m[k3];
+      var body = { message: "Veille : mise à jour des statuts", branch: GH.branch, sha: g.sha, content: b64e(JSON.stringify({ version: 1, statuts: pub }, null, 1)) };
+      return fetch("https://api.github.com/repos/" + GH.repo + "/contents/" + GH.path, { method: "PUT", headers: { Authorization: "Bearer " + t, Accept: "application/vnd.github+json", "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    }).then(function (r) {
+      if (r.status === 409 && !retry) return push(true);
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      dirty = false; setSync("ok", "Synchronisé ✓"); refreshStatus();
+    }).catch(function (e) { setSync("err", "Synchronisation : erreur (" + e.message + ")"); });
+  }
+  function setStatus(k, s) {
+    var m = rawStatus(); m[k] = { s: s || null, t: new Date().toISOString() }; saveRaw(m); refreshStatus();
+    if (s === "wait") return;
+    dirty = true; clearTimeout(pushTimer); pushTimer = setTimeout(function () { push(); }, 800);
+  }
   function refreshStatus() {
     var m = loadStatus();
     Array.prototype.forEach.call(document.querySelectorAll("[data-key]"), function (node) {
@@ -193,6 +256,11 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
     pending = a; dlg.showModal();
   }
   document.getElementById("rcHelp").onclick = function () { pending = null; dlg.showModal(); };
+  var sdlg = document.getElementById("syncDlg");
+  document.getElementById("syncBtn").onclick = function () { document.getElementById("tokIn").value = token(); sdlg.showModal(); };
+  document.getElementById("syncClose").onclick = function () { sdlg.close(); };
+  document.getElementById("tokDel").onclick = function () { try { localStorage.removeItem(TKEY); } catch (e) {} document.getElementById("tokIn").value = ""; sdlg.close(); pull(); };
+  document.getElementById("tokSave").onclick = function () { var v = document.getElementById("tokIn").value.trim(); try { localStorage.setItem(TKEY, v); } catch (e) {} sdlg.close(); dirty = true; push(); };
   document.getElementById("rcClose").onclick = function () { dlg.close(); };
   document.getElementById("rcGo").onclick = function () { try { localStorage.setItem("veilleRcSetup", "1"); } catch (e) {} dlg.close(); if (pending) openRC(pending); };
 
@@ -289,7 +357,8 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
       weeksNav.appendChild(b);
     });
     var hash = location.hash.slice(1), start = list.filter(function (s) { return s.semaine === hash; })[0] || list[0];
-    load(start);
+    load(start); pull();
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) pull(); });
   }).catch(function () { main.innerHTML = "<p class='empty'>Impossible de charger les données.</p>"; });
 
   function load(s) {
