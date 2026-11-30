@@ -57,7 +57,14 @@ kbd { font: 500 10.5px/1 var(--mono); padding: 3px 5px; border-radius: 5px; bord
 #syncBtn[data-s="ok"]::before { background: var(--ok); box-shadow: 0 0 10px var(--ok); }
 #syncBtn[data-s="off"]::before, #syncBtn[data-s="err"]::before { background: var(--no); box-shadow: 0 0 10px var(--no); }
 #syncBtn[data-s="busy"]::before { background: var(--wait); }
-@media (max-width: 860px) { .hd { flex-wrap: wrap; border-radius: 22px; } .weeks { order: 9; width: 100%; } .pill .lbl { display: none; } }
+.wsel { position: relative; display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 34px 0 14px; border-radius: 999px; border: 1px solid var(--stroke2); background: var(--panel2); cursor: pointer; min-width: 0; }
+.wsel::after { content: ""; position: absolute; right: 14px; top: 13px; width: 6px; height: 6px; border-right: 1.5px solid var(--mut); border-bottom: 1.5px solid var(--mut); transform: rotate(45deg); pointer-events: none; }
+.wsel:hover { border-color: var(--ink); }
+.wsel .k { font-size: 10px; }
+.wsel select { appearance: none; -webkit-appearance: none; border: 0; background: transparent; color: var(--ink); font: 550 13px var(--sans); cursor: pointer; padding: 0; min-width: 0; max-width: 100%; text-overflow: ellipsis; }
+.wsel select:focus { outline: none; } .wsel:focus-within { outline: 2px solid var(--brand2); outline-offset: 2px; }
+.wsel option { background: var(--bg); color: var(--ink); }
+@media (max-width: 860px) { .hd { flex-wrap: wrap; border-radius: 22px; } .wsel { order: 9; width: 100%; } .wsel select { flex: 1; } .pill .lbl { display: none; } }
 
 /* Bento */
 .bento { display: grid; grid-template-columns: 1.25fr 1fr 1.5fr 1fr; gap: 14px; }
@@ -195,7 +202,7 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; }
   <header class="hd glass">
     <a class="logo" href="../site/" aria-label="Retour au site">BB</a>
     <div class="ttl"><em>Veille</em> bibliographique</div>
-    <nav class="weeks" id="weeks" aria-label="Choisir une semaine"></nav>
+    <label class="wsel"><span class="k">Semaine</span><select id="weeks" aria-label="Choisir une semaine"></select></label>
     <div class="sp"></div>
     <button class="pill" id="syncBtn" type="button"><span>Synchro…</span></button>
     <button class="pill" id="revBtn" type="button" title="Détail par revue">▦<span class="lbl"> Revues</span></button>
@@ -499,14 +506,15 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; }
     var tb = document.getElementById("revBody"); tb.innerHTML = "";
     (w.revues || []).forEach(function (r) { tb.appendChild(el("tr", {}, [el("td", { text: r.revue }), el("td", { "class": "num", text: r.paru == null ? "–" : String(r.paru) }), el("td", { "class": "num", text: String(r.retenu || 0) }), el("td", { text: r.note || "" })])); });
     document.getElementById("foot").textContent = (w.note ? w.note + " " : "") + "Sélection générée automatiquement chaque lundi (Crossref et flux des revues), filtrée selon mes centres d’intérêt. Mise à jour : " + (w.genere_le || "") + ".";
-    Array.prototype.forEach.call(weeksNav.children, function (b) { b.setAttribute("aria-current", String(b.dataset.s === w.semaine)); });
+    weeksNav.value = w.semaine;
     S.sel = null; drawBento(); drawList(true);
   }
   function load(s) { fetch("data/" + s.fichier).then(function (r) { return r.json(); }).then(render); }
   fetch("data/semaines.json").then(function (r) { return r.json(); }).then(function (idx) {
     var list = idx.semaines || [];
     if (!list.length) { listEl.innerHTML = "<p class='empty'>Aucune semaine publiée pour l’instant.</p>"; return; }
-    list.forEach(function (s) { var b = el("button", { "data-s": s.semaine, type: "button" }, ["Sem. du " + fdate(s.du).replace(/ \d{4}$/, ""), el("span", { "class": "n", text: String(s.nb || "") })]); b.onclick = function () { load(s); history.replaceState(null, "", "#" + s.semaine); }; weeksNav.appendChild(b); });
+    list.forEach(function (s) { weeksNav.appendChild(el("option", { value: s.semaine, text: "Du " + fdate(s.du).replace(/ \d{4}$/, "") + " au " + fdate(s.au) + (s.nb ? " · " + s.nb + " articles" : "") })); });
+    weeksNav.onchange = function () { var s = list.filter(function (x) { return x.semaine === weeksNav.value; })[0]; if (s) { load(s); history.replaceState(null, "", "#" + s.semaine); } };
     var hash = location.hash.slice(1), start = list.filter(function (s) { return s.semaine === hash; })[0] || list[0];
     var mk = location.hash.match(/rcok=([A-Za-z0-9_-]+)/);
     if (mk) { try { JSON.parse(b64d(mk[1].replace(/-/g, "+").replace(/_/g, "/"))).forEach(function (k) { setStatus(k, "ok"); }); toast("Articles cochés comme intégrés ✓"); } catch (e) {} history.replaceState(null, "", location.pathname); start = list[0]; }
