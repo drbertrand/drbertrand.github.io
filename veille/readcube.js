@@ -93,6 +93,7 @@
     "#vrc .t{font-weight:600}#vrc .m{color:#5a6a64;font-size:12px;font-family:ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.04em}" +
     "#vrc label{display:grid;gap:4px;font-size:12px;color:#5a6a64}#vrc select,#vrc input[type=text]{font:14px system-ui;padding:7px 10px;border:1px solid #d9e0dc;border-radius:8px;color:#15211d;background:#fff;width:100%;box-sizing:border-box}" +
     "#vrc .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:600px){#vrc .row{grid-template-columns:1fr}}" +
+    "#vrc .backp{margin:12px 0 0;font:13px system-ui;color:#5a6a64}#vrc .back{color:#1d6b4e;font-weight:600}" +
     "#vrc .act{display:flex;gap:10px;justify-content:flex-end;align-items:center}#vrc button{font:500 14px system-ui;border-radius:99px;padding:8px 16px;cursor:pointer;border:1px solid #d9e0dc;background:#fff;color:#15211d}" +
     "#vrc button.go{background:#1d6b4e;border-color:#1d6b4e;color:#fff}#vrc button:disabled{opacity:.5;cursor:default}" +
     "#vrc .warn{color:#9a5b1e;font-size:13px}#vrc .ok{color:#1d6b4e;font-weight:500}#vrc .ko{color:#b0451f;font-weight:500}#vrc .inc{display:flex;gap:6px;align-items:center;font-size:13px;color:#15211d}";
@@ -159,14 +160,14 @@
     go.onclick = function () {
       go.disabled = true; cancel.disabled = true; go.textContent = "Envoi en cours…";
       var todo = rows.filter(function (r) { return r.inc.checked; });
-      var chain = Promise.resolve(), okN = 0;
+      var chain = Promise.resolve(), okN = 0, okKeys = [];
       todo.forEach(function (r) {
         chain = chain.then(function () {
           r.status.textContent = "Envoi…"; r.status.className = "";
           var tags = r.tags.value.split(/[,;\s]+/).map(function (t) { return t.trim(); }).filter(Boolean).map(function (t) { return t.charAt(0) === "#" ? t : "#" + t; });
           return sendOne(r.it, r.sel.value, tags).then(function (res) {
             try { if (window.opener && r.it.key) window.opener.postMessage({ source: "veille-rc", key: r.it.key, ok: !!res.ok }, "https://drbertrand.github.io"); } catch (e) {}
-            if (res.ok) { okN++; r.status.className = "ok"; r.status.textContent = (res.dup ? "Déjà présent : rangé" : "Importé et rangé") + (r.sel.value ? " dans « " + r.sel.options[r.sel.selectedIndex].text + " »" : "") + (tags.length ? " · " + tags.join(" ") : "") + " ✓"; }
+            if (res.ok) { okN++; if (r.it.key) okKeys.push(r.it.key); r.status.className = "ok"; r.status.textContent = (res.dup ? "Déjà présent : rangé" : "Importé et rangé") + (r.sel.value ? " dans « " + r.sel.options[r.sel.selectedIndex].text + " »" : "") + (tags.length ? " · " + tags.join(" ") : "") + " ✓"; }
             else { r.status.className = "ko"; r.status.textContent = "Échec : " + res.msg; }
           });
         });
@@ -175,6 +176,10 @@
         go.textContent = okN + "/" + todo.length + " envoyé" + (okN > 1 ? "s" : "");
         cancel.disabled = false; cancel.textContent = "Fermer";
         try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+        if (okKeys.length) {
+          var back = el("a", { "class": "back", href: "https://drbertrand.github.io/veille/#rcok=" + btoa(unescape(encodeURIComponent(JSON.stringify(okKeys)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""), target: "_blank", text: "↩ Cocher sur la page de veille" });
+          box.appendChild(el("p", { "class": "backp" }, [back, " (si la coche verte n’apparaît pas sur la page)"]));
+        }
       });
     };
   }

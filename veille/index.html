@@ -107,6 +107,8 @@ dialog ol { padding-left: 20px; display: grid; gap: 8px; margin: 12px 0; }
 .item .t { padding-right: 30px; }
 .nrb { font: 500 12px var(--mono); color: #b0451f; background: transparent; border: 1px solid #e3c2b6; border-radius: 99px; padding: 3px 10px; cursor: pointer; }
 .nrb:hover { border-color: #b0451f; }
+.okb { font: 500 12px var(--mono); color: #1d8a4e; background: transparent; border: 1px dashed #b9d8c6; border-radius: 99px; padding: 3px 10px; cursor: pointer; }
+.okb:hover { border-style: solid; border-color: #1d8a4e; }
 .item[data-st="ok"] .rcb { background: #dff2e6; color: #1d6b4e; }
 footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1px solid var(--line); }
 </style>
@@ -232,6 +234,7 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
       ic.title = st === "ok" ? "Intégré dans ReadCube" : st === "non" ? "Non retenu" : st === "wait" ? "Envoi vers ReadCube lancé, en attente de confirmation" : "";
       nb.textContent = st === "non" ? "Annuler « non retenu »" : "Non retenu";
       rb.textContent = st === "ok" ? "✓ Dans ReadCube" : "→ ReadCube";
+      var ob = node.querySelector(".okb"); if (ob) ob.style.display = st === "ok" || st === "non" ? "none" : "";
     });
     var c = document.getElementById("counts");
     if (c && current) {
@@ -287,7 +290,7 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
       el("div", { "class": "tag" }, [a.revue + " · ", el("span", { "class": "ty", text: a.type || "" }), a.date ? el("span", { "class": "dt", text: " · " + pdate(a.date) }) : null]),
       el("div", { "class": "t", text: a.titre || a.titre_fr }),
       a.interet ? el("div", { "class": "i", text: a.interet }) : null,
-      el("div", { "class": "links" }, [link(a), (function () { var b = el("button", { "class": "rcb", type: "button", title: "Ajouter à ma bibliothèque ReadCube" + (a.readcube && a.readcube.dossier ? " (proposé : " + a.readcube.dossier + ")" : ""), text: "→ ReadCube" }); b.onclick = function () { sendToRC(a); }; return b; })(), (function () { var b = el("button", { "class": "nrb", type: "button", title: "Marquer cet article comme non retenu", text: "Non retenu" }); b.onclick = function () { var k = keyOf(a); setStatus(k, (loadStatus()[k] || {}).s === "non" ? null : "non"); }; return b; })()])
+      el("div", { "class": "links" }, [link(a), (function () { var b = el("button", { "class": "rcb", type: "button", title: "Ajouter à ma bibliothèque ReadCube" + (a.readcube && a.readcube.dossier ? " (proposé : " + a.readcube.dossier + ")" : ""), text: "→ ReadCube" }); b.onclick = function () { var k = keyOf(a); if ((loadStatus()[k] || {}).s === "ok") { if (confirm("Retirer la coche verte de cet article ?\n(Annuler pour le renvoyer vers ReadCube)")) setStatus(k, null); else sendToRC(a); return; } sendToRC(a); }; return b; })(), (function () { var b = el("button", { "class": "okb", type: "button", title: "L’article est déjà dans ma bibliothèque : cocher en vert", text: "✓ Déjà intégré" }); b.onclick = function () { setStatus(keyOf(a), "ok"); toast("Marqué comme intégré ✓"); }; return b; })(), (function () { var b = el("button", { "class": "nrb", type: "button", title: "Marquer cet article comme non retenu", text: "Non retenu" }); b.onclick = function () { var k = keyOf(a); setStatus(k, (loadStatus()[k] || {}).s === "non" ? null : "non"); }; return b; })()])
     ]);
   }
 
@@ -357,6 +360,8 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
       weeksNav.appendChild(b);
     });
     var hash = location.hash.slice(1), start = list.filter(function (s) { return s.semaine === hash; })[0] || list[0];
+    var mk = location.hash.match(/rcok=([A-Za-z0-9_-]+)/);
+    if (mk) { try { JSON.parse(b64d(mk[1].replace(/-/g, "+").replace(/_/g, "/"))).forEach(function (k) { setStatus(k, "ok"); }); toast("Articles cochés comme intégrés ✓"); } catch (e) {} history.replaceState(null, "", location.pathname); hash = ""; start = list[0]; }
     load(start); pull();
     document.addEventListener("visibilitychange", function () { if (!document.hidden) pull(); });
   }).catch(function () { main.innerHTML = "<p class='empty'>Impossible de charger les données.</p>"; });
