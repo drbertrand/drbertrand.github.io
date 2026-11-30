@@ -42,6 +42,8 @@ aside h1 { font-size: 30px; }
 .weeks .n { font: 500 12px var(--mono); color: var(--muted); margin-left: 6px; }
 @media (max-width: 880px) { .weeks { display: flex; flex-wrap: wrap; gap: 8px; } .weeks button { border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; } }
 .back { font: 500 13px var(--mono); }
+.btn { justify-self: start; display: inline-flex; gap: 8px; align-items: center; font: 500 14px var(--body); text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 99px; padding: 7px 14px; }
+.btn:hover { border-color: var(--accent); color: var(--accent); }
 main { display: grid; gap: 56px; min-width: 0; }
 section { display: grid; gap: 20px; }
 section > header { display: grid; gap: 10px; }
@@ -92,6 +94,7 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
     </div>
     <div class="eyebrow">Semaines</div>
     <nav class="weeks" id="weeks" aria-label="Choisir une semaine"></nav>
+    <a class="btn" href="https://github.com/drbertrand/drbertrand.github.io/blob/main/veille/CONSIGNES.md" target="_blank" rel="noopener">Consignes de la veille ↗</a>
     <a class="back" href="../">← drbertrand.github.io</a>
   </aside>
   <main id="main"><p class="empty">Chargement…</p></main>
