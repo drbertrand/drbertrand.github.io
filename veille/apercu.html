@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Veille bibliographique · Benjamin Bertrand</title>
+<meta name="description" content="Synthèse hebdomadaire de veille bibliographique en pharmacie clinique, oncologie, infectiologie et réanimation, sélectionnée par Benjamin Bertrand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<style>
+:root {
+  --bg: #f6f7f6; --surface: #fff; --ink: #111a17; --muted: #66746f; --faint: #9aa6a1; --line: #e4e8e6; --line2: #eef1ef;
+  --accent: #14805a; --accent-soft: #e5f4ec; --ok: #16a34a; --no: #dc2626;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --c-pc: #14805a; --c-on: #9333ea; --c-inf: #ea580c; --c-rea: #2563eb; --c-gen: #64748b; --c-tr: #ca8a04;
+  --shadow: 0 1px 2px rgba(16,24,20,.04), 0 2px 8px rgba(16,24,20,.04);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0c1110; --surface: #141b19; --ink: #e8eeeb; --muted: #93a29c; --faint: #66746f; --line: #233029; --line2: #1b2420;
+    --accent: #4ade80; --accent-soft: #15291f; --shadow: none; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 120px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 14px/1.5 var(--sans); -webkit-font-smoothing: antialiased; font-feature-settings: "cv11", "ss01"; }
+a { color: inherit; }
+button { font-family: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+[data-t="Pharmacie clinique"] { --c: var(--c-pc); } [data-t="Oncologie"] { --c: var(--c-on); } [data-t="Infectiologie"] { --c: var(--c-inf); }
+[data-t="Réanimation"] { --c: var(--c-rea); } [data-t="Revues générales"] { --c: var(--c-gen); } [data-t="Transversal"] { --c: var(--c-tr); }
+
+/* Barre du haut */
+.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--line); }
+.top .in { max-width: 1240px; margin: 0 auto; padding: 10px 20px; display: flex; gap: 14px; align-items: center; }
+.logo { width: 30px; height: 30px; border-radius: 8px; background: var(--ink); color: var(--bg); display: grid; place-items: center; font: 700 12px/1 var(--sans); text-decoration: none; flex: none; letter-spacing: .02em; }
+.brand { font-weight: 650; font-size: 15px; letter-spacing: -.01em; white-space: nowrap; }
+.brand small { font-weight: 450; color: var(--muted); margin-left: 6px; }
+.weeks { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+.weeks button { flex: none; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 12.5px; padding: 4px 10px; border-radius: 7px; cursor: pointer; }
+.weeks button[aria-current="true"] { color: var(--ink); border-color: var(--ink); font-weight: 550; }
+.weeks .n { font: 500 11px var(--mono); margin-left: 5px; opacity: .7; }
+.sp { flex: 1; }
+.tb { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 11px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 12.5px; font-weight: 500; text-decoration: none; cursor: pointer; white-space: nowrap; }
+.tb:hover { border-color: var(--faint); }
+#syncBtn::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--faint); }
+#syncBtn[data-s="ok"]::before { background: var(--ok); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ok) 20%, transparent); }
+#syncBtn[data-s="off"]::before, #syncBtn[data-s="err"]::before { background: var(--no); }
+#syncBtn[data-s="busy"]::before { background: #f59e0b; }
+@media (max-width: 760px) { .top .in { flex-wrap: wrap; padding: 8px 14px; } .brand small, .tb .lbl { display: none; } .weeks { order: 9; width: 100%; } }
+
+/* Contenu */
+main { max-width: 1240px; margin: 0 auto; padding: 22px 20px 60px; display: grid; gap: 26px; }
+.hero { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: end; justify-content: space-between; }
+.hero .k { font: 500 11.5px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.hero h1 { margin: 2px 0 0; font-size: 26px; font-weight: 700; letter-spacing: -.025em; }
+.hero h1 span { color: var(--muted); font-weight: 500; }
+.prog { min-width: 280px; flex: 0 1 420px; display: grid; gap: 7px; }
+.bar { height: 8px; border-radius: 99px; background: var(--line2); display: flex; overflow: hidden; }
+.bar i { display: block; height: 100%; transition: width .3s; } .bar .b-ok { background: var(--ok); } .bar .b-no { background: var(--no); opacity: .75; }
+.leg { display: flex; gap: 14px; font-size: 12.5px; color: var(--muted); }
+.leg b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.leg i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; vertical-align: 0; }
+.note { color: var(--muted); font-size: 12.5px; margin: 0; }
+.lab { font: 600 11.5px var(--mono); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: 0 0 10px; display: flex; gap: 8px; align-items: center; }
+
+/* Priorités */
+.prio { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 10px; }
+.card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 13px 14px 11px; display: flex; flex-direction: column; gap: 6px; box-shadow: var(--shadow); }
+.card::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; border-radius: 12px 12px 0 0; background: var(--c, var(--accent)); }
+.card .t { font-size: 14px; font-weight: 600; line-height: 1.35; letter-spacing: -.005em; padding-right: 26px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.card .i { color: var(--muted); font-size: 13px; line-height: 1.4; flex: 1; }
+.card .acts { margin-top: 2px; }
+.card .st { position: absolute; top: 12px; right: 12px; }
+
+/* Filtres */
+.filters { position: sticky; top: 51px; z-index: 10; background: var(--bg); padding: 8px 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; border-bottom: 1px solid var(--line); }
+@media (max-width: 760px) { .filters { position: static; } }
+.seg { display: inline-flex; background: var(--line2); border-radius: 9px; padding: 3px; gap: 2px; flex-wrap: wrap; }
+.seg button { border: 0; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 500; padding: 4px 10px; border-radius: 7px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
+.seg button:hover { color: var(--ink); }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.seg .d { width: 7px; height: 7px; border-radius: 50%; background: var(--c, var(--ink)); }
+.seg .n { font: 500 11px var(--mono); color: var(--faint); }
+.search { flex: 1 1 200px; min-width: 0; height: 32px; padding: 0 12px 0 32px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface) no-repeat 10px 50% / 14px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239aa6a1' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E"); color: var(--ink); font-size: 13px; }
+
+/* Liste */
+.group { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+.group + .group { margin-top: 12px; }
+.gh { display: flex; align-items: center; gap: 8px; padding: 9px 14px; font-size: 13px; font-weight: 650; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--c) 6%, var(--surface)); }
+.gh::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.gh .n { font: 500 11.5px var(--mono); color: var(--muted); font-weight: 500; }
+.row { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; padding: 10px 14px; border-top: 1px solid var(--line2); }
+.row:first-of-type { border-top: 0; }
+.gh + .row { border-top: 0; }
+.row:hover { background: color-mix(in srgb, var(--ink) 2.5%, transparent); }
+.row .t { font-size: 14px; font-weight: 600; line-height: 1.38; letter-spacing: -.005em; }
+.row .i { color: var(--muted); font-size: 13px; line-height: 1.42; margin-top: 2px; }
+.meta { font: 500 11px/1.4 var(--mono); color: var(--faint); margin-top: 3px; display: flex; flex-wrap: wrap; gap: 0 10px; }
+.meta .rv { color: var(--muted); }
+.meta .ty { color: var(--c, var(--accent)); }
+.flag { display: inline-flex; align-items: center; gap: 5px; font: 600 11px/1 var(--sans); color: var(--c); }
+.flag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
+@media (max-width: 760px) { .row { grid-template-columns: 22px minmax(0, 1fr); } .row .acts { grid-column: 2; } }
+
+/* Statut + actions */
+.st { width: 20px; height: 20px; border-radius: 50%; border: 1.5px dashed var(--line); display: grid; place-items: center; font: 700 11px/1 var(--sans); color: #fff; margin-top: 1px; }
+[data-st="ok"] .st { background: var(--ok); border: 0; }
+[data-st="non"] .st { background: var(--no); border: 0; }
+[data-st="wait"] .st { border: 1.5px solid #f59e0b; color: #f59e0b; }
+[data-st="non"] .t, [data-st="non"] .i { opacity: .45; }
+[data-st="non"] .t { text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--ink) 35%, transparent); }
+.acts { display: flex; gap: 4px; align-items: center; justify-content: flex-end; flex-wrap: wrap; }
+.ib { height: 26px; min-width: 26px; padding: 0 8px; display: inline-grid; place-items: center; border-radius: 7px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 12px; font-weight: 500; text-decoration: none; cursor: pointer; white-space: nowrap; }
+.ib:hover { color: var(--ink); border-color: var(--faint); }
+.rcb { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.rcb:hover { color: var(--bg); opacity: .85; }
+[data-st="ok"] .rcb { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.okb:hover { color: var(--ok); border-color: var(--ok); }
+.nrb:hover { color: var(--no); border-color: var(--no); }
+.row .acts { opacity: .9; }
+@media (hover: hover) { .row .acts .okb, .row .acts .nrb { opacity: 0; transition: opacity .12s; } .row:hover .acts .okb, .row:hover .acts .nrb, .row:focus-within .acts .okb, .row:focus-within .acts .nrb, [data-st="non"] .acts .nrb { opacity: 1; } }
+
+/* Tableau revues, pied */
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+details summary { cursor: pointer; font-weight: 600; font-size: 13px; }
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 8px; }
+th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line2); vertical-align: top; }
+th { font: 600 10.5px var(--mono); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+td.num { font-variant-numeric: tabular-nums; text-align: right; }
+footer { color: var(--faint); font-size: 12px; }
+.empty { color: var(--muted); padding: 14px; }
+
+/* Dialogues, toast */
+dialog { border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; max-width: 540px; background: var(--surface); color: var(--ink); box-shadow: 0 20px 50px rgba(0,0,0,.18); font-size: 14px; }
+dialog::backdrop { background: rgba(8, 14, 12, .45); backdrop-filter: blur(2px); }
+dialog h3 { font-size: 17px; margin: 0 0 8px; letter-spacing: -.01em; }
+dialog ol { padding-left: 20px; display: grid; gap: 6px; margin: 10px 0; }
+dialog a { color: var(--accent); }
+dialog .meta { font: 12.5px var(--sans); color: var(--muted); display: block; }
+.bm { display: inline-block; font-weight: 600; background: var(--accent); color: #fff !important; padding: 6px 12px; border-radius: 8px; text-decoration: none; cursor: grab; }
+.dact { display: flex; gap: 8px; justify-content: flex-end; margin-top: 14px; }
+.dact button { font-size: 13px; font-weight: 500; border-radius: 8px; padding: 7px 13px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.dact button.go { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+#toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 16px); opacity: 0; transition: .2s; background: var(--ink); color: var(--bg); padding: 9px 14px; border-radius: 10px; font-size: 13px; max-width: min(540px, 92vw); z-index: 50; pointer-events: none; }
+#toast.on { opacity: 1; transform: translate(-50%, 0); }
+</style>
+</head>
+<body>
+<div class="top"><div class="in">
+  <a class="logo" href="../site/" aria-label="Retour au site">BB</a>
+  <div class="brand">Veille biblio<small>34 revues</small></div>
+  <nav class="weeks" id="weeks" aria-label="Choisir une semaine"></nav>
+  <div class="sp"></div>
+  <button class="tb" id="syncBtn" type="button">Synchro…</button>
+  <button class="tb" id="rcHelp" type="button" title="Installer le marque-page ReadCube">⧉<span class="lbl"> Marque-page</span></button>
+  <a class="tb" href="https://github.com/drbertrand/drbertrand.github.io/blob/main/veille/CONSIGNES.md" target="_blank" rel="noopener" title="Consignes de la veille">☰<span class="lbl"> Consignes</span></a>
+  <a class="tb" href="../" title="drbertrand.github.io">←</a>
+</div></div>
+<main id="main"><p class="empty">Chargement…</p></main>
+<dialog id="syncDlg">
+  <h3>Enregistrer les coches sur tous vos appareils</h3>
+  <p>Les coches sont enregistrées dans un fichier de votre dépôt GitHub (branche « statuts »). Pour que la page puisse y écrire, collez une clé d’accès GitHub limitée à ce dépôt. À faire une fois par navigateur.</p>
+  <ol>
+    <li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com › Settings › Fine-grained tokens › Generate new token</a>.</li>
+    <li>Nom : « Veille statuts » ; expiration au choix ; <em>Repository access</em> : « Only select repositories » → <strong>drbertrand.github.io</strong>.</li>
+    <li><em>Permissions</em> → <em>Repository permissions</em> → <strong>Contents : Read and write</strong> (rien d’autre).</li>
+    <li>Générez la clé, copiez-la et collez-la ici :</li>
+  </ol>
+  <input id="tokIn" type="password" autocomplete="off" placeholder="github_pat_…" style="width:100%;font:14px var(--mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)">
+  <p class="meta">La clé reste dans ce navigateur ; elle ne permet que de modifier les fichiers de ce dépôt. Le fichier des statuts est public, comme le reste du site.</p>
+  <div class="dact"><button type="button" id="tokDel">Retirer la clé</button><button type="button" id="syncClose">Fermer</button><button type="button" class="go" id="tokSave">Enregistrer</button></div>
+</dialog>
+<dialog id="rcDlg">
+  <h3>Envoyer vers ReadCube</h3>
+  <p>La page de veille ne peut pas écrire directement dans ReadCube : l’envoi passe par un marque-page à installer une seule fois.</p>
+  <ol>
+    <li>Affichez la barre de favoris de Chrome (Ctrl/Cmd + Maj + B).</li>
+    <li>Faites glisser ce bouton dans la barre de favoris : <a class="bm" id="bmLink" href="#">Ajouter à ReadCube</a></li>
+    <li>Ensuite, à chaque article : cliquez sur « → ReadCube ». Votre bibliothèque s’ouvre ; cliquez sur le marque-page « Ajouter à ReadCube », vérifiez le dossier et les tags #, puis « Envoyer vers ReadCube ».</li>
+  </ol>
+  <p class="meta">L’article est importé par son DOI, rangé dans le dossier choisi et tagué. S’il est déjà dans votre bibliothèque, il n’est pas réimporté.</p>
+  <div class="dact"><button type="button" id="rcClose">Fermer</button><button type="button" class="go" id="rcGo">C’est installé, continuer</button></div>
+</dialog>
+<script>
+(function () {
+  var main = document.getElementById("main"), weeksNav = document.getElementById("weeks");
+  var state = { theme: "Tous", q: "", st: "all" }, current = null;
+  var RC_URL = "https://app.readcube.com/library/08103f59-ecd9-4563-b323-ae632b53b58f/all";
+  var BOOKMARKLET = "javascript:(function(){var s=document.createElement('script');s.src='https://drbertrand.github.io/veille/readcube.js?v='+Date.now();document.body.appendChild(s);})();";
+  var dlg = document.getElementById("rcDlg"), pending = null;
+  document.getElementById("bmLink").setAttribute("href", BOOKMARKLET);
+  document.getElementById("bmLink").addEventListener("click", function (e) { e.preventDefault(); alert("Faites glisser ce bouton dans votre barre de favoris (ne cliquez pas dessus ici)."); });
+  function b64url(str) { return btoa(unescape(encodeURIComponent(str))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
+  function openRC(a) {
+    var rc = a.readcube || {};
+    var payload = { items: [{ key: keyOf(a), doi: a.doi || "", titre: a.titre, revue: a.revue, date: a.date || "", dossier: rc.dossier || "", tags: rc.tags || [] }] };
+    var w = window.open(RC_URL + "#veille=" + b64url(JSON.stringify(payload)), "_blank");
+    if (!w) { location.href = RC_URL + "#veille=" + b64url(JSON.stringify(payload)); return; }
+    if ((loadStatus()[keyOf(a)] || {}).s !== "ok") setStatus(keyOf(a), "wait");
+    toast("ReadCube s’ouvre dans un nouvel onglet : cliquez-y sur le marque-page « Ajouter à ReadCube ».");
+  }
+  /* Statut d'intégration (stocké dans ce navigateur) : ok = intégré dans ReadCube, non = non retenu, wait = envoi lancé */
+  var SKEY = "veilleStatus2", TKEY = "veilleGhToken";
+  var GH = { repo: "drbertrand/drbertrand.github.io", branch: "statuts", path: "veille/statuts.json" };
+  function keyOf(a) { return (a.doi ? "doi:" + a.doi.toLowerCase() : "t:" + (a.titre || "").toLowerCase().replace(/[^a-z0-9à-ÿ]/g, "").slice(0, 120)); }
+  function rawStatus() {
+    var m = {}; try { m = JSON.parse(localStorage.getItem(SKEY) || "{}"); } catch (e) {}
+    try { var old = JSON.parse(localStorage.getItem("veilleStatus") || "null"); if (old) { var now = new Date().toISOString(); for (var k in old) if (!m[k] && old[k].s !== "wait") m[k] = { s: old[k].s, t: now }; localStorage.setItem(SKEY, JSON.stringify(m)); localStorage.removeItem("veilleStatus"); dirty = true; } } catch (e) {}
+    return m;
+  }
+  function loadStatus() { var m = rawStatus(), out = {}; for (var k in m) if (m[k] && m[k].s) out[k] = m[k]; return out; }
+  function saveRaw(m) { try { localStorage.setItem(SKEY, JSON.stringify(m)); } catch (e) {} }
+  function token() { try { return localStorage.getItem(TKEY) || ""; } catch (e) { return ""; } }
+  function merge(a, b) { var m = {}, k; for (k in a) m[k] = a[k]; for (k in b) if (!m[k] || (b[k].t || "") > (m[k].t || "")) m[k] = b[k]; return m; }
+  function b64e(str) { return btoa(unescape(encodeURIComponent(str))); }
+  function b64d(str) { return decodeURIComponent(escape(atob(str.replace(/\s/g, "")))); }
+  var dirty = false, pushTimer = null, syncState = "";
+  function setSync(st, msg) { syncState = st; var b = document.getElementById("syncBtn"); if (b) { b.textContent = { ok: "Synchronisé", off: "Activer la synchro", err: "Erreur synchro", busy: "Synchro…" }[st] || msg; b.title = msg; b.setAttribute("data-s", st); } }
+  function ghGet() {
+    var t = token();
+    if (t) return fetch("https://api.github.com/repos/" + GH.repo + "/contents/" + GH.path + "?ref=" + GH.branch + "&_=" + Date.now(), { headers: { Authorization: "Bearer " + t, Accept: "application/vnd.github+json" }, cache: "no-store" })
+      .then(function (r) { if (r.status === 401 || r.status === 403) throw new Error("clé refusée"); if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (j) { return { sha: j.sha, data: JSON.parse(b64d(j.content)) }; });
+    return fetch("https://raw.githubusercontent.com/" + GH.repo + "/" + GH.branch + "/" + GH.path + "?_=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(function (d) { return { sha: null, data: d }; });
+  }
+  function pull() {
+    return ghGet().then(function (g) {
+      saveRaw(merge(rawStatus(), (g.data && g.data.statuts) || {})); refreshStatus();
+      if (!token()) setSync("off", "Synchronisation : à activer");
+      else if (dirty) push(); else setSync("ok", "Synchronisé ✓");
+    }).catch(function (e) { setSync("err", "Synchronisation : erreur (" + e.message + ")"); });
+  }
+  function push(retry) {
+    var t = token(); if (!t) { setSync("off", "Synchronisation : à activer"); return; }
+    setSync("busy", "Synchronisation…");
+    ghGet().then(function (g) {
+      var loc = rawStatus(), m0 = {}; for (var k in loc) if (!loc[k] || loc[k].s !== "wait") m0[k] = loc[k];
+      var m = merge((g.data && g.data.statuts) || {}, m0); for (var k2 in loc) if (loc[k2] && loc[k2].s === "wait" && !(m[k2] && m[k2].s)) m[k2] = loc[k2]; saveRaw(m);
+      var pub = {}; for (var k3 in m) if (!m[k3] || m[k3].s !== "wait") pub[k3] = m[k3];
+      var body = { message: "Veille : mise à jour des statuts", branch: GH.branch, sha: g.sha, content: b64e(JSON.stringify({ version: 1, statuts: pub }, null, 1)) };
+      return fetch("https://api.github.com/repos/" + GH.repo + "/contents/" + GH.path, { method: "PUT", headers: { Authorization: "Bearer " + t, Accept: "application/vnd.github+json", "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    }).then(function (r) {
+      if (r.status === 409 && !retry) return push(true);
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      dirty = false; setSync("ok", "Synchronisé ✓"); refreshStatus();
+    }).catch(function (e) { setSync("err", "Synchronisation : erreur (" + e.message + ")"); });
+  }
+  function setStatus(k, s) {
+    var m = rawStatus(); m[k] = { s: s || null, t: new Date().toISOString() }; saveRaw(m); refreshStatus();
+    if (s === "wait") return;
+    dirty = true; clearTimeout(pushTimer); pushTimer = setTimeout(function () { push(); }, 800);
+  }
+  function refreshStatus() {
+    var m = loadStatus();
+    Array.prototype.forEach.call(document.querySelectorAll("[data-key]"), function (node) {
+      var st = (m[node.getAttribute("data-key")] || {}).s || "";
+      node.setAttribute("data-st", st);
+      var ic = node.querySelector(".st"), nb = node.querySelector(".nrb"), rb = node.querySelector(".rcb");
+      ic.textContent = st === "ok" ? "✓" : st === "non" ? "✕" : st === "wait" ? "…" : "";
+      ic.title = st === "ok" ? "Intégré dans ReadCube" : st === "non" ? "Non retenu" : st === "wait" ? "Envoi vers ReadCube lancé, en attente de confirmation" : "";
+      nb.textContent = st === "non" ? "↺" : "✕"; nb.title = st === "non" ? "Annuler « non retenu »" : "Non retenu";
+      rb.textContent = st === "ok" ? "✓ ReadCube" : "ReadCube"; rb.title = st === "ok" ? "Intégré dans ReadCube (cliquer pour retirer la coche ou renvoyer)" : rb.title;
+      var ob = node.querySelector(".okb"); if (ob) ob.style.display = st === "ok" || st === "non" ? "none" : "";
+    });
+    var c = document.getElementById("counts");
+    if (c && current) {
+      var keys = {}, ok = 0, non = 0, tot = 0;
+      (current.themes || []).forEach(function (t) { (t.articles || []).forEach(function (a) { var k = keyOf(a); if (keys[k]) return; keys[k] = 1; tot++; var st = (m[k] || {}).s; if (st === "ok") ok++; else if (st === "non") non++; }); });
+      var rest = tot - ok - non, pc = function (n) { return (tot ? 100 * n / tot : 0) + "%"; };
+      c.innerHTML = ""; c.appendChild(el("div", { "class": "bar" }, [el("i", { "class": "b-ok", style: "width:" + pc(ok) }), el("i", { "class": "b-no", style: "width:" + pc(non) })]));
+      c.appendChild(el("div", { "class": "leg" }, [
+        el("span", {}, [el("i", { style: "background:var(--ok)" }), el("b", { text: String(ok) }), " intégré" + (ok > 1 ? "s" : "")]),
+        el("span", {}, [el("i", { style: "background:var(--no);opacity:.75" }), el("b", { text: String(non) }), " non retenu" + (non > 1 ? "s" : "")]),
+        el("span", {}, [el("i", { style: "background:var(--line)" }), el("b", { text: String(rest) }), " à traiter"])]));
+      var sb = document.querySelectorAll("[data-stf]"); Array.prototype.forEach.call(sb, function (b) { var n = { all: tot, todo: rest, ok: ok, non: non }[b.getAttribute("data-stf")]; var sp = b.querySelector(".n"); if (sp) sp.textContent = String(n); });
+    }
+  }
+  window.addEventListener("message", function (e) {
+    if (e.origin !== "https://app.readcube.com" || !e.data || e.data.source !== "veille-rc") return;
+    if (e.data.key) setStatus(e.data.key, e.data.ok ? "ok" : null);
+    if (e.data.ok) toast("Intégré dans ReadCube ✓");
+  });
+  window.addEventListener("storage", function (e) { if (e.key === SKEY) refreshStatus(); });
+  function toast(msg) {
+    var t = document.getElementById("toast"); if (!t) { t = el("div", { id: "toast" }); document.body.appendChild(t); }
+    t.textContent = msg; t.className = "on"; clearTimeout(t._h); t._h = setTimeout(function () { t.className = ""; }, 7000);
+  }
+  function sendToRC(a) {
+    var ok = false; try { ok = localStorage.getItem("veilleRcSetup") === "1"; } catch (e) {}
+    if (ok) { openRC(a); return; }
+    pending = a; dlg.showModal();
+  }
+  document.getElementById("rcHelp").onclick = function () { pending = null; dlg.showModal(); };
+  var sdlg = document.getElementById("syncDlg");
+  document.getElementById("syncBtn").onclick = function () { document.getElementById("tokIn").value = token(); sdlg.showModal(); };
+  document.getElementById("syncClose").onclick = function () { sdlg.close(); };
+  document.getElementById("tokDel").onclick = function () { try { localStorage.removeItem(TKEY); } catch (e) {} document.getElementById("tokIn").value = ""; sdlg.close(); pull(); };
+  document.getElementById("tokSave").onclick = function () { var v = document.getElementById("tokIn").value.trim(); try { localStorage.setItem(TKEY, v); } catch (e) {} sdlg.close(); dirty = true; push(); };
+  document.getElementById("rcClose").onclick = function () { dlg.close(); };
+  document.getElementById("rcGo").onclick = function () { try { localStorage.setItem("veilleRcSetup", "1"); } catch (e) {} dlg.close(); if (pending) openRC(pending); };
+
+  function el(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    for (var k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return e;
+  }
+  function fdate(s) { try { return new Date(s + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }); } catch (e) { return s; } }
+  function pdate(d) {
+    if (!d) return "";
+    var m = ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."], x = d.split("-");
+    return x.length === 3 ? (+x[2]) + " " + m[+x[1] - 1] + " " + x[0] : m[+x[1] - 1] + " " + x[0];
+  }
+  function link(a) {
+    var href = a.url || (a.doi ? "https://doi.org/" + a.doi : "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(a.titre));
+    return el("a", { href: href, target: "_blank", rel: "noopener", text: a.url || a.doi ? "Lire l’article ↗" : "Rechercher dans PubMed ↗" });
+  }
+  function acts(a) {
+    return el("div", { "class": "acts" }, [
+      el("a", { "class": "ib", href: a.url || (a.doi ? "https://doi.org/" + a.doi : "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(a.titre)), target: "_blank", rel: "noopener", title: a.url || a.doi ? "Lire l’article" : "Rechercher dans PubMed", text: a.url || a.doi ? "Lire ↗" : "PubMed ↗" }),
+      (function () { var b = el("button", { "class": "ib rcb", type: "button", title: "Ajouter à ma bibliothèque ReadCube" + (a.readcube && a.readcube.dossier ? " (proposé : " + a.readcube.dossier + ")" : ""), text: "ReadCube" }); b.onclick = function () { var k = keyOf(a); if ((loadStatus()[k] || {}).s === "ok") { if (confirm("Retirer la coche verte de cet article ?\n(Annuler pour le renvoyer vers ReadCube)")) setStatus(k, null); else sendToRC(a); return; } sendToRC(a); }; return b; })(),
+      (function () { var b = el("button", { "class": "ib okb", type: "button", title: "Déjà dans ma bibliothèque : cocher en vert", text: "✓" }); b.onclick = function () { setStatus(keyOf(a), "ok"); toast("Marqué comme intégré ✓"); }; return b; })(),
+      (function () { var b = el("button", { "class": "ib nrb", type: "button", title: "Non retenu", text: "✕" }); b.onclick = function () { var k = keyOf(a); setStatus(k, (loadStatus()[k] || {}).s === "non" ? null : "non"); }; return b; })()
+    ]);
+  }
+  function metaLine(a, withTheme) {
+    return el("div", { "class": "meta" }, [withTheme && a.theme ? el("span", { "class": "flag", "data-t": a.theme, text: a.theme }) : null, el("span", { "class": "rv", text: a.revue }), a.type ? el("span", { "class": "ty", text: a.type }) : null, a.date ? el("span", { text: pdate(a.date) }) : null]);
+  }
+  function card(a) {
+    return el("article", { "class": "card", "data-key": keyOf(a), "data-t": a.theme || "" }, [
+      el("span", { "class": "st", "aria-live": "polite" }), metaLine(a, true), el("div", { "class": "t", text: a.titre }),
+      a.interet ? el("div", { "class": "i", text: a.interet }) : null, acts(a)]);
+  }
+  function item(a) {
+    return el("article", { "class": "row", "data-key": keyOf(a) }, [
+      el("span", { "class": "st", "aria-live": "polite" }),
+      el("div", {}, [el("div", { "class": "t", text: a.titre }), a.interet ? el("div", { "class": "i", text: a.interet }) : null, metaLine(a, false)]),
+      acts(a)]);
+  }
+
+  function render(w) {
+    current = w; main.innerHTML = "";
+    var all = [];
+    (w.themes || []).forEach(function (t) { (t.articles || []).forEach(function (a) { a.theme = t.theme; all.push(a); }); });
+
+    main.appendChild(el("section", { "class": "hero" }, [
+      el("div", {}, [el("div", { "class": "k", text: "Semaine du " + fdate(w.periode.du) + " au " + fdate(w.periode.au) }),
+        el("h1", {}, [String(all.length) + " articles ", el("span", { text: "retenus" })]),
+        w.note ? el("p", { "class": "note", text: w.note }) : null]),
+      el("div", { "class": "prog", id: "counts" })]));
+
+    if ((w.priorites || []).length) {
+      var p = el("div", { "class": "prio" });
+      w.priorites.forEach(function (a) { var th = (all.filter(function (x) { return keyOf(x) === keyOf(a); })[0] || {}).theme; if (!a.theme && th) a.theme = th; p.appendChild(card(a)); });
+      main.appendChild(el("section", {}, [el("h2", { "class": "lab", text: "★ À lire en priorité" }), p]));
+    }
+
+    var seg = el("div", { "class": "seg", role: "group", "aria-label": "Thème" });
+    ["Tous"].concat((w.themes || []).map(function (t) { return t.theme; })).forEach(function (name) {
+      var n = name === "Tous" ? all.length : all.filter(function (a) { return a.theme === name; }).length;
+      var b = el("button", { type: "button", "aria-pressed": String(state.theme === name), "data-t": name }, [name === "Tous" ? null : el("span", { "class": "d" }), name, el("span", { "class": "n", text: String(n) })]);
+      b.onclick = function () { state.theme = name; Array.prototype.forEach.call(seg.children, function (x) { x.setAttribute("aria-pressed", String(x === b)); }); drawList(); };
+      seg.appendChild(b);
+    });
+    var seg2 = el("div", { "class": "seg", role: "group", "aria-label": "Statut" });
+    [["all", "Tous"], ["todo", "À traiter"], ["ok", "Intégrés"], ["non", "Non retenus"]].forEach(function (o) {
+      var b = el("button", { type: "button", "data-stf": o[0], "aria-pressed": String(state.st === o[0]) }, [o[1], el("span", { "class": "n" })]);
+      b.onclick = function () { state.st = o[0]; Array.prototype.forEach.call(seg2.children, function (x) { x.setAttribute("aria-pressed", String(x === b)); }); drawList(); };
+      seg2.appendChild(b);
+    });
+    var s = el("input", { "class": "search", type: "search", placeholder: "Molécule, revue, sujet…", "aria-label": "Rechercher" });
+    s.value = state.q; s.oninput = function () { state.q = s.value; drawList(); };
+    var list = el("div");
+    main.appendChild(el("section", {}, [el("div", { "class": "filters" }, [seg, seg2, s]), el("div", { style: "height:12px" }), list]));
+
+    function drawList() {
+      list.innerHTML = ""; var q = state.q.toLowerCase().trim(), shown = 0, m = loadStatus();
+      (w.themes || []).forEach(function (t) {
+        if (state.theme !== "Tous" && t.theme !== state.theme) return;
+        var arts = (t.articles || []).filter(function (a) {
+          if (q && [a.titre, a.revue, a.interet, a.type].join(" ").toLowerCase().indexOf(q) < 0) return false;
+          var st = (m[keyOf(a)] || {}).s || "";
+          return state.st === "all" || (state.st === "todo" ? st !== "ok" && st !== "non" : st === state.st);
+        });
+        if (!arts.length) return; shown += arts.length;
+        list.appendChild(el("div", { "class": "group", "data-t": t.theme }, [el("div", { "class": "gh" }, [t.theme, el("span", { "class": "n", text: String(arts.length) })])].concat(arts.map(item))));
+      });
+      if (!shown) list.appendChild(el("p", { "class": "empty", text: "Aucun article ne correspond." }));
+      refreshStatus();
+    }
+    drawList();
+
+    if ((w.revues || []).length) {
+      var tb = el("tbody");
+      w.revues.forEach(function (r) { tb.appendChild(el("tr", {}, [el("td", { text: r.revue }), el("td", { "class": "num", text: r.paru == null ? "–" : String(r.paru) }), el("td", { "class": "num", text: String(r.retenu || 0) }), el("td", { text: r.note || "" })])); });
+      main.appendChild(el("details", {}, [el("summary", { text: "Détail par revue (" + w.revues.length + " revues)" }),
+        el("table", {}, [el("thead", {}, [el("tr", {}, [el("th", { text: "Revue" }), el("th", { text: "Parus" }), el("th", { text: "Retenus" }), el("th", { text: "Remarque" })])]), tb])]));
+    }
+    main.appendChild(el("footer", { text: "Sélection générée automatiquement chaque lundi à partir des métadonnées des éditeurs (Crossref) et des flux des revues, filtrée selon mes centres d’intérêt. Mise à jour : " + (w.genere_le || "") + "." }));
+    Array.prototype.forEach.call(weeksNav.children, function (b) { b.setAttribute("aria-current", String(b.dataset.s === w.semaine)); });
+    refreshStatus();
+  }
+
+  fetch("data/semaines.json").then(function (r) { return r.json(); }).then(function (idx) {
+    var list = idx.semaines || [];
+    if (!list.length) { main.innerHTML = "<p class='empty'>Aucune semaine publiée pour l’instant.</p>"; return; }
+    list.forEach(function (s) {
+      var b = el("button", { "data-s": s.semaine }, ["Sem. du " + fdate(s.du), el("span", { "class": "n", text: String(s.nb || "") })]);
+      b.onclick = function () { load(s); history.replaceState(null, "", "#" + s.semaine); };
+      weeksNav.appendChild(b);
+    });
+    var hash = location.hash.slice(1), start = list.filter(function (s) { return s.semaine === hash; })[0] || list[0];
+    var mk = location.hash.match(/rcok=([A-Za-z0-9_-]+)/);
+    if (mk) { try { JSON.parse(b64d(mk[1].replace(/-/g, "+").replace(/_/g, "/"))).forEach(function (k) { setStatus(k, "ok"); }); toast("Articles cochés comme intégrés ✓"); } catch (e) {} history.replaceState(null, "", location.pathname); hash = ""; start = list[0]; }
+    load(start); pull();
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) pull(); });
+  }).catch(function () { main.innerHTML = "<p class='empty'>Impossible de charger les données.</p>"; });
+
+  function load(s) {
+    fetch("data/" + s.fichier).then(function (r) { return r.json(); }).then(function (w) { state.theme = "Tous"; render(w); });
+  }
+})();
+</script>
+</body>
+</html>
