@@ -22,3 +22,8 @@ Site statique (une page `site/index.html`) dont tout le contenu est dans deux fi
 
 Pour un nouveau poster : Travaux › « Add an entry » › type Poster, année, titre, auteurs, congrès, lien PDF (Google Drive par exemple).
 L'ordre de saisie n'a pas d'importance : le site trie par année et propose filtres et recherche.
+
+## Veille bibliographique (`/veille/`)
+
+Page `veille/index.html` alimentée par `veille/data/semaines.json` (liste des semaines) et un fichier `veille/data/AAAA-MM-JJ.json` par semaine.
+Mise à jour automatique chaque lundi par une tâche planifiée Claude ; les consignes (revues, filtre, format) sont dans `veille/CONSIGNES.md`.

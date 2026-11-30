@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Veille bibliographique · Benjamin Bertrand</title>
+<meta name="description" content="Synthèse hebdomadaire de veille bibliographique en pharmacie clinique, oncologie, infectiologie et réanimation, sélectionnée par Benjamin Bertrand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Literata:opsz,wght@7..72,500;7..72,600&display=swap">
+<style>
+/* Même charte que /site/ : identité à gauche, contenu à droite ; empilé sur mobile. */
+:root {
+  --bg: #f4f6f4; --surface: #ffffff; --ink: #15211d; --muted: #5a6a64; --line: #d9e0dc;
+  --accent: #1d6b4e; --accent-soft: #e2efe8; --warm: #9a5b1e;
+  --display: "Literata", Georgia, "Times New Roman", serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f1614; --surface: #16201d; --ink: #e4ebe7; --muted: #94a59e; --line: #26332f;
+    --accent: #6cc39d; --accent-soft: #1b2e27; --warm: #e0a466; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; text-wrap: balance; margin: 0; line-height: 1.2; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 40px max(16px, env(safe-area-inset-right, 0px)) 64px max(16px, env(safe-area-inset-left, 0px));
+  display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 56px; align-items: start; }
+@media (max-width: 880px) { .wrap { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 24px 48px; } }
+aside { position: sticky; top: 24px; display: grid; gap: 22px; }
+@media (max-width: 880px) { aside { position: static; } }
+.monogram { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--bg); font: 600 22px/1 var(--display); text-decoration: none; }
+aside h1 { font-size: 30px; }
+.sub { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+.eyebrow { font: 500 12px/1 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }
+.weeks { display: grid; gap: 2px; }
+.weeks button { text-align: left; font: 15px var(--body); color: var(--muted); background: none; border: 0; border-left: 2px solid var(--line); padding: 5px 0 5px 12px; cursor: pointer; }
+.weeks button:hover { color: var(--ink); }
+.weeks button[aria-current="true"] { color: var(--ink); border-left-color: var(--accent); font-weight: 500; }
+.weeks .n { font: 500 12px var(--mono); color: var(--muted); margin-left: 6px; }
+@media (max-width: 880px) { .weeks { display: flex; flex-wrap: wrap; gap: 8px; } .weeks button { border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; } }
+.back { font: 500 13px var(--mono); }
+main { display: grid; gap: 56px; min-width: 0; }
+section { display: grid; gap: 20px; }
+section > header { display: grid; gap: 10px; }
+section h2 { font-size: 28px; }
+.meta { color: var(--muted); font-size: 14px; }
+.prio { display: grid; gap: 12px; counter-reset: p; }
+.prio > .item { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 10px; padding: 16px 18px; display: grid; gap: 4px; }
+.tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.chip { font: 500 14px var(--body); border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 6px 14px; border-radius: 99px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.chip .n { font: 500 12px var(--mono); color: var(--muted); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chip[aria-pressed="true"] .n { color: var(--bg); opacity: .7; }
+.search { flex: 1 1 220px; min-width: 0; font: 15px var(--body); padding: 8px 14px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: var(--ink); }
+.theme { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 16px; padding-top: 18px; border-top: 1px solid var(--line); }
+@media (max-width: 620px) { .theme { grid-template-columns: minmax(0, 1fr); gap: 8px; } }
+.theme > h3 { font-size: 19px; }
+.items { display: grid; gap: 18px; min-width: 0; }
+.item { display: grid; gap: 3px; min-width: 0; }
+.tag { font: 500 11px/1.3 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+.tag .ty { color: var(--warm); }
+.item .t { font-weight: 600; line-height: 1.45; }
+.item .o { color: var(--muted); font-size: 14px; font-style: italic; }
+.item .i { font-size: 15px; }
+.links { font: 500 13px var(--mono); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+td.num { font-variant-numeric: tabular-nums; text-align: right; }
+details summary { cursor: pointer; font-weight: 500; }
+.empty { color: var(--muted); }
+footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <a class="monogram" href="../site/" aria-label="Retour au site">BB</a>
+    <div>
+      <h1>Veille bibliographique</h1>
+      <p class="sub">Sélection hebdomadaire dans 34 revues : pharmacie clinique, oncologie, infectiologie, réanimation et grandes revues générales.</p>
+    </div>
+    <div class="eyebrow">Semaines</div>
+    <nav class="weeks" id="weeks" aria-label="Choisir une semaine"></nav>
+    <a class="back" href="../">← drbertrand.github.io</a>
+  </aside>
+  <main id="main"><p class="empty">Chargement…</p></main>
+</div>
+<script>
+(function () {
+  var main = document.getElementById("main"), weeksNav = document.getElementById("weeks");
+  var state = { theme: "Tous", q: "" }, current = null;
+
+  function el(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    for (var k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return e;
+  }
+  function fdate(s) { try { return new Date(s + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }); } catch (e) { return s; } }
+  function link(a) {
+    var href = a.url || (a.doi ? "https://doi.org/" + a.doi : "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(a.titre || a.titre_fr));
+    return el("a", { href: href, target: "_blank", rel: "noopener", text: a.url || a.doi ? "Lire l’article ↗" : "Rechercher dans PubMed ↗" });
+  }
+  function item(a, withTheme) {
+    return el("article", { "class": "item" }, [
+      el("div", { "class": "tag" }, [a.revue + (withTheme && a.theme ? " · " + a.theme : "") + " · ", el("span", { "class": "ty", text: a.type || "" })]),
+      el("div", { "class": "t", text: a.titre_fr || a.titre }),
+      a.titre && a.titre_fr && a.titre !== a.titre_fr ? el("div", { "class": "o", text: a.titre }) : null,
+      a.interet ? el("div", { "class": "i", text: a.interet }) : null,
+      el("div", { "class": "links" }, [link(a)])
+    ]);
+  }
+
+  function render(w) {
+    current = w; main.innerHTML = "";
+    var all = [];
+    (w.themes || []).forEach(function (t) { (t.articles || []).forEach(function (a) { a.theme = t.theme; all.push(a); }); });
+
+    var head = el("section", {}, [el("header", {}, [
+      el("div", { "class": "eyebrow", text: "Semaine du " + fdate(w.periode.du) + " au " + fdate(w.periode.au) }),
+      el("h2", { text: all.length + " articles retenus" }),
+      w.note ? el("p", { "class": "meta", text: w.note }) : null
+    ])]);
+    main.appendChild(head);
+
+    if ((w.priorites || []).length) {
+      var p = el("div", { "class": "prio" });
+      w.priorites.forEach(function (a) { p.appendChild(item(a, true)); });
+      main.appendChild(el("section", {}, [el("header", {}, [el("div", { "class": "eyebrow", text: "À lire en priorité" })]), p]));
+    }
+
+    var tools = el("div", { "class": "tools" });
+    var themes = ["Tous"].concat((w.themes || []).map(function (t) { return t.theme; }));
+    themes.forEach(function (name) {
+      var n = name === "Tous" ? all.length : all.filter(function (a) { return a.theme === name; }).length;
+      var b = el("button", { "class": "chip", "aria-pressed": String(state.theme === name) }, [name, el("span", { "class": "n", text: String(n) })]);
+      b.onclick = function () { state.theme = name; render(current); };
+      tools.appendChild(b);
+    });
+    var s = el("input", { "class": "search", type: "search", placeholder: "Rechercher (molécule, revue, sujet…)", "aria-label": "Rechercher" });
+    s.value = state.q; s.oninput = function () { state.q = s.value; drawList(); };
+    tools.appendChild(s);
+    var list = el("div");
+    main.appendChild(el("section", {}, [el("header", {}, [el("div", { "class": "eyebrow", text: "Par thème" })]), tools, list]));
+
+    function drawList() {
+      list.innerHTML = ""; var q = state.q.toLowerCase().trim(), shown = 0;
+      (w.themes || []).forEach(function (t) {
+        if (state.theme !== "Tous" && t.theme !== state.theme) return;
+        var arts = (t.articles || []).filter(function (a) { return !q || [a.titre, a.titre_fr, a.revue, a.interet, a.type].join(" ").toLowerCase().indexOf(q) >= 0; });
+        if (!arts.length) return; shown += arts.length;
+        list.appendChild(el("div", { "class": "theme" }, [el("h3", { text: t.theme }), el("div", { "class": "items" }, arts.map(function (a) { return item(a, false); }))]));
+      });
+      if (!shown) list.appendChild(el("p", { "class": "empty", text: "Aucun article ne correspond." }));
+    }
+    drawList();
+
+    if ((w.revues || []).length) {
+      var tb = el("tbody");
+      w.revues.forEach(function (r) { tb.appendChild(el("tr", {}, [el("td", { text: r.revue }), el("td", { "class": "num", text: r.paru == null ? "–" : String(r.paru) }), el("td", { "class": "num", text: String(r.retenu || 0) }), el("td", { text: r.note || "" })])); });
+      main.appendChild(el("section", {}, [el("details", {}, [el("summary", { text: "Détail par revue (" + w.revues.length + " revues)" }),
+        el("table", {}, [el("thead", {}, [el("tr", {}, [el("th", { text: "Revue" }), el("th", { text: "Parus" }), el("th", { text: "Retenus" }), el("th", { text: "Remarque" })])]), tb])])]));
+    }
+    main.appendChild(el("footer", { text: "Sélection générée automatiquement chaque lundi à partir des métadonnées déposées par les éditeurs (Crossref) et des flux des revues, puis filtrée selon mes centres d’intérêt. Mise à jour : " + (w.genere_le || "") + "." }));
+    Array.prototype.forEach.call(weeksNav.children, function (b) { b.setAttribute("aria-current", String(b.dataset.s === w.semaine)); });
+  }
+
+  fetch("data/semaines.json").then(function (r) { return r.json(); }).then(function (idx) {
+    var list = idx.semaines || [];
+    if (!list.length) { main.innerHTML = "<p class='empty'>Aucune semaine publiée pour l’instant.</p>"; return; }
+    list.forEach(function (s) {
+      var b = el("button", { "data-s": s.semaine }, ["Semaine du " + fdate(s.du), el("span", { "class": "n", text: String(s.nb || "") })]);
+      b.onclick = function () { load(s); history.replaceState(null, "", "#" + s.semaine); };
+      weeksNav.appendChild(b);
+    });
+    var hash = location.hash.slice(1), start = list.filter(function (s) { return s.semaine === hash; })[0] || list[0];
+    load(start);
+  }).catch(function () { main.innerHTML = "<p class='empty'>Impossible de charger les données.</p>"; });
+
+  function load(s) {
+    fetch("data/" + s.fichier).then(function (r) { return r.json(); }).then(function (w) { state.theme = "Tous"; render(w); });
+  }
+})();
+</script>
+</body>
+</html>
