@@ -10,7 +10,7 @@ La page `veille/index.html` affiche les fichiers de `veille/data/` ; il n'y a ri
    - Si 0 résultat, essayer l'autre ISSN ; vérifier que les résultats appartiennent bien à la revue.
    - Pour les revues sans ISSN fiable, utiliser le préfixe DOI : `https://api.crossref.org/prefixes/<préfixe>/works?filter=from-created-date:...&rows=1000&select=title,DOI,created` puis garder les DOI contenant le motif indiqué.
    - Flux RSS utilisable en complément pour Wiley : `https://onlinelibrary.wiley.com/feed/<code>/most-recent`.
-3. Filtrer selon les centres d'intérêt (voir plus bas), rédiger, écrire le JSON, ajouter la semaine EN TÊTE de `data/semaines.json`, vérifier que les deux fichiers sont du JSON valide, committer et pousser sur `main`.
+3. Filtrer selon les centres d'intérêt (voir plus bas), rédiger (titres laissés dans leur langue d'origine, jamais traduits ; la phrase d'intérêt est en français), écrire le JSON, ajouter la semaine EN TÊTE de `data/semaines.json`, vérifier que les deux fichiers sont du JSON valide, committer et pousser sur `main`.
 
 ## Revues
 
@@ -72,7 +72,7 @@ La page `veille/index.html` affiche les fichiers de `veille/data/` ; il n'y a ri
   "themes": [
     { "theme": "Pharmacie clinique", "articles": [
       { "revue": "…", "type": "Essai randomisé | Cohorte | Revue systématique | Recommandations | Cas clinique | …",
-        "titre": "titre original", "titre_fr": "titre traduit en français",
+        "titre": "titre original, NON traduit",
         "interet": "une phrase sur l'intérêt pour la pratique", "doi": "10.xxxx/…" }
     ]}
   ],

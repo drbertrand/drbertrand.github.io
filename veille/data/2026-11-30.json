@@ -1,118 +1,591 @@
 {
   "semaine": "2026-11-30",
-  "periode": { "du": "2026-11-23", "au": "2026-11-29" },
+  "periode": {
+    "du": "2026-11-23",
+    "au": "2026-11-29"
+  },
   "genere_le": "30 novembre 2026",
   "note": "Première édition : sélection réalisée à partir des derniers numéros et des articles en ligne avant parution consultés le 30 novembre 2026 (certaines revues mensuelles couvrent donc tout le mois de novembre).",
   "priorites": [
-    { "revue": "Pharmacotherapy", "type": "Étude observationnelle", "titre": "Prevalence and Characteristics of Potential QT-Interval-Prolonging Drug–Drug Interactions in Patients Receiving Oral Anticancer Drugs", "titre_fr": "Interactions allongeant le QT chez les patients sous anticancéreux oraux", "interet": "Directement utile pour les consultations pharmaceutiques en thérapies orales et l'analyse des interactions.", "theme": "Oncologie" },
-    { "revue": "Journal of Oncology Pharmacy Practice", "type": "Cohorte", "titre": "Impact of UGT1A1 genotyping on the safety of sacituzumab govitecan in metastatic triple-negative breast cancer", "titre_fr": "Génotypage UGT1A1 et tolérance du sacituzumab govitécan dans le cancer du sein triple négatif", "interet": "Argument pour un génotypage pré-thérapeutique, comme pour l'irinotécan.", "theme": "Oncologie" },
-    { "revue": "Clinical Microbiology and Infection", "type": "Analyse en sous-groupe d'essai randomisé", "titre": "Duration of antibiotic therapy for bacteraemia in immune compromised hosts — a post-hoc subgroup analysis of the BALANCE randomized clinical trial", "titre_fr": "Durée d'antibiothérapie des bactériémies chez l'immunodéprimé : sous-groupe de l'essai BALANCE", "interet": "Soutient les durées courtes y compris chez l'immunodéprimé : utile pour le bon usage.", "theme": "Infectiologie" },
-    { "revue": "European Journal of Hospital Pharmacy", "type": "Revue systématique", "titre": "Support for deprescribing in European clinical practice guidelines: a systematic review", "titre_fr": "La déprescription dans les recommandations européennes", "interet": "Base argumentaire pour les bilans de médication et la déprescription chez le sujet âgé.", "theme": "Pharmacie clinique" },
-    { "revue": "Intensive Care Medicine", "type": "Revue", "titre": "Principles of drug dosing for obese patients in the intensive care unit", "titre_fr": "Principes d'adaptation des doses chez le patient obèse en réanimation", "interet": "Référence pratique pour la validation pharmaceutique en réanimation.", "theme": "Réanimation" },
-    { "revue": "Le Pharmacien Clinicien", "type": "Article original", "titre": "Sécurisation du circuit des anticancéreux : mise en place du contrôle gravimétrique in process couplé à une traçabilité par codes Datamatrix", "titre_fr": "Sécurisation du circuit des anticancéreux : contrôle gravimétrique et traçabilité Datamatrix", "interet": "Retour d'expérience transposable à l'UCPC.", "theme": "Oncologie" }
+    {
+      "revue": "Pharmacotherapy",
+      "type": "Étude observationnelle",
+      "titre": "Prevalence and Characteristics of Potential QT-Interval-Prolonging Drug–Drug Interactions in Patients Receiving Oral Anticancer Drugs",
+      "interet": "Directement utile pour les consultations pharmaceutiques en thérapies orales et l'analyse des interactions.",
+      "theme": "Oncologie"
+    },
+    {
+      "revue": "Journal of Oncology Pharmacy Practice",
+      "type": "Cohorte",
+      "titre": "Impact of UGT1A1 genotyping on the safety of sacituzumab govitecan in metastatic triple-negative breast cancer",
+      "interet": "Argument pour un génotypage pré-thérapeutique, comme pour l'irinotécan.",
+      "theme": "Oncologie"
+    },
+    {
+      "revue": "Clinical Microbiology and Infection",
+      "type": "Analyse en sous-groupe d'essai randomisé",
+      "titre": "Duration of antibiotic therapy for bacteraemia in immune compromised hosts — a post-hoc subgroup analysis of the BALANCE randomized clinical trial",
+      "interet": "Soutient les durées courtes y compris chez l'immunodéprimé : utile pour le bon usage.",
+      "theme": "Infectiologie"
+    },
+    {
+      "revue": "European Journal of Hospital Pharmacy",
+      "type": "Revue systématique",
+      "titre": "Support for deprescribing in European clinical practice guidelines: a systematic review",
+      "interet": "Base argumentaire pour les bilans de médication et la déprescription chez le sujet âgé.",
+      "theme": "Pharmacie clinique"
+    },
+    {
+      "revue": "Intensive Care Medicine",
+      "type": "Revue",
+      "titre": "Principles of drug dosing for obese patients in the intensive care unit",
+      "interet": "Référence pratique pour la validation pharmaceutique en réanimation.",
+      "theme": "Réanimation"
+    },
+    {
+      "revue": "Le Pharmacien Clinicien",
+      "type": "Article original",
+      "titre": "Sécurisation du circuit des anticancéreux : mise en place du contrôle gravimétrique in process couplé à une traçabilité par codes Datamatrix",
+      "interet": "Retour d'expérience transposable à l'UCPC.",
+      "theme": "Oncologie"
+    }
   ],
   "themes": [
-    { "theme": "Pharmacie clinique", "articles": [
-      { "revue": "European Journal of Hospital Pharmacy", "type": "Revue systématique", "titre": "Support for deprescribing in European clinical practice guidelines: a systematic review", "titre_fr": "La déprescription dans les recommandations européennes", "interet": "Base argumentaire pour les bilans de médication." },
-      { "revue": "European Journal of Hospital Pharmacy", "type": "Étude pilote", "titre": "A pilot study investigating the clinical and financial impact of a pharmacist discharge service in a hospital setting", "titre_fr": "Impact clinique et financier d'un service pharmaceutique de sortie", "interet": "Données médico-économiques pour la conciliation de sortie." },
-      { "revue": "International Journal of Clinical Pharmacy", "type": "Revue de la portée", "titre": "Instruments for assessing healthcare professionals' knowledge, attitudes and practices regarding deprescribing: a scoping review", "titre_fr": "Outils d'évaluation des connaissances et pratiques en déprescription", "interet": "Outils pour évaluer ou former l'équipe." },
-      { "revue": "International Journal of Clinical Pharmacy", "type": "Consensus", "titre": "Development of a Core Outcome Measurement Set for studies of community pharmacist-led medication reviews in older patients with multimorbidity and polypharmacy", "titre_fr": "Critères de jugement standardisés pour les revues de médication du sujet âgé polymédiqué", "interet": "Utile pour structurer une évaluation des bilans partagés de médication." },
-      { "revue": "International Journal of Clinical Pharmacy", "type": "Cohorte", "titre": "Evaluation of clinical interventions made by pharmacists, doctors and nurses in a hospital post-discharge telephone service: a retrospective cohort study", "titre_fr": "Interventions lors d'un suivi téléphonique après la sortie", "interet": "Modèle de lien ville-hôpital." },
-      { "revue": "Annales Pharmaceutiques Françaises", "type": "Enquête transversale", "titre": "Perceptions et pratiques des pharmaciens d'officine français concernant la déprescription et la collaboration interprofessionnelle", "titre_fr": "Déprescription et collaboration interprofessionnelle : enquête auprès des officinaux", "interet": "Éclaire le versant ville des projets CEPPIM." },
-      { "revue": "Journal of Clinical Pharmacy and Therapeutics", "type": "Étude transversale", "titre": "Evaluation of Potentially Inappropriate Medication Use in Patients Aged ≥ 80 Years With Atrial Fibrillation According to STOPP Criteria Version 3 and 2023 Beers Criteria", "titre_fr": "Médicaments inappropriés après 80 ans en fibrillation atriale (STOPP v3, Beers 2023)", "interet": "Application des outils de détection en gériatrie." },
-      { "revue": "Pharmacotherapy", "type": "Revue de la portée", "titre": "Antiplatelet Use in the Setting of Therapeutic Anticoagulation: A Scoping Review", "titre_fr": "Antiagrégant associé à une anticoagulation curative", "interet": "Situation fréquente en validation pharmaceutique." },
-      { "revue": "Journal of Clinical Pharmacy and Therapeutics", "type": "Cas-témoins", "titre": "Evaluating the Direct Costs of Clinically Relevant Medication Errors in Hospitalized Patients: A Case–Control Study From a Swiss Hospital Group", "titre_fr": "Coût direct des erreurs médicamenteuses à l'hôpital", "interet": "Argument médico-économique pour la pharmacie clinique." },
-      { "revue": "European Journal of Hospital Pharmacy", "type": "Synthèse", "titre": "ICU Y-site compatibility at standardised infusion concentrations: method-stratified synthesis and practical chart", "titre_fr": "Compatibilités en Y en réanimation aux concentrations standardisées, avec un tableau pratique", "interet": "Outil directement utilisable par l'équipe." }
-    ]},
-    { "theme": "Oncologie", "articles": [
-      { "revue": "Pharmacotherapy", "type": "Étude observationnelle", "titre": "Prevalence and Characteristics of Potential QT-Interval-Prolonging Drug–Drug Interactions in Patients Receiving Oral Anticancer Drugs", "titre_fr": "Interactions allongeant le QT sous anticancéreux oraux", "interet": "Consultations en thérapies orales." },
-      { "revue": "Journal of Oncology Pharmacy Practice", "type": "Cohorte", "titre": "Impact of UGT1A1 genotyping on the safety of sacituzumab govitecan in metastatic triple-negative breast cancer", "titre_fr": "Génotypage UGT1A1 et tolérance du sacituzumab govitécan", "interet": "Pharmacogénétique en pratique." },
-      { "revue": "Journal of Oncology Pharmacy Practice", "type": "Méta-analyse et pharmacovigilance", "titre": "Proton pump inhibitors use and the efficacy and safety of immune checkpoint inhibitors in non-small cell lung cancer: A meta-analysis and FAERS pharmacovigilance study", "titre_fr": "IPP et efficacité des immunothérapies dans le CBNPC", "interet": "Argument pour déprescrire les IPP sous immunothérapie." },
-      { "revue": "Journal of Oncology Pharmacy Practice", "type": "Étude observationnelle", "titre": "The association between anti-acid use and tyrosine kinase inhibitor–induced hepatotoxicity", "titre_fr": "Antiacides et hépatotoxicité des inhibiteurs de tyrosine kinase", "interet": "Interactions des thérapies orales." },
-      { "revue": "Cancer Chemotherapy and Pharmacology", "type": "Revue", "titre": "Restriction and uncertainty burden in 2020–2025 FDA-approved oral targeted small-molecule anticancer agents: the acid-reducing agent phenotype framework", "titre_fr": "Thérapies ciblées orales et antiacides : un cadre d'évaluation", "interet": "Grille utile pour les consultations." },
-      { "revue": "Journal of Oncology Pharmacy Practice", "type": "Démarche qualité", "titre": "Improved oral anticancer medication (OAM) adherence/toxicity assessment documentation: A quality improvement initiative", "titre_fr": "Mieux documenter l'adhésion et la toxicité des anticancéreux oraux", "interet": "Transposable à l'hôpital de jour thérapies orales." },
-      { "revue": "Journal of Oncology Pharmacy Practice", "type": "Étude descriptive", "titre": "Pharmacist-led interventions associated with symptoms identified by electronic patient-reported outcome battery: A descriptive study", "titre_fr": "Interventions pharmaceutiques déclenchées par les symptômes signalés en ligne par les patients", "interet": "Télésuivi des patients sous thérapies orales." },
-      { "revue": "Journal of Oncology Pharmacy Practice", "type": "Étude rétrospective", "titre": "Characteristics and management of oxaliplatin hypersensitivity", "titre_fr": "Hypersensibilité à l'oxaliplatine", "interet": "Gestion des réactions en hôpital de jour." },
-      { "revue": "Cancer Chemotherapy and Pharmacology", "type": "Série de cas", "titre": "Same-day, one-bag rapid desensitization for pertuzumab hypersensitivity: a case series", "titre_fr": "Désensibilisation rapide au pertuzumab en une seule poche", "interet": "Protocole simple à évaluer localement." },
-      { "revue": "Annals of Oncology", "type": "Essai de phase III (mise à jour)", "titre": "Sustained benefit of adjuvant olaparib in women with germline BRCA1- and BRCA2-associated high-risk HER2-negative early breast cancer: updated results from the OlympiA phase III trial", "titre_fr": "Olaparib adjuvant : résultats actualisés d'OlympiA", "interet": "Thérapie orale suivie en consultation." },
-      { "revue": "Journal of Clinical Oncology", "type": "Étude nationale", "titre": "Insurance and Cost-Related Access Barriers to Specialty Oral Anticancer Medications for Blood Cancers in a Nationwide Sample of Medicare and Commercially Insured Patients", "titre_fr": "Freins d'accès aux anticancéreux oraux de spécialité en hématologie", "interet": "Contexte américain, mais réflexion sur l'accès aux thérapies orales." },
-      { "revue": "NEJM", "type": "Essai randomisé", "titre": "Sacituzumab Tirumotecan plus Pembrolizumab in PD-L1–Negative Advanced NSCLC", "titre_fr": "Sacituzumab tirumotécan et pembrolizumab dans le CBNPC PD-L1 négatif", "interet": "Nouvelle option thérapeutique dans le CBNPC." },
-      { "revue": "Lancet Oncology", "type": "Recommandations", "titre": "Reporting health-related quality of life in randomised clinical trials evaluating adjuvant systemic therapy: recommendations of Common-Sense Oncology and the European Organisation for Research and Treatment of Cancer", "titre_fr": "Rapporter la qualité de vie dans les essais adjuvants (Common Sense Oncology et EORTC)", "interet": "Soins de support et lecture critique." },
-      { "revue": "Le Pharmacien Clinicien", "type": "Article original", "titre": "Sécurisation du circuit des anticancéreux : mise en place du contrôle gravimétrique in process couplé à une traçabilité par codes Datamatrix", "titre_fr": "Contrôle gravimétrique et traçabilité Datamatrix des anticancéreux", "interet": "Sécurisation de l'UCPC." },
-      { "revue": "Journal of Oncology Pharmacy Practice", "type": "Étude multicentrique", "titre": "Canadian monitoring program of the surface contamination with 11 antineoplastic drugs in 131 centres", "titre_fr": "Contamination des surfaces par 11 anticancéreux (131 centres)", "interet": "Sécurité du personnel en UCPC." },
-      { "revue": "European Journal of Hospital Pharmacy", "type": "Revue", "titre": "Drug–drug interactions in adjuvant and neoadjuvant breast cancer therapy", "titre_fr": "Interactions dans les traitements adjuvants et néoadjuvants du cancer du sein", "interet": "Consultations en oncologie mammaire." }
-    ]},
-    { "theme": "Infectiologie", "articles": [
-      { "revue": "Clinical Microbiology and Infection", "type": "Analyse en sous-groupe", "titre": "Duration of antibiotic therapy for bacteraemia in immune compromised hosts — a post-hoc subgroup analysis of the BALANCE randomized clinical trial", "titre_fr": "Durée d'antibiothérapie des bactériémies chez l'immunodéprimé (BALANCE)", "interet": "Durées courtes." },
-      { "revue": "Clinical Microbiology and Infection", "type": "Cohorte nationale", "titre": "Impact of repeated auditing in antimicrobial stewardship programs on prescribing appropriateness: a ten-year observational cohort study of a national surveillance program", "titre_fr": "Dix ans d'audits répétés en bon usage des antibiotiques", "interet": "Méthode d'évaluation du bon usage." },
-      { "revue": "Clinical Microbiology and Infection", "type": "Commentaire", "titre": "Delabelling is necessary but not sufficient: the implementation gap in β-lactam allergy management", "titre_fr": "Allergie aux bêta-lactamines : délabelliser ne suffit pas", "interet": "Mise en œuvre de la délabellisation." },
-      { "revue": "Clinical Microbiology and Infection", "type": "PK de population", "titre": "Optimizing dalbavancin dosing for complicated methicillin-resistant Staphylococcus aureus infections: a multicentre population pharmacokinetic study", "titre_fr": "Adaptation des doses de dalbavancine dans les infections à SARM", "interet": "Schémas d'administration de la dalbavancine." },
-      { "revue": "Journal of Antimicrobial Chemotherapy", "type": "Étude PK", "titre": "Rethinking amoxicillin dosing in the ICU: the predominant role of renal function in drug exposure", "titre_fr": "Amoxicilline en réanimation : le rôle de la fonction rénale", "interet": "Adaptation des doses en réanimation." },
-      { "revue": "Journal of Antimicrobial Chemotherapy", "type": "Étude comparative", "titre": "Early enteral versus continued intravenous trimethoprim/sulfamethoxazole for Pneumocystis jirovecii pneumonia in critically ill adults: a comparative effectiveness study", "titre_fr": "Relais entéral précoce du cotrimoxazole dans la pneumocystose en réanimation", "interet": "Relais IV-oral." },
-      { "revue": "Journal of Antimicrobial Chemotherapy", "type": "Émulation d'essai cible", "titre": "Ceftriaxone versus amikacin for the treatment of complicated urinary tract infections: a target trial emulation study", "titre_fr": "Ceftriaxone ou amikacine dans les infections urinaires compliquées", "interet": "Choix de l'antibiothérapie probabiliste." },
-      { "revue": "Journal of Antimicrobial Chemotherapy", "type": "Enquête internationale", "titre": "Suppressive antibiotic therapy in severe infections: a global survey of current prescribing trends and practices", "titre_fr": "Antibiothérapie suppressive prolongée : pratiques mondiales", "interet": "Infections ostéo-articulaires et sur matériel." },
-      { "revue": "Pharmacotherapy", "type": "Cohorte", "titre": "Cefepime Pharmacodynamic Target Attainment and Neurotoxicity Thresholds in Critical Illness", "titre_fr": "Céfépime : cibles pharmacodynamiques et seuils de neurotoxicité", "interet": "Suivi des concentrations en réanimation." },
-      { "revue": "Pharmacotherapy", "type": "Score prédictif", "titre": "Development and External Validation of a Clinical Risk Score for Amikacin-Associated Acute Kidney Injury", "titre_fr": "Score de risque d'insuffisance rénale aiguë sous amikacine", "interet": "Sécurisation des aminosides." },
-      { "revue": "International Journal of Antimicrobial Agents", "type": "Cohorte", "titre": "Do predictors of vancomycin trough concentration non-attainment differ for subtherapeutic and supratherapeutic levels? A 9-year stratified analysis in critically ill patients", "titre_fr": "Facteurs associés aux concentrations de vancomycine hors cible en réanimation", "interet": "Suivi thérapeutique de la vancomycine." },
-      { "revue": "Antimicrobial Agents and Chemotherapy", "type": "Modélisation", "titre": "A machine learning framework for precision dosing of daptomycin across diverse disease states", "titre_fr": "Apprentissage automatique pour adapter la dose de daptomycine", "interet": "IA appliquée à l'adaptation des doses." },
-      { "revue": "Infectious Diseases Now", "type": "Article original", "titre": "Parenteral administration of antibiotics: time-consuming and costly?", "titre_fr": "Antibiothérapie parentérale : coûteuse en temps et en argent ?", "interet": "Argument pour le relais oral." },
-      { "revue": "Clinical Infectious Diseases", "type": "Cohorte", "titre": "A New Paradigm for Clostridioides difficile Infection: Atypical Presentations Correlating to Acute Gastrointestinal Dysmotility Are Associated With Increased Mortality", "titre_fr": "C. difficile sans diarrhée : un tableau associé à une surmortalité", "interet": "Penser au diagnostic devant un iléus." },
-      { "revue": "Lancet Infectious Diseases", "type": "Essai randomisé", "titre": "Nirmatrelvir–ritonavir targeting viral persistence in post-COVID-19 condition (long COVID) in the USA (RECOVER-VITAL): a randomised, double-blind, placebo-controlled, phase 2 trial", "titre_fr": "Nirmatrelvir-ritonavir dans le COVID long (RECOVER-VITAL)", "interet": "Antiviraux et interactions (ritonavir)." }
-    ]},
-    { "theme": "Réanimation", "articles": [
-      { "revue": "Intensive Care Medicine", "type": "Revue", "titre": "Principles of drug dosing for obese patients in the intensive care unit", "titre_fr": "Adaptation des doses chez l'obèse en réanimation", "interet": "Validation pharmaceutique." },
-      { "revue": "Intensive Care Medicine", "type": "Essai randomisé", "titre": "Efficacy and safety of oliceridine versus remifentanil for analgesia in mechanically ventilated critically ill adults (CO-ROAM)", "titre_fr": "Oliceridine ou rémifentanil pour l'analgésie sous ventilation (CO-ROAM)", "interet": "Analgésie-sédation en réanimation." },
-      { "revue": "Intensive Care Medicine", "type": "Méta-analyse", "titre": "Sodium bicarbonate therapy for metabolic acidosis in critically ill patients: a Bayesian systematic review and meta-analysis of randomised controlled trials", "titre_fr": "Bicarbonate de sodium dans l'acidose métabolique", "interet": "Bon usage d'un médicament fréquent." },
-      { "revue": "Critical Care", "type": "Méta-analyse", "titre": "Impact of early beta-lactam renal dosing on the clinical outcomes of septic critically ill patients having sepsis-related acute kidney injury", "titre_fr": "Adaptation rénale précoce des bêta-lactamines dans l'insuffisance rénale aiguë septique", "interet": "Ne pas sous-doser les 48 premières heures." },
-      { "revue": "Critical Care", "type": "Commentaire", "titre": "Limited antimicrobial sequestration during ECMO does not exclude clinically relevant underexposure: the role of therapeutic drug monitoring", "titre_fr": "Antimicrobiens sous ECMO : intérêt des dosages", "interet": "Suivi thérapeutique sous ECMO." },
-      { "revue": "Annals of Intensive Care", "type": "Cohorte", "titre": "High-dose versus standard-dose intermittent meropenem in critically ill patients: An observational cohort study", "titre_fr": "Méropénème à forte dose ou à dose standard en réanimation", "interet": "Posologie des carbapénèmes." },
-      { "revue": "Annals of Intensive Care", "type": "Essai de phase 3", "titre": "Efficacy and safety of ilaprazole for stress ulcer-associated upper gastrointestinal bleeding prophylaxis in critically ill patients", "titre_fr": "Ilaprazole en prévention de l'ulcère de stress", "interet": "Prévention de l'ulcère de stress." },
-      { "revue": "Médecine Intensive Réanimation", "type": "Mise au point", "titre": "Gestion des immunosuppresseurs chez les transplantés rénaux en réanimation", "titre_fr": "Immunosuppresseurs chez le transplanté rénal en réanimation", "interet": "Interactions et suivi des concentrations." },
-      { "revue": "Médecine Intensive Réanimation", "type": "Mise au point", "titre": "Anticorps bispécifiques en onco-hématologie", "titre_fr": "Anticorps bispécifiques en onco-hématologie", "interet": "Toxicités (relargage cytokinique) vues en réanimation." },
-      { "revue": "Resuscitation", "type": "Registre", "titre": "Amiodarone after conversion from a non-shockable to a shockable rhythm in out-of-hospital cardiac arrest: A propensity score-matched analysis from the German resuscitation registry", "titre_fr": "Amiodarone après passage en rythme choquable dans l'arrêt cardiaque", "interet": "Médicaments de l'urgence vitale." }
-    ]},
-    { "theme": "Transversal", "articles": [
-      { "revue": "Journal de Pharmacie Clinique", "type": "Article original", "titre": "Evaluating supervised learning for predicting medication non-adherence using prescription data alone: An analysis of the PREMAGE cohort", "titre_fr": "Prédire la non-observance par apprentissage automatique à partir des seules prescriptions (PREMAGE)", "interet": "IA appliquée au médicament : en lien avec le COPIL IA." },
-      { "revue": "JAPhA", "type": "Étude d'évaluation", "titre": "Performance of large language models on narrow therapeutic index drug monitoring: Implications for clinical pharmacy practice", "titre_fr": "Grands modèles de langage et suivi des médicaments à marge thérapeutique étroite", "interet": "Limites et apports des LLM en pharmacie clinique." },
-      { "revue": "Journal de Pharmacie Clinique", "type": "Article", "titre": "Pharmaticiens : faire le pont entre pharmacie clinique et informatique de santé", "titre_fr": "Pharmaticiens : le pont entre pharmacie clinique et informatique de santé", "interet": "Systèmes d'information et entrepôt de données." },
-      { "revue": "Resuscitation", "type": "Étude observationnelle", "titre": "Survival after out of hospital cardiac arrest in relation to AED usage in a multi response system including AED equipped drones", "titre_fr": "Défibrillateurs livrés par drones et survie après arrêt cardiaque", "interet": "Drones et réponse préhospitalière." },
-      { "revue": "European Journal of Hospital Pharmacy", "type": "Lettre", "titre": "Drug shortages: A critical challenge in the era of automated intravenous compounding", "titre_fr": "Pénuries et préparation automatisée des injectables", "interet": "Ruptures d'approvisionnement." }
-    ]}
+    {
+      "theme": "Pharmacie clinique",
+      "articles": [
+        {
+          "revue": "European Journal of Hospital Pharmacy",
+          "type": "Revue systématique",
+          "titre": "Support for deprescribing in European clinical practice guidelines: a systematic review",
+          "interet": "Base argumentaire pour les bilans de médication."
+        },
+        {
+          "revue": "European Journal of Hospital Pharmacy",
+          "type": "Étude pilote",
+          "titre": "A pilot study investigating the clinical and financial impact of a pharmacist discharge service in a hospital setting",
+          "interet": "Données médico-économiques pour la conciliation de sortie."
+        },
+        {
+          "revue": "International Journal of Clinical Pharmacy",
+          "type": "Revue de la portée",
+          "titre": "Instruments for assessing healthcare professionals' knowledge, attitudes and practices regarding deprescribing: a scoping review",
+          "interet": "Outils pour évaluer ou former l'équipe."
+        },
+        {
+          "revue": "International Journal of Clinical Pharmacy",
+          "type": "Consensus",
+          "titre": "Development of a Core Outcome Measurement Set for studies of community pharmacist-led medication reviews in older patients with multimorbidity and polypharmacy",
+          "interet": "Utile pour structurer une évaluation des bilans partagés de médication."
+        },
+        {
+          "revue": "International Journal of Clinical Pharmacy",
+          "type": "Cohorte",
+          "titre": "Evaluation of clinical interventions made by pharmacists, doctors and nurses in a hospital post-discharge telephone service: a retrospective cohort study",
+          "interet": "Modèle de lien ville-hôpital."
+        },
+        {
+          "revue": "Annales Pharmaceutiques Françaises",
+          "type": "Enquête transversale",
+          "titre": "Perceptions et pratiques des pharmaciens d'officine français concernant la déprescription et la collaboration interprofessionnelle",
+          "interet": "Éclaire le versant ville des projets CEPPIM."
+        },
+        {
+          "revue": "Journal of Clinical Pharmacy and Therapeutics",
+          "type": "Étude transversale",
+          "titre": "Evaluation of Potentially Inappropriate Medication Use in Patients Aged ≥ 80 Years With Atrial Fibrillation According to STOPP Criteria Version 3 and 2023 Beers Criteria",
+          "interet": "Application des outils de détection en gériatrie."
+        },
+        {
+          "revue": "Pharmacotherapy",
+          "type": "Revue de la portée",
+          "titre": "Antiplatelet Use in the Setting of Therapeutic Anticoagulation: A Scoping Review",
+          "interet": "Situation fréquente en validation pharmaceutique."
+        },
+        {
+          "revue": "Journal of Clinical Pharmacy and Therapeutics",
+          "type": "Cas-témoins",
+          "titre": "Evaluating the Direct Costs of Clinically Relevant Medication Errors in Hospitalized Patients: A Case–Control Study From a Swiss Hospital Group",
+          "interet": "Argument médico-économique pour la pharmacie clinique."
+        },
+        {
+          "revue": "European Journal of Hospital Pharmacy",
+          "type": "Synthèse",
+          "titre": "ICU Y-site compatibility at standardised infusion concentrations: method-stratified synthesis and practical chart",
+          "interet": "Outil directement utilisable par l'équipe."
+        }
+      ]
+    },
+    {
+      "theme": "Oncologie",
+      "articles": [
+        {
+          "revue": "Pharmacotherapy",
+          "type": "Étude observationnelle",
+          "titre": "Prevalence and Characteristics of Potential QT-Interval-Prolonging Drug–Drug Interactions in Patients Receiving Oral Anticancer Drugs",
+          "interet": "Consultations en thérapies orales."
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Cohorte",
+          "titre": "Impact of UGT1A1 genotyping on the safety of sacituzumab govitecan in metastatic triple-negative breast cancer",
+          "interet": "Pharmacogénétique en pratique."
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Méta-analyse et pharmacovigilance",
+          "titre": "Proton pump inhibitors use and the efficacy and safety of immune checkpoint inhibitors in non-small cell lung cancer: A meta-analysis and FAERS pharmacovigilance study",
+          "interet": "Argument pour déprescrire les IPP sous immunothérapie."
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Étude observationnelle",
+          "titre": "The association between anti-acid use and tyrosine kinase inhibitor–induced hepatotoxicity",
+          "interet": "Interactions des thérapies orales."
+        },
+        {
+          "revue": "Cancer Chemotherapy and Pharmacology",
+          "type": "Revue",
+          "titre": "Restriction and uncertainty burden in 2020–2025 FDA-approved oral targeted small-molecule anticancer agents: the acid-reducing agent phenotype framework",
+          "interet": "Grille utile pour les consultations."
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Démarche qualité",
+          "titre": "Improved oral anticancer medication (OAM) adherence/toxicity assessment documentation: A quality improvement initiative",
+          "interet": "Transposable à l'hôpital de jour thérapies orales."
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Étude descriptive",
+          "titre": "Pharmacist-led interventions associated with symptoms identified by electronic patient-reported outcome battery: A descriptive study",
+          "interet": "Télésuivi des patients sous thérapies orales."
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Étude rétrospective",
+          "titre": "Characteristics and management of oxaliplatin hypersensitivity",
+          "interet": "Gestion des réactions en hôpital de jour."
+        },
+        {
+          "revue": "Cancer Chemotherapy and Pharmacology",
+          "type": "Série de cas",
+          "titre": "Same-day, one-bag rapid desensitization for pertuzumab hypersensitivity: a case series",
+          "interet": "Protocole simple à évaluer localement."
+        },
+        {
+          "revue": "Annals of Oncology",
+          "type": "Essai de phase III (mise à jour)",
+          "titre": "Sustained benefit of adjuvant olaparib in women with germline BRCA1- and BRCA2-associated high-risk HER2-negative early breast cancer: updated results from the OlympiA phase III trial",
+          "interet": "Thérapie orale suivie en consultation."
+        },
+        {
+          "revue": "Journal of Clinical Oncology",
+          "type": "Étude nationale",
+          "titre": "Insurance and Cost-Related Access Barriers to Specialty Oral Anticancer Medications for Blood Cancers in a Nationwide Sample of Medicare and Commercially Insured Patients",
+          "interet": "Contexte américain, mais réflexion sur l'accès aux thérapies orales."
+        },
+        {
+          "revue": "NEJM",
+          "type": "Essai randomisé",
+          "titre": "Sacituzumab Tirumotecan plus Pembrolizumab in PD-L1–Negative Advanced NSCLC",
+          "interet": "Nouvelle option thérapeutique dans le CBNPC."
+        },
+        {
+          "revue": "Lancet Oncology",
+          "type": "Recommandations",
+          "titre": "Reporting health-related quality of life in randomised clinical trials evaluating adjuvant systemic therapy: recommendations of Common-Sense Oncology and the European Organisation for Research and Treatment of Cancer",
+          "interet": "Soins de support et lecture critique."
+        },
+        {
+          "revue": "Le Pharmacien Clinicien",
+          "type": "Article original",
+          "titre": "Sécurisation du circuit des anticancéreux : mise en place du contrôle gravimétrique in process couplé à une traçabilité par codes Datamatrix",
+          "interet": "Sécurisation de l'UCPC."
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Étude multicentrique",
+          "titre": "Canadian monitoring program of the surface contamination with 11 antineoplastic drugs in 131 centres",
+          "interet": "Sécurité du personnel en UCPC."
+        },
+        {
+          "revue": "European Journal of Hospital Pharmacy",
+          "type": "Revue",
+          "titre": "Drug–drug interactions in adjuvant and neoadjuvant breast cancer therapy",
+          "interet": "Consultations en oncologie mammaire."
+        }
+      ]
+    },
+    {
+      "theme": "Infectiologie",
+      "articles": [
+        {
+          "revue": "Clinical Microbiology and Infection",
+          "type": "Analyse en sous-groupe",
+          "titre": "Duration of antibiotic therapy for bacteraemia in immune compromised hosts — a post-hoc subgroup analysis of the BALANCE randomized clinical trial",
+          "interet": "Durées courtes."
+        },
+        {
+          "revue": "Clinical Microbiology and Infection",
+          "type": "Cohorte nationale",
+          "titre": "Impact of repeated auditing in antimicrobial stewardship programs on prescribing appropriateness: a ten-year observational cohort study of a national surveillance program",
+          "interet": "Méthode d'évaluation du bon usage."
+        },
+        {
+          "revue": "Clinical Microbiology and Infection",
+          "type": "Commentaire",
+          "titre": "Delabelling is necessary but not sufficient: the implementation gap in β-lactam allergy management",
+          "interet": "Mise en œuvre de la délabellisation."
+        },
+        {
+          "revue": "Clinical Microbiology and Infection",
+          "type": "PK de population",
+          "titre": "Optimizing dalbavancin dosing for complicated methicillin-resistant Staphylococcus aureus infections: a multicentre population pharmacokinetic study",
+          "interet": "Schémas d'administration de la dalbavancine."
+        },
+        {
+          "revue": "Journal of Antimicrobial Chemotherapy",
+          "type": "Étude PK",
+          "titre": "Rethinking amoxicillin dosing in the ICU: the predominant role of renal function in drug exposure",
+          "interet": "Adaptation des doses en réanimation."
+        },
+        {
+          "revue": "Journal of Antimicrobial Chemotherapy",
+          "type": "Étude comparative",
+          "titre": "Early enteral versus continued intravenous trimethoprim/sulfamethoxazole for Pneumocystis jirovecii pneumonia in critically ill adults: a comparative effectiveness study",
+          "interet": "Relais IV-oral."
+        },
+        {
+          "revue": "Journal of Antimicrobial Chemotherapy",
+          "type": "Émulation d'essai cible",
+          "titre": "Ceftriaxone versus amikacin for the treatment of complicated urinary tract infections: a target trial emulation study",
+          "interet": "Choix de l'antibiothérapie probabiliste."
+        },
+        {
+          "revue": "Journal of Antimicrobial Chemotherapy",
+          "type": "Enquête internationale",
+          "titre": "Suppressive antibiotic therapy in severe infections: a global survey of current prescribing trends and practices",
+          "interet": "Infections ostéo-articulaires et sur matériel."
+        },
+        {
+          "revue": "Pharmacotherapy",
+          "type": "Cohorte",
+          "titre": "Cefepime Pharmacodynamic Target Attainment and Neurotoxicity Thresholds in Critical Illness",
+          "interet": "Suivi des concentrations en réanimation."
+        },
+        {
+          "revue": "Pharmacotherapy",
+          "type": "Score prédictif",
+          "titre": "Development and External Validation of a Clinical Risk Score for Amikacin-Associated Acute Kidney Injury",
+          "interet": "Sécurisation des aminosides."
+        },
+        {
+          "revue": "International Journal of Antimicrobial Agents",
+          "type": "Cohorte",
+          "titre": "Do predictors of vancomycin trough concentration non-attainment differ for subtherapeutic and supratherapeutic levels? A 9-year stratified analysis in critically ill patients",
+          "interet": "Suivi thérapeutique de la vancomycine."
+        },
+        {
+          "revue": "Antimicrobial Agents and Chemotherapy",
+          "type": "Modélisation",
+          "titre": "A machine learning framework for precision dosing of daptomycin across diverse disease states",
+          "interet": "IA appliquée à l'adaptation des doses."
+        },
+        {
+          "revue": "Infectious Diseases Now",
+          "type": "Article original",
+          "titre": "Parenteral administration of antibiotics: time-consuming and costly?",
+          "interet": "Argument pour le relais oral."
+        },
+        {
+          "revue": "Clinical Infectious Diseases",
+          "type": "Cohorte",
+          "titre": "A New Paradigm for Clostridioides difficile Infection: Atypical Presentations Correlating to Acute Gastrointestinal Dysmotility Are Associated With Increased Mortality",
+          "interet": "Penser au diagnostic devant un iléus."
+        },
+        {
+          "revue": "Lancet Infectious Diseases",
+          "type": "Essai randomisé",
+          "titre": "Nirmatrelvir–ritonavir targeting viral persistence in post-COVID-19 condition (long COVID) in the USA (RECOVER-VITAL): a randomised, double-blind, placebo-controlled, phase 2 trial",
+          "interet": "Antiviraux et interactions (ritonavir)."
+        }
+      ]
+    },
+    {
+      "theme": "Réanimation",
+      "articles": [
+        {
+          "revue": "Intensive Care Medicine",
+          "type": "Revue",
+          "titre": "Principles of drug dosing for obese patients in the intensive care unit",
+          "interet": "Validation pharmaceutique."
+        },
+        {
+          "revue": "Intensive Care Medicine",
+          "type": "Essai randomisé",
+          "titre": "Efficacy and safety of oliceridine versus remifentanil for analgesia in mechanically ventilated critically ill adults (CO-ROAM)",
+          "interet": "Analgésie-sédation en réanimation."
+        },
+        {
+          "revue": "Intensive Care Medicine",
+          "type": "Méta-analyse",
+          "titre": "Sodium bicarbonate therapy for metabolic acidosis in critically ill patients: a Bayesian systematic review and meta-analysis of randomised controlled trials",
+          "interet": "Bon usage d'un médicament fréquent."
+        },
+        {
+          "revue": "Critical Care",
+          "type": "Méta-analyse",
+          "titre": "Impact of early beta-lactam renal dosing on the clinical outcomes of septic critically ill patients having sepsis-related acute kidney injury",
+          "interet": "Ne pas sous-doser les 48 premières heures."
+        },
+        {
+          "revue": "Critical Care",
+          "type": "Commentaire",
+          "titre": "Limited antimicrobial sequestration during ECMO does not exclude clinically relevant underexposure: the role of therapeutic drug monitoring",
+          "interet": "Suivi thérapeutique sous ECMO."
+        },
+        {
+          "revue": "Annals of Intensive Care",
+          "type": "Cohorte",
+          "titre": "High-dose versus standard-dose intermittent meropenem in critically ill patients: An observational cohort study",
+          "interet": "Posologie des carbapénèmes."
+        },
+        {
+          "revue": "Annals of Intensive Care",
+          "type": "Essai de phase 3",
+          "titre": "Efficacy and safety of ilaprazole for stress ulcer-associated upper gastrointestinal bleeding prophylaxis in critically ill patients",
+          "interet": "Prévention de l'ulcère de stress."
+        },
+        {
+          "revue": "Médecine Intensive Réanimation",
+          "type": "Mise au point",
+          "titre": "Gestion des immunosuppresseurs chez les transplantés rénaux en réanimation",
+          "interet": "Interactions et suivi des concentrations."
+        },
+        {
+          "revue": "Médecine Intensive Réanimation",
+          "type": "Mise au point",
+          "titre": "Anticorps bispécifiques en onco-hématologie",
+          "interet": "Toxicités (relargage cytokinique) vues en réanimation."
+        },
+        {
+          "revue": "Resuscitation",
+          "type": "Registre",
+          "titre": "Amiodarone after conversion from a non-shockable to a shockable rhythm in out-of-hospital cardiac arrest: A propensity score-matched analysis from the German resuscitation registry",
+          "interet": "Médicaments de l'urgence vitale."
+        }
+      ]
+    },
+    {
+      "theme": "Transversal",
+      "articles": [
+        {
+          "revue": "Journal de Pharmacie Clinique",
+          "type": "Article original",
+          "titre": "Evaluating supervised learning for predicting medication non-adherence using prescription data alone: An analysis of the PREMAGE cohort",
+          "interet": "IA appliquée au médicament : en lien avec le COPIL IA."
+        },
+        {
+          "revue": "JAPhA",
+          "type": "Étude d'évaluation",
+          "titre": "Performance of large language models on narrow therapeutic index drug monitoring: Implications for clinical pharmacy practice",
+          "interet": "Limites et apports des LLM en pharmacie clinique."
+        },
+        {
+          "revue": "Journal de Pharmacie Clinique",
+          "type": "Article",
+          "titre": "Pharmaticiens : faire le pont entre pharmacie clinique et informatique de santé",
+          "interet": "Systèmes d'information et entrepôt de données."
+        },
+        {
+          "revue": "Resuscitation",
+          "type": "Étude observationnelle",
+          "titre": "Survival after out of hospital cardiac arrest in relation to AED usage in a multi response system including AED equipped drones",
+          "interet": "Drones et réponse préhospitalière."
+        },
+        {
+          "revue": "European Journal of Hospital Pharmacy",
+          "type": "Lettre",
+          "titre": "Drug shortages: A critical challenge in the era of automated intravenous compounding",
+          "interet": "Ruptures d'approvisionnement."
+        }
+      ]
+    }
   ],
   "revues": [
-    { "revue": "Pharmacotherapy", "paru": 13, "retenu": 4 },
-    { "revue": "International Journal of Clinical Pharmacy", "paru": 32, "retenu": 3 },
-    { "revue": "British Journal of Clinical Pharmacology", "paru": 60, "retenu": 0, "note": "Numéro thématique pharmaco-économie" },
-    { "revue": "Journal of Clinical Pharmacy and Therapeutics", "paru": 20, "retenu": 2 },
-    { "revue": "JAPhA", "paru": 35, "retenu": 1, "note": "Lu sur ScienceDirect (CAPTCHA sur japha.org)" },
-    { "revue": "European Journal of Hospital Pharmacy", "paru": 26, "retenu": 4 },
-    { "revue": "Annales Pharmaceutiques Françaises", "paru": 70, "retenu": 1 },
-    { "revue": "Le Pharmacien Clinicien", "paru": 25, "retenu": 1 },
-    { "revue": "Journal de Pharmacie Clinique", "paru": 10, "retenu": 2 },
-    { "revue": "Cancer Chemotherapy and Pharmacology", "paru": 20, "retenu": 2 },
-    { "revue": "Journal of Oncology Pharmacy Practice", "paru": 37, "retenu": 7 },
-    { "revue": "Nature Reviews Cancer", "paru": 10, "retenu": 0 },
-    { "revue": "Lancet Oncology", "paru": 37, "retenu": 1 },
-    { "revue": "Journal of Clinical Oncology", "paru": 40, "retenu": 1 },
-    { "revue": "JAMA Oncology", "paru": 29, "retenu": 0 },
-    { "revue": "Annals of Oncology", "paru": 17, "retenu": 1 },
-    { "revue": "Lancet Infectious Diseases", "paru": 38, "retenu": 1 },
-    { "revue": "Clinical Infectious Diseases", "paru": 45, "retenu": 1 },
-    { "revue": "Clinical Microbiology and Infection", "paru": 33, "retenu": 4 },
-    { "revue": "Journal of Antimicrobial Chemotherapy", "paru": 32, "retenu": 4 },
-    { "revue": "International Journal of Antimicrobial Agents", "paru": 37, "retenu": 1 },
-    { "revue": "Antimicrobial Agents and Chemotherapy", "paru": 23, "retenu": 1 },
-    { "revue": "Infectious Diseases Now", "paru": 11, "retenu": 1 },
-    { "revue": "AJRCCM", "paru": 60, "retenu": 0 },
-    { "revue": "Intensive Care Medicine", "paru": 60, "retenu": 3 },
-    { "revue": "Critical Care Medicine", "paru": 20, "retenu": 0 },
-    { "revue": "Chest", "paru": 64, "retenu": 0 },
-    { "revue": "Resuscitation", "paru": 51, "retenu": 2 },
-    { "revue": "Annals of Intensive Care", "paru": null, "retenu": 2, "note": "Volume continu 2026 (Elsevier)" },
-    { "revue": "Critical Care", "paru": 20, "retenu": 2 },
-    { "revue": "Médecine Intensive Réanimation", "paru": 11, "retenu": 2 },
-    { "revue": "NEJM", "paru": 25, "retenu": 1 },
-    { "revue": "Lancet", "paru": 27, "retenu": 0 },
-    { "revue": "JAMA", "paru": 40, "retenu": 0 }
+    {
+      "revue": "Pharmacotherapy",
+      "paru": 13,
+      "retenu": 4
+    },
+    {
+      "revue": "International Journal of Clinical Pharmacy",
+      "paru": 32,
+      "retenu": 3
+    },
+    {
+      "revue": "British Journal of Clinical Pharmacology",
+      "paru": 60,
+      "retenu": 0,
+      "note": "Numéro thématique pharmaco-économie"
+    },
+    {
+      "revue": "Journal of Clinical Pharmacy and Therapeutics",
+      "paru": 20,
+      "retenu": 2
+    },
+    {
+      "revue": "JAPhA",
+      "paru": 35,
+      "retenu": 1,
+      "note": "Lu sur ScienceDirect (CAPTCHA sur japha.org)"
+    },
+    {
+      "revue": "European Journal of Hospital Pharmacy",
+      "paru": 26,
+      "retenu": 4
+    },
+    {
+      "revue": "Annales Pharmaceutiques Françaises",
+      "paru": 70,
+      "retenu": 1
+    },
+    {
+      "revue": "Le Pharmacien Clinicien",
+      "paru": 25,
+      "retenu": 1
+    },
+    {
+      "revue": "Journal de Pharmacie Clinique",
+      "paru": 10,
+      "retenu": 2
+    },
+    {
+      "revue": "Cancer Chemotherapy and Pharmacology",
+      "paru": 20,
+      "retenu": 2
+    },
+    {
+      "revue": "Journal of Oncology Pharmacy Practice",
+      "paru": 37,
+      "retenu": 7
+    },
+    {
+      "revue": "Nature Reviews Cancer",
+      "paru": 10,
+      "retenu": 0
+    },
+    {
+      "revue": "Lancet Oncology",
+      "paru": 37,
+      "retenu": 1
+    },
+    {
+      "revue": "Journal of Clinical Oncology",
+      "paru": 40,
+      "retenu": 1
+    },
+    {
+      "revue": "JAMA Oncology",
+      "paru": 29,
+      "retenu": 0
+    },
+    {
+      "revue": "Annals of Oncology",
+      "paru": 17,
+      "retenu": 1
+    },
+    {
+      "revue": "Lancet Infectious Diseases",
+      "paru": 38,
+      "retenu": 1
+    },
+    {
+      "revue": "Clinical Infectious Diseases",
+      "paru": 45,
+      "retenu": 1
+    },
+    {
+      "revue": "Clinical Microbiology and Infection",
+      "paru": 33,
+      "retenu": 4
+    },
+    {
+      "revue": "Journal of Antimicrobial Chemotherapy",
+      "paru": 32,
+      "retenu": 4
+    },
+    {
+      "revue": "International Journal of Antimicrobial Agents",
+      "paru": 37,
+      "retenu": 1
+    },
+    {
+      "revue": "Antimicrobial Agents and Chemotherapy",
+      "paru": 23,
+      "retenu": 1
+    },
+    {
+      "revue": "Infectious Diseases Now",
+      "paru": 11,
+      "retenu": 1
+    },
+    {
+      "revue": "AJRCCM",
+      "paru": 60,
+      "retenu": 0
+    },
+    {
+      "revue": "Intensive Care Medicine",
+      "paru": 60,
+      "retenu": 3
+    },
+    {
+      "revue": "Critical Care Medicine",
+      "paru": 20,
+      "retenu": 0
+    },
+    {
+      "revue": "Chest",
+      "paru": 64,
+      "retenu": 0
+    },
+    {
+      "revue": "Resuscitation",
+      "paru": 51,
+      "retenu": 2
+    },
+    {
+      "revue": "Annals of Intensive Care",
+      "paru": null,
+      "retenu": 2,
+      "note": "Volume continu 2026 (Elsevier)"
+    },
+    {
+      "revue": "Critical Care",
+      "paru": 20,
+      "retenu": 2
+    },
+    {
+      "revue": "Médecine Intensive Réanimation",
+      "paru": 11,
+      "retenu": 2
+    },
+    {
+      "revue": "NEJM",
+      "paru": 25,
+      "retenu": 1
+    },
+    {
+      "revue": "Lancet",
+      "paru": 27,
+      "retenu": 0
+    },
+    {
+      "revue": "JAMA",
+      "paru": 40,
+      "retenu": 0
+    }
   ]
 }

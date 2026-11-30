@@ -102,14 +102,13 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
   }
   function fdate(s) { try { return new Date(s + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }); } catch (e) { return s; } }
   function link(a) {
-    var href = a.url || (a.doi ? "https://doi.org/" + a.doi : "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(a.titre || a.titre_fr));
+    var href = a.url || (a.doi ? "https://doi.org/" + a.doi : "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(a.titre));
     return el("a", { href: href, target: "_blank", rel: "noopener", text: a.url || a.doi ? "Lire l’article ↗" : "Rechercher dans PubMed ↗" });
   }
   function item(a, withTheme) {
     return el("article", { "class": "item" }, [
       el("div", { "class": "tag" }, [a.revue + (withTheme && a.theme ? " · " + a.theme : "") + " · ", el("span", { "class": "ty", text: a.type || "" })]),
-      el("div", { "class": "t", text: a.titre_fr || a.titre }),
-      a.titre && a.titre_fr && a.titre !== a.titre_fr ? el("div", { "class": "o", text: a.titre }) : null,
+      el("div", { "class": "t", text: a.titre || a.titre_fr }),
       a.interet ? el("div", { "class": "i", text: a.interet }) : null,
       el("div", { "class": "links" }, [link(a)])
     ]);
@@ -151,7 +150,7 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
       list.innerHTML = ""; var q = state.q.toLowerCase().trim(), shown = 0;
       (w.themes || []).forEach(function (t) {
         if (state.theme !== "Tous" && t.theme !== state.theme) return;
-        var arts = (t.articles || []).filter(function (a) { return !q || [a.titre, a.titre_fr, a.revue, a.interet, a.type].join(" ").toLowerCase().indexOf(q) >= 0; });
+        var arts = (t.articles || []).filter(function (a) { return !q || [a.titre, a.revue, a.interet, a.type].join(" ").toLowerCase().indexOf(q) >= 0; });
         if (!arts.length) return; shown += arts.length;
         list.appendChild(el("div", { "class": "theme" }, [el("h3", { text: t.theme }), el("div", { "class": "items" }, arts.map(function (a) { return item(a, false); }))]));
       });
