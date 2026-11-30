@@ -49,6 +49,13 @@ section h2 { font-size: 28px; }
 .meta { color: var(--muted); font-size: 14px; }
 .prio { display: grid; gap: 12px; counter-reset: p; }
 .prio > .item { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 10px; padding: 16px 18px; display: grid; gap: 4px; }
+.flag { justify-self: start; font: 500 12px/1 var(--body); padding: 4px 10px; border-radius: 99px; color: #fff; background: var(--fc, var(--accent)); margin-bottom: 4px; }
+.flag[data-t="Pharmacie clinique"] { --fc: #1d6b4e; }
+.flag[data-t="Oncologie"] { --fc: #8a3b8f; }
+.flag[data-t="Infectiologie"] { --fc: #b0451f; }
+.flag[data-t="Réanimation"] { --fc: #2f5d9e; }
+.flag[data-t="Revues générales"] { --fc: #5a6a64; }
+.flag[data-t="Transversal"] { --fc: #8a6d12; }
 .tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .chip { font: 500 14px var(--body); border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 6px 14px; border-radius: 99px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
 .chip .n { font: 500 12px var(--mono); color: var(--muted); }
@@ -107,7 +114,8 @@ footer { color: var(--muted); font-size: 13px; padding-top: 24px; border-top: 1p
   }
   function item(a, withTheme) {
     return el("article", { "class": "item" }, [
-      el("div", { "class": "tag" }, [a.revue + (withTheme && a.theme ? " · " + a.theme : "") + " · ", el("span", { "class": "ty", text: a.type || "" })]),
+      withTheme && a.theme ? el("span", { "class": "flag", "data-t": a.theme, text: a.theme }) : null,
+      el("div", { "class": "tag" }, [a.revue + " · ", el("span", { "class": "ty", text: a.type || "" })]),
       el("div", { "class": "t", text: a.titre || a.titre_fr }),
       a.interet ? el("div", { "class": "i", text: a.interet }) : null,
       el("div", { "class": "links" }, [link(a)])
