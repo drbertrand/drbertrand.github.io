@@ -75,7 +75,7 @@ La page `veille/index.html` affiche les fichiers de `veille/data/` ; il n'y a ri
         "titre": "titre original, NON traduit",
         "interet": "une phrase sur l'intérêt pour la pratique", "doi": "10.xxxx/…",
         "date": "AAAA-MM-JJ (date de mise en ligne : published-online, sinon created dans Crossref)",
-        "readcube": { "dossier": "chemin exact d'un dossier ReadCube (liste ci-dessous)", "tags": ["#dci", "…"] } }
+        "readcube": { "dossier": "chemin exact d'un dossier ReadCube (liste ci-dessous)", "dossiers": ["facultatif : dossier principal puis 1 ou 2 dossiers supplémentaires"], "tags": ["#dci", "…"] } }
     ]}
   ],
   "revues": [ { "revue": "…", "paru": 12, "retenu": 2, "note": "facultatif" } ]
@@ -90,7 +90,7 @@ Entrée à ajouter en tête de `data/semaines.json` : `{ "semaine": "…", "du":
 
 Pour chaque article retenu, propose dans `readcube` le dossier où Benjamin le rangerait et les tags #. Il valide ou corrige dans ReadCube avant l'envoi.
 
-**Logique de rangement** : par pathologie pour l'infectiologie (ID) et l'oncologie (ONCO), par type d'activité pharmaceutique pour la pharmacie (PHARM). Un seul dossier, le plus précis possible. En cas de doute : `À trier`.
+**Logique de rangement** : par pathologie pour l'infectiologie (ID) et l'oncologie (ONCO), par type d'activité pharmaceutique pour la pharmacie (PHARM). Un dossier principal, le plus précis possible ; si l'article relève clairement de deux ou trois dossiers (par exemple un effet indésirable d'une thérapie orale), ajoute `dossiers` avec le dossier principal en premier puis les autres (3 au maximum). En cas de doute : `À trier`.
 
 **Tags** : un tag `#` par médicament étudié, en DCI anglaise minuscule, en réutilisant ses graphies (#pip-taz, #cefta-avi, #ceftolo-taz, #T-DXd, #T-DM1, #HCQ, #TMP-SMX, #amikacine, #cefepim, #amphoB, #5FU…). Toutes les chimiothérapies cytotoxiques classiques sont regroupées sous `#cytotox` (pas de tag par molécule) ; les conjugués anticorps-médicament gardent leur nom. Autres tags existants utilisables : #DDI, #oncOral, #IPP, #PRO, #adherence, #deprescribing, #PIM, #allergy, #ATBduration, #BLactam, #stability, #guidelines, #biosimilar, #CAR-T.
 

@@ -65,7 +65,7 @@
     }).catch(function () { return null; });
   }
 
-  function sendOne(item, listId, tags) {
+  function sendOne(item, listIds, tags) {
     var res = { item: item, ok: false, msg: "" };
     return resolveDoi(item).then(function (doi) {
       if (!doi) throw new Error("DOI introuvable : importez cet article à la main");
@@ -79,7 +79,7 @@
     }).then(function (id) {
       if (!id) throw new Error("article importé mais introuvable ensuite");
       var steps = [];
-      if (listId) steps.push(api("/collections/" + state.cid + "/lists/" + listId + "/add_items", { method: "POST", body: { item_ids: [id] } }));
+      (listIds || []).forEach(function (listId) { steps.push(api("/collections/" + state.cid + "/lists/" + listId + "/add_items", { method: "POST", body: { item_ids: [id] } })); });
       if (tags.length) steps.push(api("/collections/" + state.cid + "/bulk_single", { method: "POST", body: { type: "item", action_name: "add_tags", data: [{ id: id, data: { tags: tags } }] } }));
       return Promise.all(steps);
     }).then(function () { res.ok = true; return res; }, function (e) { res.msg = e.message; return res; });
@@ -136,6 +136,9 @@
       sel.appendChild(el("option", { value: "", text: "— Aucun dossier —" }));
       state.lists.forEach(function (l) { var o = el("option", { value: l.id, text: l.path }); if (l.path.toLowerCase() === wanted) { o.selected = true; found = true; } sel.appendChild(o); });
       if (!found) { var tr = state.byPath["à trier"]; if (tr) sel.value = tr; }
+      var extra = (it.dossiers || []).slice(1);
+      function mkSel(want) { var x = el("select"); x.appendChild(el("option", { value: "", text: "— Aucun —" })); state.lists.forEach(function (l) { var o = el("option", { value: l.id, text: l.path }); if (want && l.path.toLowerCase() === want.toLowerCase()) o.selected = true; x.appendChild(o); }); return x; }
+      var sel2 = mkSel(extra[0]), sel3 = mkSel(extra[1]);
       var tags = el("input", { type: "text", list: "vrc-tags", value: (it.tags || []).join(", "), placeholder: "#molécule, #autre (séparés par des virgules)" });
       var inc = el("input", { type: "checkbox" }); inc.checked = true;
       var dup = it.doi && state.doiIndex && state.doiIndex[it.doi.toLowerCase()];
@@ -147,11 +150,12 @@
         !it.doi ? el("div", { "class": "warn", text: "Pas de DOI transmis : il sera recherché dans Crossref à partir du titre." }) : null,
         it.dossier && !found ? el("div", { "class": "warn", text: "Dossier proposé introuvable (« " + it.dossier + " ») : vérifiez le choix." }) : null,
         el("div", { "class": "row" }, [el("label", {}, ["Dossier", sel]), el("label", {}, ["Tags #", tags])]),
+        el("div", { "class": "row" }, [el("label", {}, ["2e dossier (facultatif)", sel2]), el("label", {}, ["3e dossier (facultatif)", sel3])]),
         items.length > 1 ? el("label", { "class": "inc" }, [inc, "Inclure cet article"]) : null,
         status
       ]);
       box.appendChild(card);
-      return { it: it, sel: sel, tags: tags, inc: inc, status: status };
+      return { it: it, sel: sel, sels: [sel, sel2, sel3], tags: tags, inc: inc, status: status };
     });
     var go = el("button", { "class": "go", text: items.length > 1 ? "Envoyer vers ReadCube" : "Envoyer vers ReadCube" });
     var cancel = el("button", { text: "Annuler" });
@@ -165,9 +169,10 @@
         chain = chain.then(function () {
           r.status.textContent = "Envoi…"; r.status.className = "";
           var tags = r.tags.value.split(/[,;\s]+/).map(function (t) { return t.trim(); }).filter(Boolean).map(function (t) { return t.charAt(0) === "#" ? t : "#" + t; });
-          return sendOne(r.it, r.sel.value, tags).then(function (res) {
+          var ids = [], names = []; r.sels.forEach(function (x) { if (x.value && ids.indexOf(x.value) < 0) { ids.push(x.value); names.push("« " + x.options[x.selectedIndex].text + " »"); } });
+          return sendOne(r.it, ids, tags).then(function (res) {
             try { if (window.opener && r.it.key) window.opener.postMessage({ source: "veille-rc", key: r.it.key, ok: !!res.ok }, "https://drbertrand.github.io"); } catch (e) {}
-            if (res.ok) { okN++; if (r.it.key) okKeys.push(r.it.key); r.status.className = "ok"; r.status.textContent = (res.dup ? "Déjà présent : rangé" : "Importé et rangé") + (r.sel.value ? " dans « " + r.sel.options[r.sel.selectedIndex].text + " »" : "") + (tags.length ? " · " + tags.join(" ") : "") + " ✓"; }
+            if (res.ok) { okN++; if (r.it.key) okKeys.push(r.it.key); r.status.className = "ok"; r.status.textContent = (res.dup ? "Déjà présent : rangé" : "Importé et rangé") + (names.length ? " dans " + names.join(", ") : "") + (tags.length ? " · " + tags.join(" ") : "") + " ✓"; }
             else { r.status.className = "ko"; r.status.textContent = "Échec : " + res.msg; }
           });
         });

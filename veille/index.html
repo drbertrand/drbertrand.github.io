@@ -273,7 +273,7 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; }
   function b64url(str) { return btoa(unescape(encodeURIComponent(str))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
   function openRC(a) {
     var rc = a.readcube || {};
-    var payload = { items: [{ key: keyOf(a), doi: a.doi || "", titre: a.titre, revue: a.revue, date: a.date || "", dossier: rc.dossier || "", tags: rc.tags || [] }] };
+    var payload = { items: [{ key: keyOf(a), doi: a.doi || "", titre: a.titre, revue: a.revue, date: a.date || "", dossier: rc.dossier || "", dossiers: rc.dossiers || (rc.dossier ? [rc.dossier] : []), tags: rc.tags || [] }] };
     var w = window.open(RC_URL + "#veille=" + b64url(JSON.stringify(payload)), "_blank");
     if (!w) { location.href = RC_URL + "#veille=" + b64url(JSON.stringify(payload)); return; }
     if ((loadStatus()[keyOf(a)] || {}).s !== "ok") setStatus(keyOf(a), "wait");
