@@ -195,6 +195,14 @@ th { font: 500 10.5px var(--mono); letter-spacing: .07em; text-transform: upperc
 td.num { text-align: right; font-variant-numeric: tabular-nums; }
 #toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 16px); opacity: 0; transition: .2s; background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 12px; font-size: 13px; font-weight: 500; z-index: 60; pointer-events: none; max-width: 92vw; }
 #toast.on { opacity: 1; transform: translate(-50%, 0); }
+.absh { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.abss a { font: 500 11px var(--mono); color: var(--brand2); text-decoration: none; }
+.abs p { margin: 0 0 8px; font-size: 14px; line-height: 1.6; color: color-mix(in srgb, var(--ink) 88%, var(--mut)); }
+.abs p:last-child { margin-bottom: 0; }
+.abs b { font-weight: 650; color: var(--ink); }
+.abs .absw { color: var(--mut); font-style: italic; }
+.blk.clip .abs { max-height: 220px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
+.absm { justify-self: start; border: 0; background: none; color: var(--brand2); font-size: 12.5px; font-weight: 550; cursor: pointer; padding: 0; }
 </style>
 </head>
 <body>
@@ -452,6 +460,68 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; }
     if (kind === "non") { setStatus(k, s === "non" ? null : "non"); if (s !== "non") { toast("Écarté"); nextTodo(); } return; }
     if (kind === "reset") setStatus(k, null);
   }
+
+  /* ---------- Résumé (abstract) : PubMed, puis Crossref, chargé à la demande ---------- */
+  var ABS = {};
+  try { ABS = JSON.parse(sessionStorage.getItem("veilleAbs") || "{}"); } catch (e) {}
+  function normT(t) { return (t || "").toLowerCase().replace(/<[^>]+>/g, "").replace(/[^a-z0-9]/g, ""); }
+  function sameT(a, b) { a = normT(a); b = normT(b); if (!a || !b) return false; var n = Math.min(a.length, b.length, 60); return a.slice(0, n) === b.slice(0, n); }
+  var EU = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
+  function fromPubmed(a) {
+    var term = a.doi ? a.doi + "[doi]" : a.titre.toLowerCase().replace(/[^a-z0-9à-ÿ\s-]/g, " ").split(/\s+/).filter(function (x) { return x.length > 3; }).slice(0, 10).map(function (x) { return x + "[ti]"; }).join(" AND ");
+    return fetch(EU + "esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=" + encodeURIComponent(term)).then(function (r) { return r.json(); }).then(function (j) {
+      var ids = (j.esearchresult || {}).idlist || []; if (!ids.length) return null;
+      return fetch(EU + "efetch.fcgi?db=pubmed&retmode=xml&id=" + ids.join(",")).then(function (r) { return r.text(); }).then(function (x) {
+        var d = new DOMParser().parseFromString(x, "text/xml"), arts = d.getElementsByTagName("PubmedArticle");
+        for (var i = 0; i < arts.length; i++) {
+          var A = arts[i], ti = (A.getElementsByTagName("ArticleTitle")[0] || {}).textContent || "";
+          if (!a.doi && !sameT(ti, a.titre)) continue;
+          var parts = Array.prototype.map.call(A.getElementsByTagName("AbstractText"), function (n) { return { l: n.getAttribute("Label") || "", t: n.textContent.trim() }; }).filter(function (p) { return p.t; });
+          var pmid = (A.getElementsByTagName("PMID")[0] || {}).textContent || "", doi = "";
+          Array.prototype.forEach.call(A.getElementsByTagName("ArticleId"), function (n) { if (n.getAttribute("IdType") === "doi") doi = n.textContent.trim(); });
+          return { src: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/" + pmid + "/", parts: parts, doi: doi };
+        }
+        return null;
+      });
+    });
+  }
+  function fromCrossref(a, doi) {
+    var u = doi ? "https://api.crossref.org/works/" + encodeURIComponent(doi) : "https://api.crossref.org/works?rows=3&select=DOI,title,abstract&query.bibliographic=" + encodeURIComponent(a.titre);
+    return fetch(u).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j) return null; var items = j.message.items || [j.message];
+      for (var i = 0; i < items.length; i++) {
+        var it = items[i]; if (!doi && !sameT((it.title || [""])[0], a.titre)) continue;
+        if (!it.abstract) return { src: "", parts: [], doi: it.DOI };
+        var d = new DOMParser().parseFromString("<r>" + it.abstract.replace(/&(?!amp;|lt;|gt;|quot;|apos;|#)/g, "&amp;") + "</r>", "text/html");
+        var secs = d.querySelectorAll("jats\\:sec, sec"), parts = [];
+        if (secs.length) Array.prototype.forEach.call(secs, function (sc) { var h = sc.querySelector("jats\\:title, title"); var l = h ? h.textContent.trim() : ""; if (h) h.remove(); parts.push({ l: l, t: sc.textContent.replace(/\s+/g, " ").trim() }); });
+        else { var t = d.body.textContent.replace(/\s+/g, " ").replace(/^(Abstract|Résumé)\s*/i, "").trim(); if (t) parts.push({ l: "", t: t }); }
+        return { src: "Crossref", url: "https://doi.org/" + it.DOI, parts: parts, doi: it.DOI };
+      }
+      return null;
+    });
+  }
+  function getAbstract(a) {
+    var k = keyOf(a); if (ABS[k]) return Promise.resolve(ABS[k]);
+    return fromPubmed(a).catch(function () { return null; }).then(function (p) {
+      if (p && p.parts.length) return p;
+      return fromCrossref(a, a.doi || (p && p.doi)).catch(function () { return null; }).then(function (c) { return c && c.parts.length ? c : { src: "", parts: [], doi: (p && p.doi) || (c && c.doi) || "" }; });
+    }).then(function (r) { ABS[k] = r; try { sessionStorage.setItem("veilleAbs", JSON.stringify(ABS)); } catch (e) {} return r; });
+  }
+  function absBlock(a) {
+    var body = el("div", { "class": "abs" }, [el("p", { "class": "absw", text: "Chargement du résumé…" })]);
+    var src = el("span", { "class": "abss" });
+    var blk = el("div", { "class": "blk" }, [el("div", { "class": "absh" }, [el("div", { "class": "k", text: "Abstract" }), src]), body]);
+    getAbstract(a).then(function (r) {
+      if (S.sel !== keyOf(a)) return;
+      body.innerHTML = "";
+      if (!r.parts.length) { body.appendChild(el("p", { "class": "absw", text: "Résumé non disponible pour l’instant (article très récent ou non indexé)." })); return; }
+      r.parts.forEach(function (p) { body.appendChild(el("p", {}, [p.l ? el("b", { text: p.l.replace(/:$/, "") + " : " }) : null, p.t])); });
+      src.appendChild(el("a", { href: r.url, target: "_blank", rel: "noopener", text: "Source : " + r.src + " ↗" }));
+      if (body.scrollHeight > 260) { blk.classList.add("clip"); var more = el("button", { "class": "absm", type: "button", text: "Lire tout le résumé" }); more.onclick = function () { blk.classList.remove("clip"); more.remove(); }; blk.appendChild(more); }
+    });
+    return blk;
+  }
   function drawDetail() {
     var a = cur(), box = document.getElementById("dpi"); box.innerHTML = "";
     if (!a) { dp.removeAttribute("data-t"); box.appendChild(el("p", { "class": "empty", text: "Sélectionnez un article." })); return; }
@@ -465,6 +535,7 @@ td.num { text-align: right; font-variant-numeric: tabular-nums; }
       box.appendChild(el("div", { "class": "state " + s }, [lab, el("span", { "class": "sp" }), undo]));
     }
     if (a.interet) box.appendChild(el("div", { "class": "blk" }, [el("div", { "class": "k", text: "Pourquoi le lire" }), el("div", { "class": "why", text: a.interet })]));
+    box.appendChild(absBlock(a));
     if (rc.dossier || (rc.tags || []).length) box.appendChild(el("div", { "class": "blk" }, [el("div", { "class": "k", text: "Rangement proposé dans ReadCube" }),
       el("div", { "class": "path" }, (rc.dossier || "À trier").split(/\s*>\s*/).map(function (p) { return el("span", { text: p }); })),
       el("div", { "class": "tags" }, (rc.tags || []).map(function (t) { return el("span", { "class": "tag", text: t }); }))]));
