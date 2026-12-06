@@ -248,7 +248,7 @@ input[type=range]{width:100%;accent-color:var(--blue);height:32px}
 .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--blue);color:#fff;padding:10px 16px;border-radius:4px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.show{opacity:1}
 
-.fiche-cta{margin-top:4px}
+.fiche-cta{margin-top:10px}
 .sheet{background:#fff;color:#161616;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08);padding:18px;font-size:14px;line-height:1.35;display:flex;flex-direction:column;gap:10px}
 .sheet .sh-head{background:#000091;color:#fff;margin:-18px -18px 0;padding:12px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
 .sheet .sh-head b{font-size:17px}
@@ -1048,8 +1048,9 @@ function resultHTML(){
     head += `<h3 class="section-title ${g.cls}"><span class="dot"></span>${g.t}<span class="cnt">${list.length}</span></h3><div class="cards">${list.map(card).join("")}</div>`;
   });
 
+  head += `<button class="cta fiche-cta" id="fiche" type="button">Générer ma fiche de synthèse <span aria-hidden="true">→</span></button>`;
+
   // where
-  head += renderUp();
   const pros = whoCanVaccinate(S, R);
   const needNames = R.filter(r => r.status !== "ok").map(r => r.name);
   if(needNames.length){
@@ -1078,8 +1079,7 @@ function resultHTML(){
     head += tips.map(t => `<p class="tip">${t}</p>`).join("");
   }
 
-  head += `<button class="cta fiche-cta" id="fiche" type="button">Ma fiche de synthèse à partager <span aria-hidden="true">→</span></button>
-    <div class="actions">
+  head += `<div class="actions">
       <button class="ghost" id="copy" type="button">Copier ma liste</button>
       <button class="ghost" id="restart" type="button">Refaire le test</button>
     </div>
@@ -1133,7 +1133,6 @@ function ficheHTML(){
       <h5>Vaccinations à faire</h5>${tbl(D.todo, "")}
       ${D.discuss.length ? `<h5>À discuter avec un professionnel</h5>${tbl(D.discuss, "")}` : ""}
       <p style="margin:4px 0 0"><a href="https://www.doctolib.fr/" target="_blank" rel="noopener" style="display:block;text-align:center;background:#0063CB;color:#fff;font-weight:700;text-decoration:none;border-radius:6px;padding:8px">Prendre rendez-vous et partager cette fiche sur Doctolib →</a></p>
-      ${upcomingOf(S, NOW).length ? `<h5>Prochains rendez-vous</h5><p>${upcomingOf(S, NOW).map(u => `<b>${u.age} ans</b> : ${esc(u.name)}`).join(" · ")}</p>` : ""}
       <div class="sh-foot">${D.todo.concat(D.discuss).some(r => r.doubt) ? "* Statut incertain déclaré par le patient : la vaccination est recommandée dans le doute.<br>" : ""}
         Fiche établie à partir des déclarations du patient, non vérifiées. Certaines situations particulières (maladies rares ou traitements spécifiques, activités professionnelles, voyages) ne sont pas couvertes par cet outil. Recommandations élaborées à partir du calendrier vaccinal mis à jour en 2026. Site d'information : les vaccins doivent être prescrits par un professionnel de santé ; aucune information fournie ne remplace l'avis d'un professionnel.</div>
     </div>
