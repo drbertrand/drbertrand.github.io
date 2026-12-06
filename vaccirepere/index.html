@@ -369,6 +369,8 @@ function vaccineQuestions(s, now){
     const d = dtpPlan(s);
     Q.push({id:"dtp", vac: d.coq ? "DTP-coqueluche" : "DTP", dis: d.coq ? "Diphtérie, tétanos, polio, coqueluche" : "Diphtérie, tétanos, poliomyélite",
       q: d.q, sub: d.sub, opts:yn()});
+    if((d.mode === "tol25" || d.mode === "tol15") && a.dtp && a.dtp !== "yes") Q.push({id:"dtp2", vac: d.coq ? "DTP-coqueluche" : "DTP", dis:"Dernier rappel",
+      q: d.q2, sub: d.sub2, opts:yn()});
     if(F.l("bebe") && a.dtp === "yes") Q.push({id:"coq5", vac:"Coqueluche", dis:"Protéger le bébé",
       q:`${P.avez} reçu un vaccin contre la coqueluche il y a moins de 5 ans ?`,
       sub:"La coqueluche est très grave pour les nourrissons : l'entourage se protège pour les protéger.", opts:yn()});
@@ -436,19 +438,21 @@ function dtpPlan(s){
   const pro = life.includes("prosante") || life.includes("petiteenfance") || life.includes("bebe");
   const ms = [25,45,65,75,85,95,105];
   const next = ms.find(x => x > A);
-  const P = pron(s);
-  if(A <= 24) return {mode:"ado", coq:true, next:25,
-    q:`${P.avez} eu le rappel diphtérie-tétanos-polio-coqueluche prévu entre 11 et 13 ans ?`,
-    sub:"Il est noté dans le carnet de santé. Prochain rappel à 25 ans."};
-  if(A <= 39) return {mode:"25", coq:true, next:45,
-    q:`${P.avez} eu le rappel de 25 ans (diphtérie, tétanos, polio et coqueluche) ?`,
-    sub:"Un rappel fait peu avant ou après 25 ans compte. Sans ce rappel, un rattrapage avec la coqueluche est possible jusqu'à 39 ans."};
-  if(A <= 64) return {mode:"tol25", coq:pro, next,
-    q:`Votre dernier rappel diphtérie-tétanos-polio date-t-il de moins de 25 ans ?`.replace("Votre dernier", s.who === "moi" ? "Votre dernier" : "Le dernier"),
-    sub:`Les rappels se font à 25, 45 et 65 ans. Si le dernier date de moins de 25 ans, le prochain se fera à ${next} ans.`};
-  return {mode:"tol15", coq:pro, next,
-    q:`Votre dernier rappel diphtérie-tétanos-polio date-t-il de moins de 15 ans ?`.replace("Votre dernier", s.who === "moi" ? "Votre dernier" : "Le dernier"),
-    sub:`Après 65 ans, les rappels se font tous les 10 ans (75, 85, 95 ans). Si le dernier date de moins de 15 ans, le prochain se fera à ${next} ans.`};
+  const me = s.who === "moi";
+  const ask = (x, coq) => me ? `Avez-vous reçu un rappel diphtérie-tétanos-polio${coq ? "-coqueluche" : ""} depuis vos ${x} ans ?`
+                             : `Votre proche a-t-il reçu un rappel diphtérie-tétanos-polio${coq ? "-coqueluche" : ""} depuis ses ${x} ans ?`;
+  if(A <= 24) return {mode:"ado", coq:true, next:25, q: ask(11, true),
+    sub:"C'est le rappel prévu entre 11 et 13 ans, noté dans le carnet de santé. Prochain rappel à 25 ans."};
+  if(A <= 39) return {mode:"25", coq:true, next:45, q: ask(25),
+    sub:"C'est le rappel de 25 ans, qui protège aussi contre la coqueluche. Un rappel fait peu avant 25 ans compte. Sans ce rappel, un rattrapage avec la coqueluche est possible jusqu'à 39 ans."};
+  const M = ms.filter(x => x <= A).pop();
+  if(A <= 64){ const x = A - 25; return {mode:"tol25", coq:pro, next, M, x, q: ask(M), q2: ask(x),
+    sub:`Les rappels de l'adulte se font à 25, 45 et 65 ans.`,
+    sub2:`Le calendrier tolère jusqu'à 25 ans entre deux rappels : un rappel fait depuis vos ${x} ans suffit jusqu'au prochain rendez-vous, à ${next} ans.`}; }
+  const x = A - 15;
+  return {mode:"tol15", coq:pro, next, M, x, q: ask(M), q2: ask(x),
+    sub:`Après 65 ans, les rappels se font tous les 10 ans (65, 75, 85, 95 ans).`,
+    sub2:`Après 65 ans, le calendrier tolère jusqu'à 15 ans entre deux rappels : un rappel fait depuis vos ${x} ans suffit jusqu'au prochain rendez-vous, à ${next} ans.`};
 }
 function covidDelay(s, F){
   return (s.age >= 80 || F.immuno || F.l("ehpad")) ? 3 : 6;
@@ -516,8 +520,11 @@ function computeResults(s, now){
     const name = d.coq ? "DTP-coqueluche" : "DTP";
     const dis = d.coq ? "Diphtérie, tétanos, polio, coqueluche" : "Diphtérie, tétanos, poliomyélite";
     const vac = d.coq ? "dTcaP (diphtérie, tétanos, coqueluche, polio)" : "dTP (diphtérie, tétanos, polio)";
-    if(a.dtp === "yes") add({id:"dtp", name: (d.mode === "ado" || d.mode === "25") ? name : "DTP", dis: (d.mode === "ado" || d.mode === "25") ? dis : "Diphtérie, tétanos, poliomyélite", status:"ok", how:`Prochain rappel à ${d.next} ans${d.coq && d.next <= 65 && (F.l("prosante")||F.l("petiteenfance")) ? ", avec la coqueluche (métier)" : ""}.`, coq:d.coq});
-    else add({id:"dtp", name, dis, status:"todo", doubt:doubt("dtp"), coq:d.coq,
+    const tol = d.mode === "tol25" || d.mode === "tol15";
+    if(tol && a.dtp !== "yes" && a.dtp2 === "yes") add({id:"dtp", name:"DTP", dis:"Diphtérie, tétanos, poliomyélite", status:"later", coq:false,
+      how:`Pas de rappel à faire maintenant : le dernier rappel reste valable. Prochain rappel à ${d.next} ans.`, when:`À ${d.next} ans`});
+    else if(a.dtp === "yes") add({id:"dtp", name: (d.mode === "ado" || d.mode === "25") ? name : "DTP", dis: (d.mode === "ado" || d.mode === "25") ? dis : "Diphtérie, tétanos, poliomyélite", status:"ok", how:`Prochain rappel à ${d.next} ans${d.coq && d.next <= 65 && (F.l("prosante")||F.l("petiteenfance")) ? ", avec la coqueluche (métier)" : ""}.`, coq:d.coq});
+    else add({id:"dtp", name, dis, status:"todo", doubt: tol ? doubt("dtp2") : doubt("dtp"), coq:d.coq,
       how: d.mode === "ado" ? "1 rappel de rattrapage dTcaP (diphtérie, tétanos, coqueluche, polio)." :
            d.mode === "25" ? "1 rappel dTcaP : rattrapage du rappel de 25 ans, avec la coqueluche (possible jusqu'à 39 ans)." :
            `1 rappel ${vac} dès que possible.`,
