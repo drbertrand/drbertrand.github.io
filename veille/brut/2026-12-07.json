@@ -1,0 +1,2533 @@
+{
+ "semaine": "2026-12-07",
+ "periode": {
+  "du": "2026-11-30",
+  "au": "2026-12-06"
+ },
+ "collecte_le": "2026-12-08T21:15:07+00:00",
+ "source": "api.crossref.org (filtre from-created-date / until-created-date)",
+ "revues": [
+  {
+   "theme": "Pharmacie clinique",
+   "revue": "Pharmacotherapy",
+   "source": "ISSN 1875-9114",
+   "total": 4,
+   "items": [
+    {
+     "doi": "10.1002/phar.70229",
+     "titre": "Comment on “Consensus Guidance for Beta‐Lactam Antibiotic Dose Individualization in Acutely Ill Patients”",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-03",
+     "revue_crossref": "Pharmacotherapy: The Journal of Human Pharmacology and Drug Therapy",
+     "resume": ""
+    },
+    {
+     "doi": "10.1002/phar.70225",
+     "titre": "Development and External Validation of a Clinical Risk Score for Amikacin‐Associated Acute Kidney Injury: A Multivariable Model With Decision Curve Analysis",
+     "type": "journal-article",
+     "date": "2026-11-29",
+     "created": "2026-11-30",
+     "revue_crossref": "Pharmacotherapy: The Journal of Human Pharmacology and Drug Therapy",
+     "resume": "ABSTRACT Background Amikacin remains an important therapeutic option for multidrug‐resistant gram‐negative infections; however, its clinical use is limited by concerns regarding nephrotoxicity. Although trough‐based monitoring is widely used to mitigate renal risk, fixed safety thresholds may not be generalizable across heterogeneous populations and may not account for interindividual variability in susceptibility to nephrotoxicity. Therefore, we aimed to develop and externally validate a clinically applicable risk score integrating pharmacokinetic indices and clinical factors to support decision‐making for amikacin‐associated acute kidney injury (AKI). Methods We developed a multivariable clinical risk score incorporating trough concentration and patient‐related clinical factors in a development cohort of 187 hospitalized adult patients receiving amikacin. Model performance was evaluated in an independent external validation cohort of 112 patients from three centers. Discrimination, calibration, and clinical utility were assessed using the area under the receiver operating characteristic curve (ROC AUC), calibration plots, and decision curve analysis (DCA) and compared with conventional trough‐based monitoring and AUC‐based exposure metrics. Results The final risk score incorporated trough concentration, serum creatinine, catecholamine use, and angiotensin II receptor blocker use. In both the development and external validation cohorts, the risk score showed good discriminat"
+    },
+    {
+     "doi": "10.1002/phar.70230",
+     "titre": "Response to “Comment on ‘Consensus Guidance for Beta‐Lactam Antibiotic Dose Individualization in Acutely Ill Patients’”",
+     "type": "journal-article",
+     "date": "2026-11-29",
+     "created": "2026-11-30",
+     "revue_crossref": "Pharmacotherapy: The Journal of Human Pharmacology and Drug Therapy",
+     "resume": ""
+    },
+    {
+     "doi": "10.1002/phar.70226",
+     "titre": "Cefepime Pharmacodynamic Target Attainment and Neurotoxicity Thresholds in Critical Illness",
+     "type": "journal-article",
+     "date": "2026-11-29",
+     "created": "2026-11-30",
+     "revue_crossref": "Pharmacotherapy: The Journal of Human Pharmacology and Drug Therapy",
+     "resume": "ABSTRACT Background Cefepime exposure is variable during critical illness and may be associated with adverse drug effects. The relationship between recommended empiric label‐ or clinical practice guideline‐directed dosing and serum concentrations in the critically ill is unclear. The objective of this study was to determine the proportion of bacterial isolates that were treated with cefepime concentrations within their pharmacodynamic target, as well as the proportion of cefepime concentrations that were above published neurotoxicity thresholds. Study Design This single‐center retrospective cohort study included adult patients who were admitted to an intensive care unit (ICU) between April 2020 and January 2025 and received empiric recommended cefepime dosing with a total serum concentration measured. Methods The primary outcome was the proportion of bacterial isolates that were treated with an estimated free cefepime concentration of ≥ 1× to 4× the minimum inhibitory concentration (MIC). The secondary outcome was the proportion of patients exposed to potentially neurotoxic total cefepime concentrations defined as 16–20 μg/mL (moderate risk for neurotoxicity) or &gt; 20 μg/mL (high risk for neurotoxicity). Results A total of 348 patients were screened and 72 (21%) were included: 33 patients with 51 bacterial isolates and a cefepime MIC reported and 41 patients with 21 bacterial isolates without a cefepime MIC reported; MIC analysis was on an isolate level and not a patient le"
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Pharmacie clinique",
+   "revue": "International Journal of Clinical Pharmacy",
+   "source": "ISSN 2210-7711",
+   "total": 11,
+   "items": [
+    {
+     "doi": "10.1007/s11096-026-02248-3",
+     "titre": "The Motivational Interviewing and Medication Review in Coronary Heart Disease (MIMeRiC) randomized controlled trial: three-year follow-up of hospital contacts",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": "Abstract Introduction The Motivational Interviewing and Medication Review in Coronary Heart Disease (MIMeRiC) randomised controlled trial previously assessed the effect of a pharmacist-led intervention on medication adherence and clinical outcomes. During the first year after a coronary heart disease diagnosis, clinical pharmacists addressed drug-related problems and supported patients’ beliefs about medicines through motivational interviewing sessions and medication reviews. The intervention increased the adherence rate for cholesterol-lowering drugs by 10% and increased adherence to aspirin; however, no significant changes in clinical outcomes were observed within 15 months. Aim This study aimed to examine the long-term (36 months) effects of the MIMeRiC intervention on unplanned hospital contacts in coronary patients. Method All participants who completed the MIMeRiC trial were included: 152 in the intervention group and 155 in the control group. Time to first event and the number of emergency visits and hospitalizations from discharge to 36 months after the last participant was enrolled were analyzed using survival analysis and comparative statistics. Data on hospital contacts and deaths related to ICD-10 codes I00-I99 were retrieved from a regional electronic health record database and the Swedish Cause of Death Register. Patients who had deaths unrelated to cardiovascular disease were censored in the survival analysis. Results The Kaplan–Meier survival probability estim"
+    },
+    {
+     "doi": "10.1007/s11096-026-02239-4",
+     "titre": "Community pharmacists’ views of hospital–community pharmacy collaboration for pharmaceutical care in China: a cross-sectional survey of status and needs",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": "Abstract Introduction Recent reforms, including China’s “dual-channel” policy, have expanded community pharmacies’ role in prescription medicine access and increased the need for continuity of pharmaceutical care. However, hospital–community pharmacy collaboration in China remains insufficiently characterized. Aim To assess hospital–community pharmacy collaboration among community pharmacists, identify unmet collaborative needs, evaluate willingness and perceived feasibility, and explore potential implementation strategies. Method A province-wide cross-sectional survey was conducted among community pharmacists in Jiangsu Province, China. The questionnaire assessed current and expected collaborative services, perceived importance and feasibility, barriers, support needs, and willingness to participate. Descriptive composite indices, exploratory factor analyses, and logistic regression were performed. Results A total of 595 valid responses were included. Overall, 49.92% reported previous collaboration with hospital pharmacists, whereas only 24.71% reported established collaborative workflows, and fewer than one-fifth considered current collaboration frequent or sufficient. Existing collaborations mainly involved prescription review, patient education, medication follow-up, special medication counseling, and medical insurance interpretation. The median current collaboration breadth score was 0 (IQR 0–7; possible range 0–9, observed range 0–9), whereas the median expected collabo"
+    },
+    {
+     "doi": "10.1007/s11096-026-02249-2",
+     "titre": "Primary outcome specification and trial registration in randomized trials of antimicrobial therapy for adult pneumonia: a meta-research study",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s11096-026-02233-w",
+     "titre": "ESCP best practice: co-designing pharmacist-led group consultations for patient-centred menopause care in primary care",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s11096-026-02235-8",
+     "titre": "Digital dashboards to support medicines optimisation in psychiatric and mental health care: a scoping review and implications for therapeutic drug monitoring",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": "Abstract Introduction Digital dashboards can bring together clinical and medication information in mental health care, but their contributions to medicines optimisation and therapeutic drug monitoring (TDM) remain uncertain. Aim To map digital dashboards and dashboard-like systems in psychiatric and mental health care, describe medication-related functions and implementation findings, and identify implications for TDM-enabled decision support. Method Six databases were searched on 15 December 2025, with supplementary citation searching and a final reference check on 5 May 2026. English-language reports of qualifying clinician-facing dashboards in psychiatric or mental health care were eligible. A second reviewer verified the charted data, which were synthesised descriptively by function and theme. Results Thirteen reports representing 12 studies were included: six concerned patient-level monitoring or decision support, two prescribing and medication safety, three service-level functions and one population-level analytics study. Nine studies described specific medication-review or monitoring functions. Five themes concerned the visibility of medication-taking, information integration, prescribing governance, workflow fit and implementation conditions. Deployment ranged from prototypes to clinical services, with heterogeneous evaluations and limited evidence of patient benefit. None of the reports described measured drug-concentration availability, concentration display, contex"
+    },
+    {
+     "doi": "10.1007/s11096-026-02241-w",
+     "titre": "ESCP best practice: clinical pharmacist prescriber in general practice in Slovenia. First national pilot trial outside English-speaking countries",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s11096-026-02245-6",
+     "titre": "Early eGFR changes after sacubitril/valsartan initiation in routine care: a multicenter retrospective cohort study",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": "Abstract Introduction Although angiotensin receptor neprilysin inhibitor (ARNI) therapy has demonstrated favorable renal outcomes, an early decline in renal function may occur after treatment initiation. As these early changes may influence clinical monitoring and treatment decisions in routine practice, understanding their short-term course and identifying at-risk patients are clinically important. However, these issues remain insufficiently characterized. Aim We evaluated early changes in renal function after ARNI initiation and identified factors associated with an early decline in the estimated glomerular filtration rate (eGFR). Method This multicenter retrospective study included 547 patients who were initiated on ARNI therapy at seven hospitals between September 2020 and March 2024. Using a within-patient pre-post design, eGFR (mL/min/1.73 m 2 ) and body surface area (BSA)-adjusted eGFR (mL/min) were assessed at baseline (− 30 to 0 days) and during days 1–30, 31–60, and 61–90 after initiation. Longitudinal changes in renal function were evaluated using linear mixed-effects models. Multivariable logistic regression was used to identify factors associated with an eGFR decrease of ≥ 5 mL/min/1.73 m 2 within 30 days. Results Both eGFR (mL/min/1.73 m 2 ) and BSA-adjusted eGFR (mL/min) declined after ARNI initiation, with an early decline observed during the first 30 days (differences from baseline: − 1.93 mL/min/1.73 m 2 [95% confidence interval (CI) − 2.91 to − 0.96] and − "
+    },
+    {
+     "doi": "10.1007/s11096-026-02244-7",
+     "titre": "Comparative efficacy and safety of direct oral anticoagulants in atrial fibrillation patients with prior cerebrovascular disease: a network meta-analysis",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s11096-026-02242-9",
+     "titre": "Validation of an execution-based AI agent for automated adverse drug reaction report review and WHO-UMC causality assessment: a head-to-head comparison with clinical pharmacists and structured bias analysis",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": "Abstract Introduction Standardized evaluation of adverse drug reactions (ADRs) is a core pharmacovigilance function. Conventional manual evaluation is limited by subjectivity, inconsistency, and low efficiency. Execution-type AI agents offer a potential solution but require real-world validation. Aim This study aimed to validate the performance of an execution type AI agent in the automated evaluation of ADR reports across three core tasks, namely serious ADR identification, novel ADR identification, and causality grading according to the WHO-UMC six-level scale, and to compare its performance with that of clinical pharmacists in a real-world, head-to-head design. Method A Codex execution agent was deployed locally with the DeepSeek V4 large language model and the OFFSIDES database. The agent was used to perform serious ADR identification, novel ADR identification, and WHO-UMC six-level causality assessment. Agreement was assessed using overall concordance and weighted kappa where applicable, with stratification by case complexity. Results The agent achieved 100% task completion, with a per-case processing time of 0.0055 ± 0.0132 min versus 38.48 ± 165.75 min for manual evaluation ( p &lt; 0.001). Overall concordance across all three tasks was 38.34%. For serious ADR identification, overall precision was 35.38% and recall was 68.66%. Among 1197 reports processed by the agent, 665 were OFFSIDES-evaluable reports used for head-to-head comparison. The agent identified no novel A"
+    },
+    {
+     "doi": "10.1007/s11096-026-02231-y",
+     "titre": "QKidney® risk assessment by community pharmacists: How well does it agree with general practitioner health summary data?",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": "Abstract Introduction Evidence regarding how community pharmacists can effectively contribute to chronic kidney disease (CKD) risk assessment remains limited. Aim To assess the level of agreement between QKidney score predicting the five-year risk of moderate-to-severe CKD generated by community pharmacists using information collected during participant screening, and those calculated using information available in general practitioner (GP) health summaries. Method This subgroup analysis was part of the Pharmacy-Based Screening and Quality Use of Medicines in kidney disease (CKD–QUM) cluster randomised controlled trial conducted across four Australian states and territories. Eligible participants were aged 35 to74 years and had at least one CKD risk factor. Community pharmacists calculated participants’ baseline QKidney scores and categorised them as low (&lt; 3%), moderate (≥ 3–≤ 15%) or high (&gt; 15%). Subsequently, a researcher calculated QKidney scores using information available in participants’ GP health summaries at or before the time of screening. QKidney scores were considered similar when both methods produced the same score and the paired difference is exactly zero. Wilcoxon signed-rank test and quadratic weighted Cohen’s kappa were used to assess median differences between QKidney scores and agreement in risk classifications, respectively. Statistical significance was set at p &lt; 0.05. Results The subgroup analysis included 965 participants (mean [SD] age 61.5 "
+    },
+    {
+     "doi": "10.1007/s11096-026-02237-6",
+     "titre": "Budget impact of the regulatory shift from weight-based to flat dosing of PD-1 inhibitors: a Portuguese multicentre real-world simulation study",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "International Journal of Clinical Pharmacy",
+     "resume": "Abstract Introduction Regulatory changes from weight-based to flat dosing of immune check point inhibitors may have simplified prescribing, preparation, and administration. However, fixed doses may increase drug consumption and expenditure in populations with low body weights. Aim The aim of the study was to evaluate excess drug expenditure in Portugal resulting from the regulatory shift from weight-based dosing to flat dosing of pembrolizumab and nivolumab. Method A retrospective multicenter simulation study was conducted using individual real-world data from adults treated with pembrolizumab or nivolumab for labelled oncological indications in 12 Portuguese hospitals between 1 January and 30 June 2024. Patients treated in clinical trials, receiving combination nivolumab–ipilimumab therapy, or diagnosed with mesothelioma were excluded. For each patient, body weight, drug, administration schedule, and number of administrations were collected. Two scenarios were simulated: a flat-dose and a weight-based regimen matched to the administration interval. Pembrolizumab doses were 200 mg every 3 weeks or 400 mg every 6 weeks versus 2 mg/kg and 4 mg/kg, respectively. Nivolumab doses were 240 mg every 2 weeks or 480 mg every 4 weeks versus 3 mg/kg and 6 mg/kg, respectively. Direct drug costs were estimated using September 2025 Portuguese public acquisition prices per milligram, assuming complete use of vial contents. Results The study included 1357 patients; 1043 (76.9%) received pemb"
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Pharmacie clinique",
+   "revue": "British Journal of Clinical Pharmacology",
+   "source": "ISSN 1365-2125",
+   "total": 11,
+   "items": [
+    {
+     "doi": "10.1002/bcp.70964",
+     "titre": "DNA‐thioguanine as potential tool for individualizing azathioprine treatment in autoimmune hepatitis",
+     "type": "journal-article",
+     "date": "2026-12-06",
+     "created": "2026-12-06",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": "Aims Azathioprine and 6‐mercaptopurine are long‐term treatments for autoimmune hepatitis (AIH), but optimal dosing is difficult because of marked interindividual pharmacokinetic variation. As DNA‐thioguanine levels are superior to erythrocyte‐thioguanine nucleotide levels as prognosticator in thiopurine‐treated patients with acute lymphoblastic leukaemia, we investigated DNA‐thioguanine levels in thiopurine‐treated AIH patients in remission. Methods We performed a cross‐sectional study of DNA‐thioguanine leukocyte levels, thiopurine doses and metabolites in 35 patients, including 17 children, at two tertiary hospitals. All patients were in remission for ≥3 months. Results DNA‐thioguanine levels ranged from 180 to 1820 fmol/microg DNA (median: 643.5 fmol/microg), with significantly higher levels in adults ( p = 0.002), despite similar body weight‐adjusted thiopurine doses. The DNA‐thioguanine level was associated positively with azathioprine/kg dose ( R 2 = 0.16; p = 0.02) and erythrocyte‐thioguanine nucleotide levels ( R 2 = 0.27; p = 0.002). A positive association between mean corpuscular volume and DNA‐thioguanine was found ( R 2 = 0.43, p &lt; 0.001), whereas no association between mean corpuscular volume and erythrocyte‐thioguanine nucleotide ( R 2 = 0.07, p = 0.19) or E‐methylated‐mercaptopurine‐metabolite levels ( R 2 = 0.007, p = 0.68) was observed. Conclusions DNA‐thioguanine is a new marker for optimizing thiopurine dosing and monitoring AIH treatment. Further studie"
+    },
+    {
+     "doi": "10.1002/bcp.70965",
+     "titre": "Massive paracetamol overdose in a neonate without acute liver injury: Pharmacokinetic and metabolite analysis",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-05",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": "Abstract Massive paracetamol overdose in neonates is rare, and its toxicokinetics are poorly characterized. We report an accidental massive paracetamol overdose in an 11‐day‐old term neonate, including detailed pharmacokinetic and quantitative metabolite analyses. A 3.6 kg male infant received 3.5 g of oral paracetamol (972 mg/kg) following a dosing error before circumcision. The initial serum paracetamol concentration was 221 mg/L at 3 h post‐ingestion. Intravenous acetylcysteine (300 mg/kg, two‐bag regimen) was commenced 5 h post‐ingestion and continued for 40 h until the serum paracetamol concentration decreased below 10 mg/L. Liver function remained normal throughout admission, and the infant was discharged well. Serial serum paracetamol concentrations and metabolites (glucuronide, sulphate, cysteine and mercapturate) were quantified using liquid chromatography–tandem mass spectrometry. The apparent elimination half‐life was 8.1 h. Of the total measured metabolite AUC, glucuronide and sulphate metabolites represented 49.0% and 40.2%, respectively, while CYP‐derived (cysteine and mercapturate) metabolites represented 10.9%. The prolonged elimination half‐life was consistent with previous neonatal reports. Quantitative metabolite analysis demonstrated measurable CYP‐mediated metabolism, suggesting that NAPQI formation following neonatal overdose is not negligible."
+    },
+    {
+     "doi": "10.1002/bcp.70961",
+     "titre": "Real‐world population pharmacokinetics and exposure–response analyses of upadacitinib across immune‐mediated inflammatory diseases",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-04",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": "Aims Upadacitinib pharmacokinetics has been described in clinical trials, but data from real‐world populations remain scarce. We aimed to characterize upadacitinib pharmacokinetics, identify factors associated with its variability, and explore exposure–response relationships in a real‐world population to evaluate the role of therapeutic drug monitoring in patients with immune‐mediated diseases. Methods We conducted a prospective observational study in Switzerland enrolling adults with immune‐mediated diseases treated with upadacitinib. Demographic, anthropometric and clinical data were recorded at sampling. Efficacy was assessed using physician global assessment or validated disease‐specific scores, and adverse drug reactions were recorded. We performed a population pharmacokinetic (popPK) analysis (MonolixSuite). Individual exposure markers (trough concentration, C min , and area under the curve, AUC) were derived using the final popPK model. An exploratory exposure–response analysis was conducted to assess the relationship between exposure markers and response outcomes in the entire cohort and per indication. Results A total of 212 upadacitinib concentrations from 78 patients were included. A one‐compartment model with first‐order absorption and linear elimination best described upadacitinib pharmacokinetics. No covariates were retained in the final model, and moderate between‐subject variability was observed for clearance (CV%: 37%). No significant exposure–response relati"
+    },
+    {
+     "doi": "10.1002/bcp.70959",
+     "titre": "A hospital pharmacist‐led perioperative programme for antithrombotic management, pain control and medication safety in surgical patients: A prospective observational study",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-04",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": "Abstract Aim The study aims to characterize the rate of surgical cancellations attributable to pharmacological mismanagement in antithrombotic patients receiving pharmacist‐led perioperative care (primary objective) and to describe pharmaceutical interventions, post‐discharge pain management and patient satisfaction across surgical phases (secondary objectives). Methods This is a prospective cohort study (January 2021–February 2024) at a tertiary hospital in Spain, enrolling 1141 adults on chronic antithrombotic therapy undergoing elective surgery. Care was delivered across three phases: preoperative telephone consultation ( n = 1141), inpatient medication reconciliation ( n = 615) and post‐discharge telephone follow‐up ( n = 550). Outcomes included prevented medication errors (preoperative and inpatient), post‐discharge pharmaceutical interventions, surgical cancellations, pain intensity (Visual Analogue Scale [VAS] 0–10) and patient satisfaction. Independent risk predictors were identified by multivariable regression. Results Seven surgeries (0.61%) were cancelled due to pharmacological mismanagement. In total, 569 medication errors were prevented (346 preoperative, 223 inpatient) and 255 pharmaceutical interventions addressed post‐discharge medication‐related problems; antithrombotic‐related errors comprised 25.8% and 31.4% of preoperative and inpatient errors, respectively. Of patients followed up post‐discharge, 17% reported VAS ≥ 4; all reported VAS ≤ 2 at 1‐week reasse"
+    },
+    {
+     "doi": "10.1002/bcp.70949",
+     "titre": "Drug–drug interactions assessment with oestrogen‐based gender‐affirming hormone therapy and bictegravir/emtricitabine/tenofovir alafenamide plasma concentrations in transgender women with HIV",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": "Transgender women are disproportionately affected by HIV but are under‐represented in antiretroviral therapy (ART) research, which has led to uncertainty about potential drug–drug interactions between oestrogen‐based gender‐affirming hormone therapy (E‐GAHT) and commonly prescribed ART regimens. We conducted a parallel‐group pharmacokinetic (PK) study comparing bictegravir, emtricitabine and tenofovir alafenamide concentrations in transgender women receiving E‐GAHT ( n = 10) to pre‐menopausal cisgender women with HIV on ART without exogenous hormone use ( n = 15). Intensive PK sampling was performed to assess plasma concentrations of all antiretrovirals. Non‐compartmental PK parameters, including maximum and minimum concentration and total exposure (AUC 0–24 ), were similar between both groups. Geometric mean ratios were all greater than 0.7, indicating no clinically meaningful drug–drug interaction. All participants were virologically suppressed throughout the study. These findings demonstrate that E‐GAHT does not significantly impact bictegravir, emtricitabine or tenofovir alafenamide PK, supporting the safe co‐administration of this ART regimen in transgender women receiving E‐GAHT."
+    },
+    {
+     "doi": "10.1002/bcp.70966",
+     "titre": "Clinical pharmacologists should break more rules",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1002/bcp.70958",
+     "titre": "Apixaban vs . vitamin K antagonists in dialysis: Drug effects or care pathways?",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1002/bcp.70954",
+     "titre": "Long‐term cost‐effectiveness analysis of mazdutide vs . dulaglutide in patients with type 2 diabetes in China",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": "Aims To evaluate the long‐term cost‐effectiveness of once‐weekly mazdutide 4 mg and 6 mg compared with dulaglutide 1.5 mg in Chinese patients with type 2 diabetes mellitus (T2DM) and to determine the cost‐effectiveness price threshold for mazdutide from the Chinese healthcare system perspective. Methods The cost‐effectiveness analysis over a 40‐year time horizon was conducted using the UK Prospective Diabetes Study Outcomes Model 2.2. Baseline characteristics and treatment efficacy were derived from the DREAMS‐2 trial. One‐way and probabilistic sensitivity analyses were performed to assess parameter uncertainty. Scenario analyses on time horizon and utility values and a price threshold analysis were also conducted. Results Compared with dulaglutide 1.5 mg, mazdutide 4 mg provided an additional 0.0651 life‐years and 0.0685 quality‐adjusted life years (QALYs) at an incremental cost of $3972, resulting in an incremental cost‐effectiveness ratio (ICER) of $57985.30/QALY. Similarly, mazdutide 6 mg yielded an additional 0.1088 life‐years and 0.1058 QALYs with an incremental cost of $5555, corresponding to an ICER of $52507.96/QALY. Both ICERs exceeded $41 859 per QALY (three times 2025 per capita GDP). Sensitivity analyses confirmed the robustness of the results, with treatment duration identified as the most influential parameter. Price threshold analysis indicated that price reductions of 16.43% and 13.63% for mazdutide 4 mg and 6 mg, respectively, would render both strategies co"
+    },
+    {
+     "doi": "10.1002/bcp.70934",
+     "titre": "Prescribing cascades in people living with HIV: A scoping review of the evidence and knowledge gaps",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-02",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": "As people living with HIV live longer, multimorbidity and polypharmacy heighten the risk of prescribing cascades. Although antiretroviral drug interaction, aging and clinical complexity may amplify this phenomenon, it remains largely uncharacterized in HIV care. The objective is to identify, map, and delineate the existing evidence on prescribing cascades in this population. This review aims to provide a comprehensive overview of the available data and highlight existing knowledge gaps. A comprehensive scoping review was performed following the Joanna Briggs Institute guidelines and the Preferred Reporting Items for Systematic Reviews and Meta‐Analyses extension for Scoping Reviews recommendations. Searches were conducted in indexed databases and the official websites of recognized societies. Eligibility criteria were defined according to the Population‐Concept‐Context framework. After screening 246 articles and assessing full‐text articles, five records were included in the final analysis. The supplementary search did not retrieve any new articles. Prescribing cascades were mainly characterized as symptomatic treatment cascades arising from adverse drug reactions, overlapping toxicities or drug–drug interactions. Antiretroviral therapy was directly involved in two reported cases. Major knowledge gaps were identified, highlighting the need for validated detection methods, structured medication reviews, deprescribing strategies and pharmacist‐led interventions. This scoping re"
+    },
+    {
+     "doi": "10.1002/bcp.70936",
+     "titre": "Evaluation of PK/PD target attainment for meropenem therapy—a retrospective observational study",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-12-01",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": "Aims The primary objective is to evaluate the percentage of pharmacokinetic/pharmacodynamic (PK/PD) target attainment for meropenem in accordance with the local dosage protocol. Secondary objectives are to determine the impact of therapeutic drug monitoring (TDM) on target attainment of meropenem, to identify risk factors for not attaining the PK/PD target of meropenem and to identify the risks of developing neuro‐ and nephrotoxicity. Methods This retrospective observational open‐label cohort study included patients treated with meropenem from July 2023 to June 2024. Patients aged ≥16 years and with a meropenem plasma trough concentration at steady state were included. The percentage of PK/PD target attainment was determined at the time of initial and subsequent trough concentration measurements. Multivariable logistic regression was performed to explore possible risk factors for non‐attainment. Incidence of neurotoxicity and nephrotoxicity (based on RIFLE criteria) was evaluated. Results A total of 100 participants were included, with 70% (n = 70) meeting the PK/PD target and 92% (n = 11) achieving the target following TDM dose adjustment. Multivariable logistic regression showed that patients with an eGFR exceeding 90 mL/min were less likely to attain the PK/PD target. Two patients experienced neurotoxicity, possibly attributable to meropenem therapy. No nephrotoxicity was observed. Conclusions The current dosage regimen for meropenem may be inadequate, particularly for pat"
+    },
+    {
+     "doi": "10.1002/bcp.70948",
+     "titre": "Serotonin toxicity from multi‐pathway CYP inhibition: A case of fluoxetine, bupropion and grapefruit juice interaction",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-12-01",
+     "revue_crossref": "British Journal of Clinical Pharmacology",
+     "resume": "Fluoxetine is primarily metabolized by CYP2D6, with alternative pathways via CYP2C9, CYP2C19 and CYP3A4 that compensate when CYP2D6 is inhibited. Bupropion, a potent dose‐dependent CYP2D6 inhibitor, is commonly co‐prescribed with fluoxetine, and this combination is generally considered safe due to these compensatory pathways. Recent in vivo data has demonstrated that grapefruit juice inhibits not only CYP3A4 but also CYP2B6, CYP2C9 and CYP2C19. We present a case of a 58‐year‐old Caucasian woman with major depressive disorder and generalized anxiety disorder who developed signs and symptoms consistent with serotonin toxicity following an increase in fluoxetine from 60 to 80 mg daily while taking concurrent bupropion XL 300 mg daily. She presented with tremor, involuntary myoclonic jerking movements of the shoulders and trunk, shivering, jitteriness and impaired handwriting. Physical examination revealed hyperreflexia and inducible ankle clonus, meeting Hunter Serotonin Toxicity Criteria. The patient reported daily grapefruit consumption. Symptoms resolved upon discontinuation of fluoxetine. We propose a novel multi‐pathway CYP inhibition model for serotonin toxicity, where bupropion inhibits CYP2D6 (the primary pathway for fluoxetine metabolism) and concurrent grapefruit juice consumption inhibits the compensatory alternative pathways (CYP2C9, CYP2C19, CYP3A4), resulting in supratherapeutic fluoxetine accumulation. This is the first known case to report serotonin toxicity due "
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Pharmacie clinique",
+   "revue": "Journal of Clinical Pharmacy and Therapeutics",
+   "source": "ISSN 1365-2710",
+   "total": 1,
+   "items": [
+    {
+     "doi": "10.1155/jcpt/5885167",
+     "titre": "Postanesthesia Care Unit Length of Stay and Associated Factors in Day Surgery Patients Receiving Ciprofol Induction: A Single‐Center Retrospective Cohort Study",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "Journal of Clinical Pharmacy and Therapeutics",
+     "resume": "Objective To describe postanesthesia care unit (PACU) length of stay and identify associated factors among adults undergoing day surgery with ciprofol induction and sevoflurane maintenance. Methods This single‐center retrospective cohort study included 308 adults who underwent elective day surgery between January 2023 and December 2025. The primary outcome was PACU length of stay, defined as the interval from admission to actual departure. Secondary outcomes included emergence time, airway device removal time, and individual PACU adverse events. Associations were examined using gamma regression with a log link and HC1 robust sandwich standard errors. Sensitivity analysis replaced surgical duration with anesthesia duration. Results Median PACU length of stay was 40.0 min (interquartile range [IQR], 32.0–48.0), and 42 patients (13.64%) stayed longer than 60 min. Median emergence and airway device removal times were 13.4 min (IQR, 10.6–16.0) and 17.6 min (IQR, 15.0–21.1), respectively. Longer surgical duration was associated with longer PACU stay after adjustment (adjusted time ratio [aTR] per 10 min, 1.053; 95% confidence interval [CI], 1.030–1.078; p &lt; 0.001). Ciprofol induction dose was not significantly associated with PACU stay (aTR per 0.1 mg/kg, 1.040; 95% CI, 0.988–1.094; p = 0.136). In sensitivity analysis, anesthesia duration was positively associated with PACU stay (aTR per 10 min, 1.055; 95% CI, 1.032–1.078; p &lt; 0.001). Conclusion Longer surgical duration was a"
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Pharmacie clinique",
+   "revue": "Journal of the American Pharmacists Association",
+   "source": null,
+   "total": 0,
+   "items": [],
+   "erreur": "https://api.crossref.org/journals/1544-3450/works?filter=from-created-date%3A2026-11-30%2Cuntil-created-date%3A2026-12-06&rows=200&offset=0&select=title%2CDOI%2Ccreated%2Cpublished-online%2Cpublished-print%2Ctype%2Cabstract%2Ccontainer-title%2CISSN&sort=created&order=desc&mailto=drbertrand.github.io"
+  },
+  {
+   "theme": "Pharmacie clinique",
+   "revue": "European Journal of Hospital Pharmacy",
+   "source": "ISSN 2047-9964",
+   "total": 1,
+   "items": [
+    {
+     "doi": "10.1136/ejhpharm-2026-005392",
+     "titre": "Delayed amiodarone-induced thyrotoxicosis in the context of substantial weight loss after introduction of a glucagon-like peptide-1 receptor agonist",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "European Journal of Hospital Pharmacy",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Pharmacie clinique",
+   "revue": "Annales Pharmaceutiques Françaises",
+   "source": "ISSN 0003-4509",
+   "total": 0,
+   "items": [],
+   "erreur": null
+  },
+  {
+   "theme": "Pharmacie clinique",
+   "revue": "Le Pharmacien Clinicien",
+   "source": "ISSN 2772-9532",
+   "total": 0,
+   "items": [],
+   "erreur": null
+  },
+  {
+   "theme": "Pharmacie clinique",
+   "revue": "Journal de Pharmacie Clinique",
+   "source": "préfixe 10.1684 (DOI contenant « jpc »)",
+   "total": 3,
+   "items": [
+    {
+     "doi": "10.1684/jpc.2026.0713",
+     "titre": "Standardized management of drug shortages at a university hospital: an approach based on clinical impact",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Journal de Pharmacie Clinique",
+     "resume": ""
+    },
+    {
+     "doi": "10.1684/jpc.2026.0714",
+     "titre": "Feasibility of a clinical pharmacy process in an adult psychiatric admission unit",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Journal de Pharmacie Clinique",
+     "resume": ""
+    },
+    {
+     "doi": "10.1684/jpc.2026.0711",
+     "titre": "Automated dose dispensing in hospitals: A practical guide to designing and qualifying information systems - Part 2/2",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "Journal de Pharmacie Clinique",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Oncologie",
+   "revue": "Cancer Chemotherapy and Pharmacology",
+   "source": "ISSN 1432-0843",
+   "total": 9,
+   "items": [
+    {
+     "doi": "10.1007/s00280-026-04998-3",
+     "titre": "Emerging RNA therapeutics in pancreatic cancer: from mechanistic insights to clinical applications",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "Cancer Chemotherapy and Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00280-026-04999-2",
+     "titre": "Proportional fixed-volume zolbetuximab administration: feasibility and clinical determinants of infusion-associated nausea and vomiting (IANV) in advanced gastric cancer",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "Cancer Chemotherapy and Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00280-026-04988-5",
+     "titre": "CSF-tissue discordance of sotorasib exposure in resected KRAS G12C NSCLC brain metastases",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "Cancer Chemotherapy and Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00280-026-04977-8",
+     "titre": "The active metabolite N-desmethyl-imatinib adds little to imatinib forgiveness of missed doses: a pharmacokinetic simulation in chronic myeloid leukemia",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "Cancer Chemotherapy and Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00280-026-04984-9",
+     "titre": "Adverse event-driven therapeutic drug monitoring of lorlatinib: exposure and clinical outcomes following dose reduction",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "Cancer Chemotherapy and Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00280-026-05000-w",
+     "titre": "Hypersensitivity reactions to PD-1 inhibitors: a case series of rapid desensitization and individualized re-administration strategies",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "Cancer Chemotherapy and Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00280-026-04993-8",
+     "titre": "Danusertib sensitizes glioma stem cells to temozolomide and triggers mitotic failure",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Cancer Chemotherapy and Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00280-026-04972-z",
+     "titre": "Pharmacokinetics of etoposide during continuous hemodialysis in an anuric patient",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "Cancer Chemotherapy and Pharmacology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00280-026-04980-z",
+     "titre": "When androgen receptor degradation fails: precision biomarkers and adaptive resistance in PROTAC-treated castration-resistant prostate cancer",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Cancer Chemotherapy and Pharmacology",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Oncologie",
+   "revue": "Journal of Oncology Pharmacy Practice",
+   "source": "ISSN 1477-092X",
+   "total": 7,
+   "items": [
+    {
+     "doi": "10.1177/10781552261511585",
+     "titre": "Impact of a titrated infusion protocol on paclitaxel hypersensitivity reactions and treatment continuation",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "Journal of Oncology Pharmacy Practice",
+     "resume": "Introduction Paclitaxel is commonly used across multiple malignancies and associated with hypersensitivity reactions (HSRs), leading to treatment interruption or discontinuation. Titrated infusion protocols may reduce HSR incidence and severity, but their impact on treatment continuation remains limited. This study evaluated the impact of a standardized five-step paclitaxel titration protocol on HSR-related discontinuation, HSR incidence, and reaction severity. Methods This single-center, retrospective cohort study included adults receiving outpatient paclitaxel before and after titration protocol implementation. The pre-titration cohort received paclitaxel from March 2017 through December 2023, and the post-titration cohort from January 2024 through January 2025. The primary outcome was paclitaxel discontinuation due to an HSR. Secondary outcomes included HSR incidence, reaction severity, and total infusion duration. Results A total of 345 patients were included: 171 pre-titration and 174 post-titration. HSR-related discontinuation was higher in pre-titration compared to post-titration, although not statistically significant (7.0% vs 4.0%; p = 0.2463). HSR incidence was lower post-titration (19.9% vs 14.9%; p = 0.26). Among patients with HSRs, paclitaxel continuation was higher post-titration (64.7% vs 73.0%; p = 0.49). Total infusion duration was significantly longer post-titration (136 ± 69 vs 151 ± 68 min; p = 0.038). Conclusion A standardized five-step paclitaxel titrati"
+    },
+    {
+     "doi": "10.1177/10781552261513729",
+     "titre": "Adherence to oral anticancer drugs in India and its variation by measurement method and definition: A systematic review and meta-analysis",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Journal of Oncology Pharmacy Practice",
+     "resume": "Introduction Adherence to oral anticancer drugs (OACD) determines their benefit, but Indian studies have measured and defined it inconsistently. We estimated adherence to OACD in India and its variation by measurement method and definition. Methods PubMed, Embase, CENTRAL, Scopus, and the Clinical Trials Registry of India were searched through August 2026 for observational and interventional studies of adherence to OACD among patients with cancer in India. Proportions adherent were pooled using random-effects meta-analysis; clinical outcomes, associated factors, and interventions were synthesized narratively. Results Of 3089 records screened, 19 studies (4286 patients) were included; 12 involved chronic myeloid leukemia treated with imatinib. Pooled adherence was 78.5% (95% CI, 71.4%–84.3%; 14 studies), with substantial heterogeneity (I 2 = 91.4%; 95% prediction interval, 44.7%–94.3%). Subjective (79.2%; 8 studies) and objective measures (refill records, medication possession ratio, pill counts; 77.6%; 6 studies) gave similar estimates. Applying a stricter definition to the same patients lowered the proportion adherent by 12.5–53.0 percentage points, and pooled adherence was 51.3% when a perfect Morisky score was required. In all 6 outcome cohorts, nonadherence was associated with at least 1 poorer outcome. Financial and psychological factors were most often associated with adherence. Three intervention studies reported higher adherence, although the pharmacist study measured"
+    },
+    {
+     "doi": "10.1177/10781552261510095",
+     "titre": "Non-ICANS neurotoxicity in CAR-T cell therapy: Mechanisms, monitoring gaps, and implications for expanding indications",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Journal of Oncology Pharmacy Practice",
+     "resume": "Objective To review emerging non-ICANS neurotoxicities associated with chimeric antigen receptor (CAR) T-cell therapy, particularly in patients with pre-existing neuroinflammatory disorders and expanding therapeutic indications. Data Sources Relevant literature on CAR-T-associated neurotoxicity, including clinical trials, observational studies, and reports describing delayed-onset neurological complications, was reviewed. Data Summary CAR-T therapy is expanding from refractory hematological malignancies to autoimmune and neurological disorders, with studies such as CASTLE and MG-001 reporting promising outcomes. Emerging non-ICANS toxicities include movement and cognitive disturbances, parkinsonism, cranial nerve palsies, peripheral neuropathy, and tumor inflammation-associated neurotoxicity (TIAN). Diagnosis remains challenging because of overlapping inflammatory mechanisms and limited baseline assessments. FDG-PET, electroencephalography, and neurofilament light chain may assist evaluation. Management includes close monitoring, corticosteroids, and, in selected cases, CAR-T-cell depletion. Persistent neurocognitive impairment highlights concerns regarding long-term neurological outcomes. Current ASTCT grading criteria may inadequately characterize these delayed syndromes. Conclusions Standardized monitoring, improved classification, and multidisciplinary management are needed to characterize non-ICANS neurotoxicity and support the safe expansion of CAR-T therapy into neurol"
+    },
+    {
+     "doi": "10.1177/10781552261513713",
+     "titre": "Antibody-drug conjugates and drug interactions: Same payload, different guidance",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Journal of Oncology Pharmacy Practice",
+     "resume": ""
+    },
+    {
+     "doi": "10.1177/10781552261506354",
+     "titre": "A stability study of ruxolitinib suspensions in a new high acyl gellan gum based vehicle",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Journal of Oncology Pharmacy Practice",
+     "resume": "Introduction Ruxolitinib, a JAK1/2 inhibitor used in hematologic malignancies and acute steroid-refractory graft-versus-host disease, is available as oral tablets, which are unsuitable for children or patients with dysphagia. Oral suspensions offer an appropriate alternative, particularly for such populations. However, ensuring chemical and physical stability in suspension form is critical for therapeutic safety and efficacy. This study evaluated the stability of a 1 mg/mL ruxolitinib suspension prepared in high-acyl (HA) gellan gum-based vehicle and compared to ruxolitinib suspension in Orablend ® , a commercial ready-to-use vehicle. Methods Samples were stored at 4 °C and room temperature for 90 days. Chemical stability was assessed using a validated LC-MS/MS stability indicating method. Sedimentation, pH, and appearance were also monitored. Ruxolitinib concentrations remained within ±10% of the initial value under all storage conditions, only traces of degradation product were detected. Results The HA-gellan gum-based formulation exhibited superior physical stability with no sedimentation observed, in contrast to the Orablend ® suspension where sedimentation appeared; pH and appearance remained stable over time. Conclusion These findings support the suitability of HA-gellan gum as a suspending agent for preparation of stable, paediatrics appropriate ruxolitinib suspensions."
+    },
+    {
+     "doi": "10.1177/10781552261505494",
+     "titre": "Development of a medication review process for ambulatory older adults with cancer",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "Journal of Oncology Pharmacy Practice",
+     "resume": "Introduction To optimise medication management in older adults with cancer, an assessment, composed of a structured medication review, to complement a Comprehensive Geriatric Assessment (CGA) that encompasses the unique needs of each patient is vital. This medication review should meet the definition of clinical pharmacy as outlined by the European Society of Clinical Pharmacy (ESCP) and should be aligned with the European Association of Hospital Pharmacy (EAHP) statements on clinical pharmacy. Aim To describe the development of a comprehensive patient-centred medication review process in an outpatient geriatric oncology clinic. Methods An adaptive, iterative approach to developing complex interventions was implemented at the University Hospital Waterford (UHW) Geriatric Oncology Assessment and Liaison (GOAL) clinic to design a medication review process between July 2022 and October 2024. This was integrated using the ADAPT guidance. The medication review process, and tools used to inform the medication review recommendations at baseline and at the conclusion of the adaptation period are outlined. Key learning outcomes Medication reviews in older adults with cancer should be context- and prognosis- dependent. A two-day outpatient clinic model facilitated an advanced medication review, that allowed better focus on patient-centred outcomes. The heterogeneity of older adults with cancer demands an adaptive approach to such reviews. Strict adherence to practice-based guidelines c"
+    },
+    {
+     "doi": "10.1177/10781552261512228",
+     "titre": "The hidden burden of drug management in non-profit clinical trials in pediatric hematology-oncology: Results of a survey across centers of the AIEOP network",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "Journal of Oncology Pharmacy Practice",
+     "resume": "Introduction Non-profit clinical trials are essential for independent evidence generation in pediatric hematology-oncology, but investigational medicinal product (IMP) management may create organizational and financial burdens at participating sites. This survey examined pharmacy resources, allocation of responsibilities, procurement, reimbursement, and fees across Italian pediatric hematology-oncology centers. Methods A multicenter cross-sectional survey of the Italian Association of Pediatric Hematology and Oncology (AIEOP) network was conducted between June and September 2025 using a 20-question electronic questionnaire. Results were summarized descriptively. Results Twenty-six of 49 invited AIEOP centers responded (53.1%). Twenty-four (92.3%) reported research coordination personnel, and 12 (46.2%) had pharmacists exclusively dedicated to clinical trials. Pharmacy-only ordering was reported by 13 centers (50.0%), and pharmacy-only accountability by 8 (30.8%). Seventeen (65.4%) reported managing non-profit trials involving authorized medicines used off-label. Thirteen (50.0%) reported upfront purchasing followed by sponsor reimbursement, while 16 (61.5%) applied a pharmacy management fee. Conclusions Pharmacy-related responsibilities and costs differ substantially among AIEOP centers. Joint feasibility assessment by investigators, research units, and hospital pharmacies may improve transparency of responsibilities, procurement pathways, and study budgets. The relationship "
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Oncologie",
+   "revue": "Nature Reviews Cancer",
+   "source": "ISSN 1474-1768",
+   "total": 4,
+   "items": [
+    {
+     "doi": "10.1038/s41568-026-01009-8",
+     "titre": "Circadian profiling of circulating tumour-derived extracellular vesicles with ctEV-CLOCK",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Nature Reviews Cancer",
+     "resume": ""
+    },
+    {
+     "doi": "10.1038/s41568-026-01008-9",
+     "titre": "METTL1 meets its match",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Nature Reviews Cancer",
+     "resume": ""
+    },
+    {
+     "doi": "10.1038/s41568-026-00999-9",
+     "titre": "Determinants and strategies for enhancing CAR T cell persistence in cancer",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "Nature Reviews Cancer",
+     "resume": ""
+    },
+    {
+     "doi": "10.1038/s41568-026-01010-1",
+     "titre": "How to choose the wrong mentor",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "Nature Reviews Cancer",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Oncologie",
+   "revue": "Lancet Oncology",
+   "source": null,
+   "total": 0,
+   "items": [],
+   "erreur": "https://api.crossref.org/journals/1474-5488/works?filter=from-created-date%3A2026-11-30%2Cuntil-created-date%3A2026-12-06&rows=200&offset=0&select=title%2CDOI%2Ccreated%2Cpublished-online%2Cpublished-print%2Ctype%2Cabstract%2Ccontainer-title%2CISSN&sort=created&order=desc&mailto=drbertrand.github.io"
+  },
+  {
+   "theme": "Oncologie",
+   "revue": "Journal of Clinical Oncology",
+   "source": "ISSN 1527-7755",
+   "total": 12,
+   "items": [
+    {
+     "doi": "10.1200/jco-26-00256",
+     "titre": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": "Purpose Endocrine therapy (ET) and postoperative radiation therapy (RT) are routinely combined in the management of hormone receptor–positive early breast cancer. However, uncertainty persists regarding the optimal sequencing of these treatments, particularly whether delaying ET until completion of RT reduces radiation-related adverse events (AEs). We systematically reviewed the available evidence on the safety and sequencing of ET and RT. Materials and Methods A systematic review was conducted according to Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. MEDLINE, Embase, Web of Science, Cochrane Library, and Scopus were searched for clinical studies published between 1995 and March 2026 evaluating concurrent or sequential ET and RT. Randomized trials, prospective and retrospective cohort studies, and selected registry-based analyses were included. Results Evidence predominantly concerns tamoxifen and aromatase inhibitors (AIs) in the postoperative setting. Historical studies reported increased radiographic or subclinical breast and pulmonary fibrotic changes with concurrent tamoxifen. In contrast, contemporary studies demonstrate low rates of clinically relevant RT-related AEs and do not show that delaying tamoxifen reduces clinically meaningful AEs. Available prospective and retrospective data consistently show no increase in acute or late RT-related AEs with concurrent AIs and no adverse effect on RT delivery. Across comparative studies, no co"
+    },
+    {
+     "doi": "10.1200/jco-26-01333",
+     "titre": "Expanding Therapeutic Strategies in Metastatic Androgen Pathway Modulator–Resistant Prostate Cancer",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": "Earlier incorporation of effective therapies is reshaping the management of advanced prostate cancer (PC) and changing the clinical and biological landscape of androgen pathway modulator–resistant (APMR) disease. As a result, APMR PC is increasingly characterized by biological heterogeneity. These evolving disease states create new therapeutic opportunities while increasing the complexity of treatment selection and therapeutic sequencing. This review discusses recent advances in the management of APMR PC, focusing on strategies targeting persistent androgen receptor signaling, homologous recombination repair (HRR) deficiency, targeted radionuclide therapy, and emerging antigen-directed approaches, including bispecific T-cell engagers and antibody-drug conjugates. As the number of available therapies continues to grow, biomarker-guided management is becoming increasingly important. Established biomarkers, including HRR alterations, mismatch repair deficiency, and prostate-specific membrane antigen expression, already inform treatment selection, whereas emerging tissue- and blood-based biomarkers, molecular classifiers, and advanced imaging approaches may further refine patient stratification and characterize evolving disease states. Clinical trial design will also need to evolve to reflect biomarker-defined populations, earlier use of effective therapies, appropriate contemporary control arms, and standardized end points. Continued progress in APMR PC will depend not only on d"
+    },
+    {
+     "doi": "10.1200/jco-26-00698",
+     "titre": "[ 18 F]16α-Fluoro-17β-Estradiol-Positron Emission Tomography as a Predictive Measure for First-Line Endocrine Therapy in Patients With Newly Diagnosed Metastatic Breast Cancer (ECOG-ACRIN EAI142)",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": "Purpose The ECOG-ACRIN trial (EAI142) measured [ 18 F]16α-fluoro-17β-estradiol (FES) uptake before first-line endocrine therapy in patients with estrogen receptor–positive (ER+) metastatic breast cancer (MBC) to predict the clinical benefit of endocrine therapy alone or in combination with targeted therapy. Methods Fourteen centers enrolled 105 patients; 98 completed study procedures and endocrine treatment. Baseline [ 18 F]fluorodeoxyglucose (FDG)-positron emission tomography (PET)/computed tomography (CT) was also obtained in 67 patients. Maximum standardized uptake value (SUV max ) of up to five lesions were assessed qualitatively and quantitatively with FES-PET/CT alone and then in the subset with both FES and FDG-PET/CT scans. Patients were followed for 6-month tumor response, categorized as clinical benefit versus progressive disease (primary end point) and for progression-free survival (secondary end point) during study follow-up, which continued until 2 years after the last patient was enrolled. Reproducibility of SUV max was tested in 10 patients using a second FES-PET/CT before treatment. Results Of 450 lesions identified, the majority were in bone. Most patients had five or more evaluable lesions (83/98, 85%) and were treated with an aromatase inhibitor (68/98, 69%) and CDK4/6 inhibitor (86/98, 88%). There was a wide uptake range (SUV max 1.2-44.7), but no patient had an average SUV max less than the prespecified threshold (1.5); therefore negative predictive value"
+    },
+    {
+     "doi": "10.1200/jco-26-02006",
+     "titre": "When Are Randomized Controlled Trials Not Required in Oncology?",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1200/jco-26-02329",
+     "titre": "Reply to: Reassessing the Frequency of Brain-Only Progression in Extensive-Stage Small Cell Lung Cancer",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1200/jco-26-01413",
+     "titre": "Reassessing the Frequency of Brain-Only Progression in Extensive-Stage Small Cell Lung Cancer",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1200/jco-26-00828",
+     "titre": "Dinutuximab Beta Long-Term Infusion Alone or With Subcutaneous Interleukin-2 for Patients With Relapsed/Refractory High-Risk Neuroblastoma: A Randomized, SIOPEN Phase II Trial",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": "Purpose The role of subcutaneous interleukin-2 (scIL-2) in anti-GD 2 antibody therapy with dinutuximab beta (DB) given as long-term infusion (LTI) was determined in patients with high-risk neuroblastoma (HRNB) with relapsed disease or who were refractory to, or had major treatment deviations from, frontline treatment. In addition, immunologic biomarkers associated with outcomes were analyzed. Methods Eligible patients were enrolled in an open-label Society of Pediatric Oncology Europe Neuroblastoma (SIOPEN) phase II study (EudraCT 2009-018077-31) and randomly assigned to receive ≤5 cycles of DB-LTI 10 mg/m 2 once daily (days 8-17) with and without scIL-2 6 × 10 6 IU/m 2 once daily (days 1-5 and 8-12). All patients received oral isotretinoin 160 mg/m 2 divided into two equal doses given twice daily (days 19-32). The primary end point was event-free survival (EFS). Secondary end points included safety, overall survival (OS), and immunologic parameters. Results In total, 160 patients were randomly assigned to receive DB alone (n = 81) or DB + scIL-2 (n = 79); the median follow-up was 8 years. Risk factors, including stage, age, MYCN amplification, and disease status, were well-balanced between arms. The 5-year EFS was 53 ± 6% versus 53% ± 6% for DB alone versus DB + scIL-2 ( P = .669). The OS was 63% ± 5% versus 65% ± 5% ( P = .679). Higher levels of cytokines, soluble activation markers, and immune checkpoints were observed in patients who received DB + scIL-2 compared with DB "
+    },
+    {
+     "doi": "10.1200/jco-26-02332",
+     "titre": "Reply to: “It Is Not Time to Abandon Low-Dose Tamoxifen for Premenopausal Women” and “Low-Dose Tamoxifen in Premenopausal Breast Neoplasia: Contralateral Benefit Without Overall Benefit”",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1200/jco-25-03131",
+     "titre": "ASKB589, a Novel Anti-Claudin 18.2 Antibody, Plus Capecitabine/Oxaliplatin With PD-1 Blockade as First-Line Therapy for Gastric and Gastroesophageal Junction Adenocarcinoma: Two Phase I/II Trials",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": "Purpose ASKB589 is an afucosylated, antibody-dependent cellular cytotoxicity-enhanced immunoglobulin G1 antibody targeting claudin 18.2 (CLDN18.2). Two sequential phase I/II clinical trials were conducted to assess the safety and efficacy of ASKB589 plus capecitabine/oxaliplatin (CapOx) with an anti–PD-1 antibody as first-line therapy for advanced gastric/gastroesophageal junction cancer (GC/GEJC). Methods Two sequential phase I/II clinical trials ( NCT04632108 and NCT05632939 ) enrolled 102 and 62 patients, respectively, comprising dose-escalation (3 + 3 design) and dose-expansion phases. CLDN18.2 was centrally assessed by immunohistochemistry. ASKB589 was administered intravenously at 3, 6, 10, or 15 mg/kg once every 3 weeks with CapOx (dual-modality therapy) or at 6 or 10 mg/kg once every 3 weeks with CapOx plus an anti–PD-1 antibody (triple-modality therapy). The primary objective was safety and secondary objectives included preliminary antitumor activity, pharmacokinetics, and immunogenicity. Results No dose-limiting toxicities occurred. Adverse events were predominantly grade 1-2, most commonly gastrointestinal toxicity and hypoalbuminemia. The recommended phase II dose was 6 mg/kg once every 3 weeks. In patients with moderate-to-high CLDN18.2 expression at 6 mg/kg once every 3 weeks, the triple-modality therapy achieved a confirmed objective response rate of 75.5% versus 64.9% with the dual-modality during dose expansion; the median duration of response was 13.9 months"
+    },
+    {
+     "doi": "10.1200/jco-26-01670",
+     "titre": "It Is Not Time to Abandon Low-Dose Tamoxifen for Premenopausal Women",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1200/jco-26-02084",
+     "titre": "Low-Dose Tamoxifen in Premenopausal Breast Neoplasia: Contralateral Benefit Without Overall Benefit",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1200/jco-26-00413",
+     "titre": "Intratumoral L19–Targeted Immunocytokine Therapy in Locally Advanced Basal Cell Carcinoma: Results of a Phase II Trial",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "Journal of Clinical Oncology",
+     "resume": "Purpose To evaluate the efficacy and safety of intratumoral daromun (L19IL2 and L19TNF) in patients with high-risk or locally advanced basal cell carcinoma (laBCC) ineligible for or refusing surgery or radiotherapy. Methods DUNCAN (ClinicalTrials.gov identifier: NCT04362722 ) was an open-label, multicenter, phase II trial enrolling patients with BCC or cutaneous squamous cell carcinoma, who were ineligible for or refused surgery or radiotherapy. Patients with injectable lesions received intratumoral daromun injections. This report focuses on the BCC cohort. After the first 12 patients with BCC, the protocol was amended to add an expanded cohort with the primary end point of confirmed best overall response rate (BORR) by RECIST v1.1. Secondary end points included pathologic complete response (pCR), disease control rate (DCR), time to and duration of response, progression-free survival (PFS), and safety. Results Twelve patients with laBCC were enrolled in the exploratory cohort, and 59 in the expanded cohort. The median follow-up at data cutoff (June 2025) was 32 weeks. The BORR was 57.9% (33 of 57), with complete response in 43.8% (25 of 57) and partial response in 14.0% (8 of 57); the DCR was 87.7% (50 of 57). The median time to response was 7.14 weeks; only six of 33 responders (18%) progressed. The median PFS was 12 months (95% CI, 11.7 to not estimable). pCR was observed in 8 of 12 exploratory cohort patients and in 52.6% (30 of 57) of expanded cohort patients by local ass"
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Oncologie",
+   "revue": "JAMA Oncology",
+   "source": null,
+   "total": 0,
+   "items": [],
+   "erreur": "https://api.crossref.org/journals/2374-2445/works?filter=from-created-date%3A2026-11-30%2Cuntil-created-date%3A2026-12-06&rows=200&offset=0&select=title%2CDOI%2Ccreated%2Cpublished-online%2Cpublished-print%2Ctype%2Cabstract%2Ccontainer-title%2CISSN&sort=created&order=desc&mailto=drbertrand.github.io"
+  },
+  {
+   "theme": "Oncologie",
+   "revue": "Annals of Oncology",
+   "source": "ISSN 0923-7534",
+   "total": 8,
+   "items": [
+    {
+     "doi": "10.1016/j.annonc.2026.11.015",
+     "titre": "Challenges in Emulating a Target Trial of GLP-1 Receptor Agonists and Cancer Risk",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "Annals of Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.annonc.2026.11.012",
+     "titre": "Reply to letter to the Editor on 'Overall survival with abemaciclib in early breast cancer'",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Annals of Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0923-7534(26)08663-1",
+     "titre": "Table of Contents",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Annals of Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0923-7534(26)08664-3",
+     "titre": "Editorial Board",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Annals of Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.annonc.2026.11.001",
+     "titre": "ESCAT v2: a useful and evolving tool for a sound and pragmatic approach to precision oncology",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Annals of Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.annonc.2026.10.1289",
+     "titre": "New author guidelines on disclosure of adverse events and use of subjective or judgmental terminology for oncology clinical trials: A collaboration between major journals",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Annals of Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.annonc.2026.11.011",
+     "titre": "Reply to the Letter to the Editor ‘Gastric and oesophageal cancer: ESMO Clinical Practice Guideline—clarifying D-FLOT for cT2N0 gastric cancer’ (in regard to “Gastric and oesophageal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up”)’ by S. Sun and G. Zhang.",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.annonc.2026.11.002",
+     "titre": "Thanks to Referees 2026",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Oncology",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Infectiologie",
+   "revue": "Lancet Infectious Diseases",
+   "source": "ISSN 1473-3099",
+   "total": 10,
+   "items": [
+    {
+     "doi": "10.1016/s1473-3099(26)00630-4",
+     "titre": "TORCH to ACTORS: rethinking the acronym for congenital infections",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s1473-3099(26)00534-7",
+     "titre": "Clinical implications of antimicrobial resistance in armed conflicts",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s1473-3099(26)00598-0",
+     "titre": "The growing urgency of vector-borne disease control in conflict",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s1473-3099(26)00585-2",
+     "titre": "Cefmetazole: hiding in plain sight",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s1473-3099(26)00532-3",
+     "titre": "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum β-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s1473-3099(26)00578-5",
+     "titre": "The last mile of leprosy elimination needs diagnostic assurance",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s1473-3099(26)00635-3",
+     "titre": "Poxed: Exploring the history of germs in Edinburgh and beyond",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s1473-3099(26)00636-5",
+     "titre": "Colonialism and rural knowledge",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s1473-3099(26)00528-1",
+     "titre": "Global, regional, and national dengue burden, 1990–2023: a systematic analysis from the Global Burden of Disease Study 2023",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s1473-3099(26)00531-1",
+     "titre": "Dengue deaths are clear, the disability burden is not",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "The Lancet Infectious Diseases",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Infectiologie",
+   "revue": "Clinical Infectious Diseases",
+   "source": "ISSN 1537-6591",
+   "total": 5,
+   "items": [
+    {
+     "doi": "10.1093/cid/ciag769",
+     "titre": "NATURE-US: The Natural History of Antifungal Therapy Failure in Invasive Candidiasis in the United States (MSG-16)",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-04",
+     "revue_crossref": "Clinical Infectious Diseases",
+     "resume": "Abstract Background Despite widespread antifungal therapy, invasive candidiasis (IC) remains life-threatening, particularly in immunocompromised individuals. We determined the incidence and causes of antifungal therapy failure (AFTF) among patients with IC, along with management and outcomes, to better understand AFTF natural history in the United States. Methods NATURE-US was an observational cohort study across five medical centers in the United States investigating AFTF among patients with culture-proven IC (including candidemia). The study comprised two patient cohorts, one prospective (June 2018–December 2021) and one retrospective (June 2017–June 2018). Efficacy was assessed as the global outcome; success was complete or partial response. Data were summarized descriptively. Results Among 1627 cases, 67.0% were diagnosed with candidemia and 33.0% with deep-seated candidiasis. AFTF incidence was 6.9% (n=112; all refractory IC). Mean age was 53.9 years and 54.5% were male. Global success at end of treatment was 53.6%. Thirty-day all-cause mortality was 30.4% (n=34); at 6-week follow-up, 50 patients (44.6%) died, 23 were lost to follow-up, and 2/39 (5.1%) remaining patients had recurrent IC. Mean (standard deviation [SD]) duration of antifungal therapy was 69.4 (179.8) days. Micafungin was the most frequently (91.1%) used antifungal. Overall, 77.7% were admitted to intensive care. The most frequently isolated species were C. glabrata, C. albicans, and C. parapsilosis. Concl"
+    },
+    {
+     "doi": "10.1093/cid/ciag756",
+     "titre": "A Single Adolescent Dose of 4CMenB Effectively Boosts Immune Responses up to 19 Years after Priming in Infancy: Results from a Phase 3b, Open-Label, Multicenter Study",
+     "type": "journal-article",
+     "date": "2026-12-06",
+     "created": "2026-12-03",
+     "revue_crossref": "Clinical Infectious Diseases",
+     "resume": "Abstract Background Vaccination against meningococcal serogroup B (MenB) in adolescence can provide protection against the second MenB disease peak. This study (NCT06995430) assessed immune responses to a booster dose of MenB vaccine, 4CMenB, in individuals aged 10–20 years who were vaccinated as infants. Methods The study included 2 groups (3:1 ratio): participants primed with 4CMenB as infants received 1 4CMenB dose (primed group; N=234); participants not previously MenB-vaccinated received 2 4CMenB doses 1 month apart (naïve group; N=78). The primary objective was to demonstrate superiority of immune responses to the booster dose versus the first dose in the naïve group against 4 MenB indicator strains, based on between-group ratios of human serum bactericidal assay (hSBA) geometric mean titers (GMTs) 1 month post-vaccination. Results The primary endpoint (lower limits of 95% confidence intervals [CIs] &amp;gt;1) was met, demonstrating superiority of the booster dose. Post-vaccination between-group GMT ratios (primed:naïve) were 3.89 (95% CI: 2.778–5.461) for fHbp, 15.55 (10.723–22.546) for NadA, 1.35 (1.004–1.820) for NHBA, and 1.77 (1.247–2.499) for PorA. Percentages of participants with hSBA titers ≥4 were 87.9% for fHbp, 99.1% for NadA, 85.7% for NHBA, and 70.7% for PorA in the primed group and, respectively, 64.1%, 87.2%, 56.6%, and 41.6% in the naïve group. 4CMenB was well tolerated, with no safety concerns identified. Conclusions 4CMenB vaccination in infancy induce"
+    },
+    {
+     "doi": "10.1093/cid/ciag770",
+     "titre": "Few Classes, Fewer Options: The Clinical Challenge of Refractory Invasive Candidiasis",
+     "type": "journal-article",
+     "date": "2026-12-07",
+     "created": "2026-12-02",
+     "revue_crossref": "Clinical Infectious Diseases",
+     "resume": ""
+    },
+    {
+     "doi": "10.1093/cid/ciag772",
+     "titre": "High rates of virologic resuppression after prolonged treatment interruption among people with HIV restarting Bictegravir/Emtricitabine/Tenofovir Alafenamide: a real-world cohort study",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-02",
+     "revue_crossref": "Clinical Infectious Diseases",
+     "resume": "Abstract Among 297 adults with HIV-1 RNA &amp;gt;200 copies/mL restarting bictegravir/emtricitabine/tenofovir alafenamide after ≥6 months off ART, 94.3% had documented HIV-1 RNA &amp;lt;50 copies/mL within 6 months. Selective extended review documented resuppression in 99.0% by 12 months. These findings support restarting a previously effective high-barrier regimen."
+    },
+    {
+     "doi": "10.1093/cid/ciag762",
+     "titre": "Acting on Viremia Before Resistance: Virologic Failure Definitions With Long-Acting Cabotegravir Plus Rilpivirine. Reply to Konishi",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-01",
+     "revue_crossref": "Clinical Infectious Diseases",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Infectiologie",
+   "revue": "Clinical Microbiology and Infection",
+   "source": "ISSN 1198-743X",
+   "total": 6,
+   "items": [
+    {
+     "doi": "10.1016/j.cmi.2026.11.040",
+     "titre": "Cycle threshold values from point-of-care PCR as predictor of Influenza A contagiousness: An exploratory accuracy study using viral culture as reference",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Clinical Microbiology and Infection",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.cmi.2026.11.038",
+     "titre": "Predictors of urine culture positivity in women with suspected uncomplicated urinary tract infection: the role of symptoms and urine dipsticks.",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Clinical Microbiology and Infection",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.cmi.2026.11.022",
+     "titre": "Bacterial lysates and antibiotic use in children with recurrent respiratory infections: a systematic review",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Clinical Microbiology and Infection",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.cmi.2026.11.036",
+     "titre": "Heterogeneity of Gram-positive bacteremia: Implications for management and research in Staphylococcus aureus and vancomycin-resistant Enterococcus bacteremia",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Clinical Microbiology and Infection",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.cmi.2026.11.035",
+     "titre": "Antifungal stewardship: current landscape, emerging challenges and future directions - a narrative review and proposed metrics framework",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Clinical Microbiology and Infection",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.cmi.2026.11.034",
+     "titre": "Bringing microbiological expertise closer to preanalytical decisions with large language models",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "Clinical Microbiology and Infection",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Infectiologie",
+   "revue": "Journal of Antimicrobial Chemotherapy",
+   "source": "ISSN 1460-2091",
+   "total": 1,
+   "items": [
+    {
+     "doi": "10.1093/jac/dkag419",
+     "titre": "Dam methyltransferase contributes to PhoB-mediated persister formation under inorganic phosphate starvation",
+     "type": "journal-article",
+     "date": "2026-12-07",
+     "created": "2026-12-01",
+     "revue_crossref": "Journal of Antimicrobial Chemotherapy",
+     "resume": "Abstract Background Antibiotic resistance is exacerbated by bacterial persistence, and epigenetic regulation is crucial. Although DNA adenine methyltransferase (Dam) is known to contribute to persistence, its downstream regulatory networks are poorly defined. Objectives This study aims to elucidate how Dam methylation modulates the PhoBR two-component system, thereby influencing persister formation in Escherichia coli (E. coli). Methods Comparative genomics identified conserved motifs in the phoB promoter. CRISPR-Cas9 generated gene deletions. Electrophoretic mobility shift assay (EMSA) tested Dam binding; reporter assays confirmed regulation. PhoB phosphorylation and total protein levels were assessed by Phos-tag and western blot, respectively. Persister survival and biofilm formation were quantified. Results A highly conserved GATC motif was identified within the phoB promoter. EMSA confirmed Dam's sequence-specific binding to this site. Reporter assays demonstrated that Dam regulates phoB promoter activity via this GATC motif. Deletion of dam attenuated the phosphate sensitivity of the PhoBR pathway, reduced PhoB phosphorylation and protein levels, and diminished expression of downstream PhoB-regulated genes. Phenotypically, phoB deletion under inorganic phosphate (Pi) starvation specifically impaired persister tolerance to ciprofloxacin and gentamicin, but not to ampicillin, and reduced biofilm formation. Conclusions This study demonstrates that Dam serves as an upstream "
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Infectiologie",
+   "revue": "International Journal of Antimicrobial Agents",
+   "source": "ISSN 0924-8579",
+   "total": 13,
+   "items": [
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108101",
+     "titre": "Evaluation of PEN-FAST Score Utilization in Inpatient Penicillin Allergy Delabeling: The Multicenter EvuPen Study",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108091",
+     "titre": "Serogroup Y clonal complex 23 Neisseria meningitidis quinolone resistance originated from Neisseria gonorrhoeae",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108096",
+     "titre": "Emergence of plasmid-borne erm(55)-associated macrolide resistance in Mycobacterium chelonae and other rapidly growing non-tuberculous mycobacteria in France",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108095",
+     "titre": "Fluoroquinolone resistance as an early event in the evolution of Gram-negative multidrug-resistant clone",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108090",
+     "titre": "The steady-state post-infusion concentration (C0.5h) as an exploratory marker of nephrotoxicity in critically ill patients receiving Colistin: A Prospective Multicenter Study",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108088",
+     "titre": "Levofloxacin-Associated Drug-Induced Liver Injury in Hospitalized Children",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108092",
+     "titre": "Global mortality burden of bacterial antimicrobial resistance among adults aged 70 years and older, 1990–2050",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108093",
+     "titre": "Meropenem/vaborbactam dosing by continuous infusion may optimize aggressive joint PK/PD target attainment against KPC-producing Enterobacterales infections in critically ill patients",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108094",
+     "titre": "Global phylogeography and genomic characterization of blaNDM-positive Enterobacter cloacae complex: a nine-year genomic epidemiology study",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108097",
+     "titre": "Emergence of mcr-8-positive Klebsiella pneumoniae from cattle in China",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108089",
+     "titre": "Global and regional minimum inhibitory concentration and antimicrobial susceptibility patterns of Pseudomonas aeruginosa exhibiting difficult-to-treat resistance: Data from the 2020–2024 Antimicrobial Testing Leadership and Surveillance program",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108087",
+     "titre": "Bacteriophage phiYH65 restores polymyxin B susceptibility in resistant Klebsiella pneumoniae via wzt-mediated lipopolysaccharide remodeling",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.ijantimicag.2026.108086",
+     "titre": "Evaluation of MALDI-TOF mass spectrometry for the rapid detection of beta-lactamase activity in Escherichia coli isolates: chemistry directed vs. machine learning directed outcomes",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "International Journal of Antimicrobial Agents",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Infectiologie",
+   "revue": "Antimicrobial Agents and Chemotherapy",
+   "source": "ISSN 1098-6596",
+   "total": 6,
+   "items": [
+    {
+     "doi": "10.1128/aac.01082-26",
+     "titre": "Multidrug-resistant Ralstonia in the United States: a 10-year cohort surveillance to antimicrobials including OXA-active β-lactamase inhibitors",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "Antimicrobial Agents and Chemotherapy",
+     "resume": "ABSTRACT Ralstonia species are emerging, opportunistic pathogens associated with infections in neonates and immunocompromised patients. Despite increasing case reports, comparative minimum inhibitory concentration (MIC) data remain scarce. Furthermore, Ralstonia can harbor diverse OXA-type β-lactamases; however, the efficacy of OXA-active β-lactamase inhibitors has not been investigated. We evaluated 102 clinical Ralstonia isolates ( R. pickettii , R. mannitolilytica , and R. insidiosa ) collected across the United States (2016–2025). Seven antibiotics were tested against all isolates via manual broth microdilution; a subset of isolates (2020–2025) was screened against five additional agents, including novel β-lactam/β-lactamase inhibitors and cefiderocol. MICs were recorded at 20 and 48 h to evaluate the impact of incubation time. Frequently labeled as a low-virulence pathogen, the neutropenic murine lung model was also utilized to assess pathogenicity among five representative strains. Trimethoprim-sulfamethoxazole (MIC ₉₀ : 0.25 mg/L), levofloxacin (1 mg/L), and minocycline (2 mg/L) demonstrated high potency. While all the β-lactams and avibactam-based agents exhibited elevated MICs, sulbactam-durlobactam was highly potent (1 mg/L) relative to sulbactam (8 mg/L). R. mannitolilytica demonstrated elevated β-lactam MICs compared with R. pickettii and R. insidiosa . Overall, MIC values remained stable between the 20- and 48-h readings. Bacterial growth in the lung model was ob"
+    },
+    {
+     "doi": "10.1128/aac.00955-26",
+     "titre": "Echinocandins in the prevention and treatment of Pneumocystis jirovecii pneumonia: a reappraisal of current evidence",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "Antimicrobial Agents and Chemotherapy",
+     "resume": "ABSTRACT Pneumocystis jirovecii pneumonia (PJP) remains a major cause of morbidity and mortality among immunocompromised individuals, with an increasing burden among patients without HIV, in whom mortality approaches 35%–50% despite guideline-recommended treatment. Persistently poor outcomes, underutilization of prophylaxis, and treatment-limiting toxicities of trimethoprim/sulfamethoxazole (TMP/SMX) have renewed interest in alternative therapeutic strategies. Echinocandins inhibit β-1,3-D-glucan synthesis within the Pneumocystis cyst wall, resulting in selective cyst depletion, reduced pulmonary β-glucan burden, and prevention of infection in preclinical models. This narrative review critically appraises contemporary evidence for echinocandins in PJP treatment and prophylaxis, with emphasis on developments not fully represented in prior evidence syntheses, and remaining priorities for prospective investigation. Clinical evidence is derived almost entirely from retrospective cohorts and case reports, and is limited by confounding by indication, treatment-selection bias, heterogeneous treatment strategies and outcomes, and geographic concentration in East Asia. Observational studies suggest that early adjunctive caspofungin combined with TMP/SMX may improve clinical response, particularly in severe non-HIV PJP, but mortality findings are inconsistent, and a survival benefit has not been established. Evidence for HIV-associated PJP, salvage therapy, TMP/SMX-free regimens, other"
+    },
+    {
+     "doi": "10.1128/aac.01112-26",
+     "titre": "Broad and uniform in vitro activity of the second-generation fungerp SCY-247 across clinical Candida isolates",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "Antimicrobial Agents and Chemotherapy",
+     "resume": "ABSTRACT SCY-247 is a second-generation triterpenoid antifungal that inhibits 1,3-β-glucan biosynthesis. The mechanism of action is similar to that of echinocandins, but it has a different binding site and Fks enzyme inhibition properties. We investigated the in vitro activity against clinical yeast isolates, providing the first comprehensive EUCAST reference susceptibility data set for this agent. From January 2025 to June 2026, 1,350 clinical yeast isolates from 1,147 patients were susceptibility tested according to the EUCAST 7.4 reference method. SCY-247 MICs were determined alongside those of anidulafungin, micafungin, amphotericin B, fluconazole, and voriconazole. Wild type (WT) upper MIC limits (WT-UL) were determined using the ECOFFinder program for species with ≥20 isolates. fks target gene sequencing was performed for isolates non-wild type for SCY-247 or echinocandins. The in vitro activity against the dominant Candida species was uniform, with modal MICs within three dilutions (0.125–0.5 mg/L). Adopting SCY-247 WT-UL 99% and EUCAST echinocandin ECOFFs, 16 isolates were non-WT to either echinocandins (14 isolates) and/or SCY-247 (4 isolates), of which 2 were cross-non-WT to both classes, while 2 were SCY-247 non-WT only. The latter two did not have fks hotspot mutations, and high MICs could be ascribed to an Eagle-like effect at intermediate supra-inhibitory concentrations, which complicated MIC determination. The two cross-non-WT C. glabrata ( Nakaseomyces glabrat"
+    },
+    {
+     "doi": "10.1128/aac.01120-26",
+     "titre": "Loss of the high-affinity vacuolar Ca 2+ pump Pmc1p confers echinocandin tolerance in Candida albicans through enhancing calcineurin-based responses",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "Antimicrobial Agents and Chemotherapy",
+     "resume": "ABSTRACT Signaling through the calcium-activated calcineurin phosphatase promotes fungal survival of stressful conditions, including those imposed by antifungal medications. Calcium is an essential secondary messenger that regulates diverse cellular processes in eukaryotes; however, it is also profoundly toxic, and cytoplasmic concentrations must be tightly controlled. In fungi, the vacuole serves as a major calcium reservoir, with the H + -exchanger Vcx1p and P-type ATPase Pmc1p sequestering intracellular calcium. Upon stimulation, these stores can be released through the Yvc1p ion channel to create transient cytoplasmic pulses that activate calcium-dependent responses. Despite the importance of calcineurin signaling in sustaining fungal viability upon antifungal insult, the contribution of many other proteins responsible for intracellular calcium homeostasis during antifungal exposure remains poorly understood. Here, we investigated whether Yvc1p, Vcx1p, and Pmc1p influence the capacity of Candida albicans to endure exposure to the first-line echinocandin antifungals. Our results demonstrate that loss of Pmc1p function confers high levels of tolerance, with pmc1 ∆/∆ mutant cells sustaining less damage, surviving, and being capable of proliferation in the presence of supra-minimal inhibitory concentrations of the echinocandins. Moreover, this phenotype is dependent upon elevated signaling through the calcineurin pathway. Finally, we demonstrate that at least a subset of drug"
+    },
+    {
+     "doi": "10.1128/aac.00636-26",
+     "titre": "Nonclinical pharmacokinetics and relative efficacy of the first 25 novel tuberculosis drug combinations from the PAN-TB consortium: use of the BALB/c relapsing mouse model and combination pharmacokinetics within a modeling-based framework",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "Antimicrobial Agents and Chemotherapy",
+     "resume": "ABSTRACT The Project to Accelerate New Treatments for Tuberculosis (PAN-TB) aims to accelerate the development of shorter, simpler, and safer pan-TB combinations. To identify promising combinations, 25 prioritized four-drug regimens were evaluated in the BALB/c relapsing mouse model of TB using doses selected to achieve clinically relevant drug exposures. The combinations comprised eight PAN-TB drugs and candidates: the diarylquinoline bedaquiline (B), the nitroimidazoles pretomanid (Pa) and delamanid (Del), the decaprenylphosphoryl-β-D-ribose 2ʹ-epimerase inhibitor quabodepistat (Q), the oxazolidinone sutezolid (Sut), the adenylyl cyclase agonist GSK2556286 (286), and the leucyl-tRNA synthetase inhibitors GSK3211830 (830) and ganfeborole (GSK3036656, 656). Population PK analysis confirmed efficacy-study exposures were generally within twofold of the clinical target. All tested combinations demonstrated time-dependent bactericidal activity. Six regimens reduced lung bacterial burdens below the limit of detection after 8 weeks of treatment, similar to BPaMZ (M is moxifloxacin and Z is pyrazinamide). Sterilizing efficacy was assessed by modeling cure/relapse data to derive population time to cure for 90% of the mice ( T 90 ) values. Fifteen PAN-TB combinations achieved T 90 values below 5 months, sterilizing mice faster than the standard drug-susceptible TB treatment, RHZE/RH (R is rifampicin, H is isoniazid, and E is ethambutol). The most effective combinations, BPa830Sut, BPa"
+    },
+    {
+     "doi": "10.1128/aac.00818-26",
+     "titre": "Population pharmacokinetics and ethnic sensitivity of cefiderocol in Chinese adults, with PK/PD and exposure-response assessment in Chinese patients with complicated urinary tract infections",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "Antimicrobial Agents and Chemotherapy",
+     "resume": "ABSTRACT Cefiderocol is a novel siderophore cephalosporin developed for the treatment of multidrug-resistant and/or carbapenem-resistant gram-negative bacterial infections. This study evaluated the population pharmacokinetics (PopPK) and pharmacodynamics (PD) of cefiderocol to validate dosing regimens proposed for Chinese populations. Data from healthy Chinese volunteers and Chinese patients with complicated urinary tract infections (cUTI) were integrated with global clinical trial data (total N = 622) for analysis. A three-compartment model with linear elimination adequately described cefiderocol pharmacokinetics. Creatinine clearance (CrCL) and infection site were identified as significant covariates on clearance, whereas race was not a statistically significant covariate. Although steady-state exposures (AUC ss and C max,ss ) were approximately 13%–18% higher in Chinese patients compared with White participants, exposure-safety analyses revealed no significant association between increased exposure and adverse events. Monte-Carlo simulations demonstrated that standard renal function-adjusted dosing regimens achieved &gt;90% probability of target attainment (PTA) for 75% f T &gt;MIC (i.e., percentage of time that the free drug concentration is above the minimum inhibitory concentration) against pathogens with MICs ≤4 mg/L across all renal function groups. CFR analyses, using MIC distributions from 2023 Chinese surveillance data, estimated the population probability (i.e., &"
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Infectiologie",
+   "revue": "Infectious Diseases Now",
+   "source": "ISSN 2666-9919",
+   "total": 1,
+   "items": [
+    {
+     "doi": "10.1016/j.idnow.2026.105401",
+     "titre": "Seroprevalence and risk factors for toxoplasma, rubella, cytomegalovirus, and herpes simplex virus infections (TORCH complex) in third-trimester pregnant women in northeastern Iraq",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Infectious Diseases Now",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Réanimation",
+   "revue": "AJRCCM",
+   "source": "ISSN 1535-4970",
+   "total": 8,
+   "items": [
+    {
+     "doi": "10.1093/ajrccm/aamag657",
+     "titre": "Is a Traditional Lifestyle Approach Still the Foundation of Obesity Treatment in People with Obstructive Sleep Apnea?",
+     "type": "journal-article",
+     "date": "2026-12-07",
+     "created": "2026-12-05",
+     "revue_crossref": "American Journal of Respiratory and Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1093/ajrccm/aamag658",
+     "titre": "Digital CBT-I for Comorbid Insomnia and Sleep Apnea: Sleeping Better, Breathing Better?",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-02",
+     "revue_crossref": "American Journal of Respiratory and Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1093/ajrccm/aamag659",
+     "titre": "A Tale of Two Associations: Distinguishing Lung Dysfunction Subtypes after Primary Graft Dysfunction",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-02",
+     "revue_crossref": "American Journal of Respiratory and Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1093/ajrccm/aamag653",
+     "titre": "Mucus Plugs Across the COPD Continuum: Drivers, Consequences or Bystanders?",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-02",
+     "revue_crossref": "American Journal of Respiratory and Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1093/ajrccm/aamag578",
+     "titre": "Defining the Added Value of Inhaled Amikacin in Mycobacterium avium Complex Pulmonary Disease",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "American Journal of Respiratory and Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1093/ajrccm/aamag562",
+     "titre": "Objective Assessment of Sleep-Disordered Breathing Prevalence in People Experiencing Homelessness",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-01",
+     "revue_crossref": "American Journal of Respiratory and Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1093/ajrccm/aamag655",
+     "titre": "A crystal-clear view of mucus?",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-01",
+     "revue_crossref": "American Journal of Respiratory and Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1093/ajrccm/aamag636",
+     "titre": "Analysis of asthma outcomes across the lifespan uncovers link between airway type 2 inflammation and tissue-resident lymphocytes in older patients",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "American Journal of Respiratory and Critical Care Medicine",
+     "resume": "Abstract Rationale Asthma severity worsens with age and the mechanism may involve increases in airway inflammation. Objectives To compare inflammation outcomes in blood and sputum across the lifespan to inform understanding of mechanisms of age-related worsening in asthma severity. Methods Asthma traits and inflammation outcomes in blood and sputum were analyzed in 714 participants (ages 6 to 84 years) in Severe Asthma Research Program-3. Age was analyzed as a continuous variable and as tertiles. Sputum measures included gene expression of inflammation and gene signatures of lymphocyte subtypes derived from bulk RNA sequencing. Measurements and main results Compared to the youngest age tertile, those in middle and older age tertiles more commonly had severe asthma, chronic rhinosinusitis, nasal polyps, mucus plugging, and air trapping. Serum immunoglobulin E (IgE) and the number of allergen-specific IgE responses decreased markedly with age. Blood eosinophils tended to decrease with age and body mass index modified this relationship. Sputum cell gene signatures for type 1 and type 2 immune responses increased with age, as did gene signatures for multiple lymphocyte subtypes. There was a strong association between the type 2 gene mean (T2GM; a composite gene expression for IL-4, IL-5 and IL-13), and a gene signature for tissue-resident lymphocytes. Conclusion Asthma severity increases with age even as systemic measures of atopy decrease. Multiple measures of airway inflammatio"
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Réanimation",
+   "revue": "Intensive Care Medicine",
+   "source": "ISSN 1432-1238",
+   "total": 6,
+   "items": [
+    {
+     "doi": "10.1007/s00134-026-08687-w",
+     "titre": "West Nile neuroinvasive disease in the ICU: more than encephalitis",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Intensive Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00134-026-08681-2",
+     "titre": "Time to move beyond a fixed haemoglobin threshold for RBC transfusion along ICU stay in non-bleeding critically patients? Comments on the TRANSPORT trial",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Intensive Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00134-026-08671-4",
+     "titre": "Uncommon cause of meningoencephalomyelitis in immunocompromised patient",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Intensive Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00134-026-08683-0",
+     "titre": "Cuff-pressure targets and tracheal sealing in MICROINHALO",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Intensive Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00134-026-08682-1",
+     "titre": "Interpreting the early reintubation benefit of high-flow oxygen during breaks from noninvasive ventilation",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Intensive Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1007/s00134-026-08642-9",
+     "titre": "European ICU data space—a federated, living and scalable European ICU ecosystem",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Intensive Care Medicine",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Réanimation",
+   "revue": "Critical Care Medicine",
+   "source": "ISSN 1530-0293",
+   "total": 5,
+   "items": [
+    {
+     "doi": "10.1097/ccm.0000000000007333",
+     "titre": "Cardiotoxicity After Chimeric Antigen Receptor T-Cell Therapy: A Potential Contributor to Critical Illness Beyond Cytokine Release Syndrome and Immune Effector Cell-Associated Neurotoxicity Syndrome",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1097/ccm.0000000000007402",
+     "titre": "The authors reply:",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1097/ccm.0000000000007401",
+     "titre": "The authors reply:",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1097/ccm.0000000000007299",
+     "titre": "Mechanical Power in Acute Respiratory Distress Syndrome: The Overlooked Impact of Lung Size and Recruitability",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Critical Care Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1097/ccm.0000000000007329",
+     "titre": "Magnesium Supplementation and Atrial Arrhythmias in Critical Illness: Physiological Plausibility Versus Observational Evidence",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Critical Care Medicine",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Réanimation",
+   "revue": "Chest",
+   "source": "ISSN 0012-3692",
+   "total": 9,
+   "items": [
+    {
+     "doi": "10.1016/j.chest.2026.11.039",
+     "titre": "Approaching AMA Discharges with a Collaborative Discharge Organizational Focus to Increase Opportunities for Shared Decision-Making",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "CHEST",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.chest.2026.11.038",
+     "titre": "Incidental Pulmonary Nodule Lung Cancer Risk Prediction: A Large Cohort Analysis from Two Veterans Affairs Health Care Systems",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "CHEST",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.chest.2026.11.033",
+     "titre": "Prognostic Significance of Visceral Pleural Invasion Across Tumor Size Strata in Surgically Resected Node-Negative Non-Small Cell Lung Cancer",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "CHEST",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.chest.2026.11.031",
+     "titre": "Time-updated Next-day Prediction of Major Bleeding During Early Extracorporeal Membrane Oxygenation: A Multicenter Cohort Study",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "CHEST",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.chest.2026.11.036",
+     "titre": "Post-Extubation Respiratory Support Strategies in Trauma ICU Patients: A Single-Center Pragmatic Randomized Trial",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "CHEST",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.chest.2026.11.034",
+     "titre": "Changes in blood inflammatory phenotypes were associated with distinct clinical expressions of asthma in adults: the CONSTANCES cohort",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "CHEST",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.chest.2026.11.032",
+     "titre": "Integrating polygenic risk scores, quantitative CT metrics, and clinical risk factors for machine learning-based detection of chronic obstructive pulmonary disease",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "CHEST",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.chest.2026.11.035",
+     "titre": "Respiratory Outcomes in COPD with FEV1 ≥90% Predicted: Results from a Prospective Cohort Study",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "CHEST",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.chest.2026.11.030",
+     "titre": "Management Pathways, Readmission, and Mortality Among Adults Hospitalized With Chylothorax: A Multi-Institutional Cohort Study",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "CHEST",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Réanimation",
+   "revue": "Resuscitation",
+   "source": "ISSN 0300-9572",
+   "total": 3,
+   "items": [
+    {
+     "doi": "10.1016/j.resuscitation.2026.111410",
+     "titre": "Duration of Resuscitation and Outcomes in In-Hospital Cardiac Arrest in the United States",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Resuscitation",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.resuscitation.2026.111422",
+     "titre": "Beyond the Thermometer: Have We Gone Too Far in Moving Away from Therapeutic Hypothermia?",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Resuscitation",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.resuscitation.2026.111423",
+     "titre": "Mechanical circulatory support in cardiogenic shock and cardiac arrest – towards a phenotype-driven approach",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "Resuscitation",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Réanimation",
+   "revue": "Annals of Intensive Care",
+   "source": "ISSN 2110-5820",
+   "total": 10,
+   "items": [
+    {
+     "doi": "10.1016/j.aicoj.2026.100214",
+     "titre": "Effect of Combined Vasopressin and Angiotensin-II Therapy in Catecholamine-Refractory Vasodilatory Shock",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.aicoj.2026.100213",
+     "titre": "Associations of the Recruitment-to-Inflation Ratio with EIT-Derived Physiological Responses During a Mid-Pressure Recruitment Maneuver in ARDS: An Exploratory Study",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.aicoj.2026.100207",
+     "titre": "Corrigendum to “Beyond blood glucose targets: integrating glucose variability into acute glycemic Care in French ICUs – a multicenter prospective study.” [Ann Intensive Care (2026) 100193]",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.aicoj.2026.100218",
+     "titre": "Glycemic targets, glycemic variability and hypoglycemia: a reply to Chen and Chen",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.aicoj.2026.100212",
+     "titre": "Hemodynamics during veno-arterial ECMO: from physiology to clinical practice",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.aicoj.2026.100216",
+     "titre": "Temporal and external validation of a deep learning–based early warning system for clinical deterioration in general ward patients at two tertiary hospitals",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.aicoj.2026.100215",
+     "titre": "Long-term outcomes after ICU admission in ANCA-associated vasculitis",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.aicoj.2026.100219",
+     "titre": "When does computed tomography recognition of ARDS identify an opportunity to improve ventilation?",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.aicoj.2026.100217",
+     "titre": "Interpreting glycaemic targets and hypoglycaemia in intensive care",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/j.aicoj.2026.100220",
+     "titre": "Improved ARDS diagnosis does not necessarily translate into changes in ventilator settings",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "Annals of Intensive Care",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Réanimation",
+   "revue": "Critical Care",
+   "source": null,
+   "total": 0,
+   "items": [],
+   "erreur": "https://api.crossref.org/journals/1466-609X/works?filter=from-created-date%3A2026-11-30%2Cuntil-created-date%3A2026-12-06&rows=200&offset=0&select=title%2CDOI%2Ccreated%2Cpublished-online%2Cpublished-print%2Ctype%2Cabstract%2Ccontainer-title%2CISSN&sort=created&order=desc&mailto=drbertrand.github.io"
+  },
+  {
+   "theme": "Réanimation",
+   "revue": "Médecine Intensive Réanimation",
+   "source": "préfixe 10.37051",
+   "total": 0,
+   "items": [],
+   "erreur": null
+  },
+  {
+   "theme": "Revues générales",
+   "revue": "NEJM",
+   "source": "ISSN 1533-4406",
+   "total": 16,
+   "items": [
+    {
+     "doi": "10.1056/nejmp2613252",
+     "titre": "Beyond a Single Tragedy — Rethinking Postpartum Care in the United States",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmp2610481",
+     "titre": "Bring Back the Storytellers",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmp2612545",
+     "titre": "Covering Clinical Trial Costs — Challenging Proposed Boundaries",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmicm2609707",
+     "titre": "Chemical Ocular Injury from Acid",
+     "type": "journal-article",
+     "date": "2026-12-05",
+     "created": "2026-12-05",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmc2612934",
+     "titre": "Daraxonrasib for RAS -Mutant Non–Small-Cell Lung Cancer",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmcps2516646",
+     "titre": "Collateral Damage",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmc2612091",
+     "titre": "Talquetamab–Daratumumab in Relapsed or Refractory Myeloma",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmra2514107",
+     "titre": "Comprehensive Cancer Pain Management",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmclde2600661",
+     "titre": "Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmc2613249",
+     "titre": "Treatment Decisions in Multiple Myeloma",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmc2611002",
+     "titre": "Fatal Anaphylaxis from Occult Alpha-Gal Allergy",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejme2614319",
+     "titre": "The Case for Shorter Antibiotic Therapy in Orthopedic Infections",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmicm2610150",
+     "titre": "Acute Retinal Necrosis Due to Varicella–Zoster Virus",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmc2609390",
+     "titre": "IVUS or Angiography to Guide Complex High-Risk PCI",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmimc2603116",
+     "titre": "At the Heart of the Matter",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmc2613054",
+     "titre": "Fatal Cerebral Edema after Blood–Brain Barrier–Targeted Gene Therapy",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Revues générales",
+   "revue": "Lancet",
+   "source": "ISSN 0140-6736",
+   "total": 33,
+   "items": [
+    {
+     "doi": "10.1016/s0140-6736(26)02397-4",
+     "titre": "Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02337-8",
+     "titre": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02419-0",
+     "titre": "Felton James Earls",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02144-6",
+     "titre": "The future of medical research: human-inspired, AI-conducted",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02416-5",
+     "titre": "Ramani Atkuri: a forever optimist in rural India",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02288-9",
+     "titre": "LatAm-FINGERS: from evidence to equitable implementation – Authors' reply",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02447-5",
+     "titre": "Remembering Sabra and Shatila",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02451-7",
+     "titre": "Department of Error",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02443-8",
+     "titre": "Offline: Why the Ottawa Charter still matters",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02285-3",
+     "titre": "One year since the ceasefire: Gaza's patients are still waiting",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02446-3",
+     "titre": "New tuberculosis vaccines: preparations and pitfalls",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02287-7",
+     "titre": "Consolidating institutions without consolidating the room",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02418-9",
+     "titre": "Unwarranted influence",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02417-7",
+     "titre": "A call for activism and health justice",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02145-8",
+     "titre": "Contemporary colonialism and health: manifestations and mechanisms",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02118-5",
+     "titre": "Sexual health in Britain after a turbulent decade",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02117-3",
+     "titre": "Understanding reproductive autonomy in Britain",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)01992-6",
+     "titre": "LatAm-FINGERS: from evidence to equitable implementation",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02366-4",
+     "titre": "Oxytocin for induction of labour: when more is not better",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02024-6",
+     "titre": "High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02408-6",
+     "titre": "Nature and health at the midpoint of the Global Biodiversity Framework",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)01545-x",
+     "titre": "Autism",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)01764-2",
+     "titre": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)01920-3",
+     "titre": "Ketamine for prevention of chronic post-surgical pain: what we learned from the ROCKet trial",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02420-7",
+     "titre": "Announcing the Lancet Series on foreign policy and global health in an era of geopolitical crisis",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02350-0",
+     "titre": "Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02036-2",
+     "titre": "Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02293-2",
+     "titre": "Treatment targets in ulcerative colitis: how far to go?",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)01711-3",
+     "titre": "OX40–OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02194-x",
+     "titre": "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)01499-6",
+     "titre": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02037-4",
+     "titre": "AI-based supplemental MRI for risk-based breast cancer screening",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)01728-9",
+     "titre": "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  },
+  {
+   "theme": "Revues générales",
+   "revue": "JAMA",
+   "source": "ISSN 0098-7484",
+   "total": 44,
+   "items": [
+    {
+     "doi": "10.1001/jama.2026.27662",
+     "titre": "Incorrect Information in Table",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.20870",
+     "titre": "JAMA Editors' Summary Podcast",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.25990",
+     "titre": "Combination Weight Loss Drugs, Food Noise, Pediatric GLP-1 Medications, and More From ObesityWeek",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": "This Medical News article is an interview with Marc-Andre Cornier, MD, immediate past president of The Obesity Society and a professor of medicine at the Medical University of South Carolina."
+    },
+    {
+     "doi": "10.1001/jama.2026.26655",
+     "titre": "The US Lost Measles Elimination Status—What Now?",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": "This Medical News article discusses the loss of measles elimination status in the US and what’s needed to get it back."
+    },
+    {
+     "doi": "10.1001/jama.2026.24056",
+     "titre": "Three Bird Flu Cases and 1 Death Reported in Washington State",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.24061",
+     "titre": "Canadian, European Regulators Approve Combination Flu and COVID-19 Shot",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.24057",
+     "titre": "FDA Approves First Generic Injectable Lenacapavir for HIV Prevention",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.24060",
+     "titre": "Dengue Cases Climb in Florida After First Reported Death",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.24059",
+     "titre": "HHS Announces Second Year of Rural Health Transformation Awards",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.24058",
+     "titre": "COVID-19 May Be Tied to Fewer Long-Term Effects Than Previously Reported",
+     "type": "journal-article",
+     "date": "2026-12-04",
+     "created": "2026-12-04",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.23093",
+     "titre": "Anticoagulation Monotherapy After TAVI—Reply",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.15716",
+     "titre": "What Happens When Medical AI Meets the Patient?",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "JAMA",
+     "resume": "The implications of medical AI moving toward encounters with real patients are discussed by JAMA+ AI Associate Editor Yulin Hswen, ScD, MPH, and Cameron Chen, PhD, and Mike Schaekermann, PhD, research leads at Google Research, for this episode of the JAMA+ AI Conversations podcast."
+    },
+    {
+     "doi": "10.1001/jama.2026.23090",
+     "titre": "Anticoagulation Monotherapy After TAVI",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.24396",
+     "titre": "Physician Health Programs Need Legislative Reforms",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "JAMA",
+     "resume": "This Viewpoint discusses legislative reforms state legislatures might make to ensure due process for physicians impaired by substance use disorders and prohibit conflicts of interest on the part of for-profit contractors responsible for assessment, treatment, and long-term monitoring."
+    },
+    {
+     "doi": "10.1001/jama.2026.23807",
+     "titre": "Half a Chance",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "JAMA",
+     "resume": "In this narrative medicine essay, a physician reflects on the intergenerational thread that autosomal-dominant genetic diseases create and the ways in which each person can choose to approach it differently."
+    },
+    {
+     "doi": "10.1001/jama.2026.23893",
+     "titre": "Balloon Angioplasty vs Aggressive Medical Management for Symptomatic Intracranial Atherosclerotic Stenosis",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "JAMA",
+     "resume": "This secondary analysis of a randomized clinical trial assesses the 3-year outcomes of submaximal balloon angioplasty plus aggressive medical management (AMM) compared with AMM alone in patients with symptomatic intracranial atherosclerotic stenosis."
+    },
+    {
+     "doi": "10.1001/jama.2026.24159",
+     "titre": "What Is Acute Ischemic Stroke?",
+     "type": "journal-article",
+     "date": "2026-12-03",
+     "created": "2026-12-03",
+     "revue_crossref": "JAMA",
+     "resume": "This JAMA Patient Page describes how commonly acute ischemic stroke occurs and the common symptoms, diagnosis, and treatments."
+    },
+    {
+     "doi": "10.1001/jama.2026.25893",
+     "titre": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": "Importance Human papillomavirus (HPV)–related cancers cause significant morbidity and mortality, yet the HPV vaccine is underused in the US. Vaccination is recommended routinely at 11 to 12 years of age but can be initiated at 9 years. Controversy exists about whether earlier initiation would increase completion of the 2-dose series before age 13 years. Objective To determine whether a policy to initiate the HPV vaccine series at 9 to 10 years of age vs 11 to 12 years results in earlier age at vaccine series completion. Design, Setting, and Participants A cluster randomized clinical trial was conducted between October 2021 and April 2026 at 31 pediatric practices in California and Colorado that included 62 246 patients. The last date of follow-up was April 29, 2026. Interventions Pediatric practices were randomized to a policy recommending HPV vaccination at 9 to 10 years of age (16 practices including 28 407 patients) vs vaccination at 11 to 12 years (15 practices including 33 839 patients). Clinicians received similar annual online training in both groups about best practices for HPV vaccination. Main Outcomes and Measures The primary outcome was age at completion of the 2-dose vaccine series. The secondary outcomes were vaccine series completion by 13 years of age and the age at initiation of the vaccine series. Results A total of 62 246 patients participated (mean age, 8 [SD, 1.4] years; 51.2% male and 48.5% female) at 31 pediatric practices. The age at completion of the "
+    },
+    {
+     "doi": "10.1001/jama.2026.26527",
+     "titre": "Moving the Introduction of HPV Vaccine to Ages 9 to 10 Years",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.25908",
+     "titre": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.20325",
+     "titre": "Poetry, War, and the Anatomy of Grief",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.23050",
+     "titre": "Osimertinib Plus Chemotherapy for Advanced NSCLC With EGFR and TP53 Variants",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.24758",
+     "titre": "Overhyped or Understudied? Unpacking Mind-Body Connections",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": "The mind-body connection and the vagus nerve are discussed by JAMA Senior Editor Derek C. Angus, MD, MPH, and Kevin Tracey, MD, president and CEO of Northwell Health’s Feinstein Institutes for Medical Research in New York, for this episode of the Healthy Dialogue podcast."
+    },
+    {
+     "doi": "10.1001/jama.2026.24579",
+     "titre": "Beyond Prescribing—Measuring What Matters",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.23044",
+     "titre": "Osimertinib Plus Chemotherapy for Advanced NSCLC With EGFR and TP53 Variants—Reply",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.22376",
+     "titre": "Comprehensive Sequencing vs Variant Set–Based Screening for Cystic Fibrosis Carrier Detection",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": "Importance Routine reproductive cystic fibrosis carrier screening does not include cystic fibrosis transmembrane conductance regulator ( CFTR ) full-gene sequencing with deletion/duplication analysis despite its potential to identify pathogenic or likely pathogenic (P/LP) variants missed by current variant set approaches. Objective To compare testing approaches using P/LP variants identified by comprehensive CFTR sequencing with 3 commonly used variant sets and determine the contribution of copy number variants to the overall P/LP variant burden. Design, Setting, and Participants A retrospective cohort study of samples submitted to a single national commercial laboratory for routine reproductive cystic fibrosis carrier screening using full CFTR gene sequencing with deletion/duplication analysis was conducted between March 17, 2023, and August 10, 2024, and included 175 858 individuals. Identified P/LP variants were compared with 3 commonly used variant sets: American College of Medical Genetics and Genomics (ACMG)/American College of Obstetricians and Gynecologists (ACOG)–23, a commercial 32-variant set, and the 2023 ACMG-100. Exposure Routine reproductive carrier screening using full CFTR gene sequencing with deletion/duplication analysis. Main Outcomes and Measures Carrier and distinct P/LP variant detection of variants associated with classic cystic fibrosis or CFTR-related disorders using full-gene sequencing compared with 3 CFTR variant sets, as well as the contribution "
+    },
+    {
+     "doi": "10.1001/jama.2026.23006",
+     "titre": "Clinical Trials Among People Experiencing Incarceration and Housing Instability—Evidence, Equity, and Establishing What Works",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.21776",
+     "titre": "Treatment of Pulmonary Tuberculosis",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": "This JAMA Clinical Guidelines Synopsis summarizes the 2025 American Thoracic Society and Infectious Diseases Society of America update on treatment of drug-susceptible and drug-resistant tuberculosis."
+    },
+    {
+     "doi": "10.1001/jama.2026.20322",
+     "titre": "Where Grief Settles",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.23295",
+     "titre": "State-Level Psychotropic Medication Use and Polypharmacy Among Youths With Public Insurance",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": "This study assesses the annual prevalence and concurrent use of selected psychotropic medications among children and adolescents enrolled in Medicaid and the Children’s Health Insurance Program (CHIP)."
+    },
+    {
+     "doi": "10.1001/jama.2026.23047",
+     "titre": "Osimertinib Plus Chemotherapy for Advanced NSCLC With EGFR and TP53 Variants",
+     "type": "journal-article",
+     "date": "2026-12-02",
+     "created": "2026-12-02",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2025.16120",
+     "titre": "JAMA",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.19750",
+     "titre": "Biomedical Prevention of HIV and Sexually Transmitted Infections",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "JAMA",
+     "resume": "Importance Effective strategies for the biomedical prevention of HIV infection are available, including preexposure and postexposure prophylaxis, but the rate of new HIV infections remains high, indicating inadequate uptake. Similarly, vaccines and doxycycline postexposure prophylaxis are effective in preventing some sexually transmitted infections (STIs), including viral hepatitis, mpox, syphilis, chlamydia, and, to a lesser degree, gonorrhea, but are underutilized. Objective To update and expand evidence-based guidelines for the prevention of HIV and other STIs for clinicians who can implement these prevention strategies to help reduce new infections. Evidence Review A volunteer panel of 13 experts was appointed by the International Antiviral Society–USA, a not-for-profit, nonmembership professional education organization, to evaluate current evidence for the use of available products for the biomedical prevention of STIs, including HIV, and provide updated recommendations. Relevant new evidence included that from the published literature (PubMed and Embase searches) and from studies presented at peer-reviewed scientific conferences, as well as published or presented data requested from HIV product manufacturers from January 2024 to July 2026, with close panel monitoring of the evidence thereafter. Recommendations are rated for the strength of the recommendation (from A to C) and the quality of the data supporting them (from Ia to III). Findings Generalists are most likely "
+    },
+    {
+     "doi": "10.1001/jama.2026.26143",
+     "titre": "Oral and Injectable HIV PrEP Use Among Commercially Insured Adolescents and Young Adults",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "JAMA",
+     "resume": "This study examines overall preexposure prophylaxis (PrEP) use among adolescents and young adults in the US."
+    },
+    {
+     "doi": "10.1001/jama.2026.19722",
+     "titre": "Antiretroviral Drugs for Treatment of HIV Infection in Adults",
+     "type": "journal-article",
+     "date": "2026-12-01",
+     "created": "2026-12-01",
+     "revue_crossref": "JAMA",
+     "resume": "Importance New antiretroviral drugs and formulations continue to become available for the treatment of HIV infection, and new challenges have emerged as people with HIV are living longer than ever before. Objective To provide updated recommendations for treatment and clinical management for adults with HIV. Evidence Review An international panel of volunteer expert physician scientists was appointed to provide updated consensus recommendations. Relevant evidence in the literature since the last report was identified from PubMed and Embase searches; from monitoring of the literature by the panel members; from data submitted by product manufacturers; and from studies presented at peer-reviewed scientific conferences between October 2024 and September 2026. Findings Antiretroviral therapy is recommended for all individuals with HIV. New data support the current recommendation for initial therapy with an integrase strand transfer inhibitor, specifically bictegravir or dolutegravir, and 2 nucleoside reverse transcriptase inhibitors, namely tenofovir alafenamide or tenofovir disoproxil fumarate and emtricitabine or lamivudine (3TC). There are also additional data for using dolutegravir/3TC for initial therapy. Options for treating HIV with new antiretroviral combinations and long-acting medications are now available and expand the ability to customize regimens based on patient preferences and needs. Specific recommendations for switching therapy and laboratory monitoring are includ"
+    },
+    {
+     "doi": "10.1001/jama.2026.22341",
+     "titre": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.22623",
+     "titre": "Durability of Clinical Response in Complicated UTI Trials",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.22338",
+     "titre": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.22754",
+     "titre": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.22330",
+     "titre": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking—Reply",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.22344",
+     "titre": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.22301",
+     "titre": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "JAMA",
+     "resume": "Importance Complicated urinary tract infection (UTI) and acute pyelonephritis caused by multidrug-resistant gram-negative pathogens have limited treatment options. Cefepime-zidebactam is a β-lactam/β-lactam enhancer active against resistant gram-negative organisms. Objective To determine whether cefepime-zidebactam is noninferior to meropenem for overall treatment success in hospitalized adults with complicated UTI or acute pyelonephritis. Design, Setting, and Participants Phase 3, double-blind randomized clinical trial conducted at 44 centers in 9 countries worldwide from August 2022 to November 2024. Hospitalized adults with complicated UTI or acute pyelonephritis requiring intravenous antibacterial therapy were eligible. Interventions Participants were randomized 2:1 to receive cefepime-zidebactam (3 g intravenously every 8 hours [2 g of cefepime plus 1 g of zidebactam]; n = 353) or meropenem (1 g intravenously every 8 hours; n = 177) for 7 to 10 days. Main Outcomes and Measures The primary end point was overall treatment success, defined as clinical cure plus microbiologic eradication, at the test-of-cure visit (17 ± 3 days after randomization) in the primary efficacy population. The noninferiority margin was −15 percentage points. Results Among 530 randomized participants, 529 received treatment (median age, 69 [IQR, 58-76] years; 295 [55.8%] male); 417 were included in the primary efficacy population. Overall treatment success at the test-of-cure visit occurred in 89.0%"
+    },
+    {
+     "doi": "10.1001/jama.2026.22335",
+     "titre": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.22347",
+     "titre": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking",
+     "type": "journal-article",
+     "date": "2026-11-30",
+     "created": "2026-11-30",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    }
+   ],
+   "erreur": null
+  }
+ ]
+}
