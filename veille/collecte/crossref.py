@@ -157,12 +157,19 @@ def main():
                 entry.update(source=f"préfixe {prefix}" + (f" (DOI contenant « {motif} »)" if motif else ""),
                              total=len(items), items=items)
             else:
+                errs = []
                 for issn in src:
-                    total, items = crossref(f"journals/{issn}", du, au)
+                    try:
+                        total, items = crossref(f"journals/{issn}", du, au)
+                    except Exception as e:  # noqa: BLE001 — on essaie l'ISSN suivant
+                        errs.append(f"ISSN {issn} : {str(e)[-120:]}")
+                        continue
                     entry.update(source=f"ISSN {issn}", total=total, items=items)
                     if total:
                         break
                     time.sleep(1)
+                if entry["source"] is None and errs:
+                    entry["erreur"] = " | ".join(errs)
                 if not entry["total"] and rss:
                     items = wiley_rss(rss, du, au)
                     entry.update(source=f"RSS Wiley {rss}", total=len(items), items=items)
