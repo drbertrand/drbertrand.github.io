@@ -1,0 +1,1363 @@
+{
+  "semaine": "2026-12-07",
+  "periode": {
+    "du": "2026-11-30",
+    "au": "2026-12-06"
+  },
+  "genere_le": "8 décembre 2026",
+  "note": "Sélection établie à partir des métadonnées Crossref (articles déposés du 30 novembre au 6 décembre 2026), collectées par la nouvelle collecte automatique GitHub. Publication décalée au 8 décembre. Lancet Oncology, JAMA Oncology, Critical Care et JAPhA n'ont pas pu être interrogées cette semaine.",
+  "priorites": [
+    {
+      "revue": "International Journal of Clinical Pharmacy",
+      "type": "Essai randomisé (suivi à 3 ans)",
+      "titre": "The Motivational Interviewing and Medication Review in Coronary Heart Disease (MIMeRiC) randomized controlled trial: three-year follow-up of hospital contacts",
+      "interet": "Suivi à long terme (recours à l'hôpital) d'une intervention pharmaceutique associant entretien motivationnel et revue de médication après un diagnostic de coronaropathie.",
+      "doi": "10.1007/s11096-026-02248-3",
+      "date": "2026-12-04",
+      "readcube": {
+        "dossier": "PHARM > clin pharm > ClinPharm bilan medication",
+        "tags": [
+          "#adherence"
+        ],
+        "dossiers": [
+          "PHARM > clin pharm > ClinPharm bilan medication",
+          "PHARM > clin pharm > ClinPharm adherence"
+        ]
+      },
+      "theme": "Pharmacie clinique"
+    },
+    {
+      "revue": "Cancer Chemotherapy and Pharmacology",
+      "type": "Simulation pharmacocinétique",
+      "titre": "The active metabolite N-desmethyl-imatinib adds little to imatinib forgiveness of missed doses: a pharmacokinetic simulation in chronic myeloid leukemia",
+      "interet": "Pardon des oublis de doses d'imatinib dans la LMC et rôle du métabolite actif : argument concret pour l'éducation à l'observance en HDJ thérapies orales.",
+      "doi": "10.1007/s00280-026-04977-8",
+      "date": "2026-12-05",
+      "readcube": {
+        "dossier": "ONCO > oral therapy > PK oral",
+        "tags": [
+          "#imatinib",
+          "#oncOral",
+          "#adherence"
+        ],
+        "dossiers": [
+          "ONCO > oral therapy > PK oral",
+          "ONCO > haematol",
+          "PHARM > clin pharm > ClinPharm adherence"
+        ]
+      },
+      "theme": "Oncologie"
+    },
+    {
+      "revue": "Journal of Oncology Pharmacy Practice",
+      "type": "Développement d'un processus",
+      "titre": "Development of a medication review process for ambulatory older adults with cancer",
+      "interet": "Construction d'une revue de médication structurée pour les sujets âgés suivis en ambulatoire pour un cancer, en complément de l'évaluation gériatrique.",
+      "doi": "10.1177/10781552261505494",
+      "date": "2026-11-30",
+      "readcube": {
+        "dossier": "PHARM > clin pharm > consult onco",
+        "tags": [],
+        "dossiers": [
+          "PHARM > clin pharm > consult onco",
+          "PHARM > clin pharm > ClinPharm sujet âgé"
+        ]
+      },
+      "theme": "Oncologie"
+    },
+    {
+      "revue": "Lancet Infectious Diseases",
+      "type": "Essai randomisé de non-infériorité",
+      "titre": "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum β-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial",
+      "interet": "Céfmétazole contre méropénème dans les bactériémies à E. coli BLSE : alternative d'épargne des carbapénèmes.",
+      "doi": "10.1016/s1473-3099(26)00532-3",
+      "date": "2026-12-03",
+      "readcube": {
+        "dossier": "ID > BSI",
+        "tags": [
+          "#cefmetazole",
+          "#meropenem"
+        ],
+        "dossiers": [
+          "ID > BSI",
+          "ID > BMR"
+        ]
+      },
+      "theme": "Infectiologie"
+    },
+    {
+      "revue": "JAMA",
+      "type": "Essai randomisé de non-infériorité",
+      "titre": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis",
+      "interet": "Céfépime-zidébactam contre méropénème dans les IU compliquées et pyélonéphrites : nouvelle molécule contre les BGN multirésistants.",
+      "doi": "10.1001/jama.2026.22301",
+      "date": "2026-11-30",
+      "readcube": {
+        "dossier": "ID > UTI > cUTI",
+        "tags": [
+          "#cefepime-zidebactam",
+          "#meropenem"
+        ],
+        "dossiers": [
+          "ID > UTI > cUTI",
+          "ID > BMR"
+        ]
+      },
+      "theme": "Infectiologie"
+    },
+    {
+      "revue": "International Journal of Antimicrobial Agents",
+      "type": "Étude multicentrique",
+      "titre": "Evaluation of PEN-FAST Score Utilization in Inpatient Penicillin Allergy Delabeling: The Multicenter EvuPen Study",
+      "interet": "Utilisation du score PEN-FAST pour lever l'étiquette d'allergie à la pénicilline chez les patients hospitalisés.",
+      "doi": "10.1016/j.ijantimicag.2026.108101",
+      "date": "2026-12-03",
+      "readcube": {
+        "dossier": "ID > BU ATB > Allergy",
+        "tags": [
+          "#allergy",
+          "#BLactam"
+        ]
+      },
+      "theme": "Infectiologie"
+    },
+    {
+      "revue": "Pharmacotherapy",
+      "type": "Étude observationnelle",
+      "titre": "Cefepime Pharmacodynamic Target Attainment and Neurotoxicity Thresholds in Critical Illness",
+      "interet": "Atteinte des cibles PK/PD et seuils de neurotoxicité du céfépime en réanimation selon les posologies recommandées.",
+      "doi": "10.1002/phar.70226",
+      "date": "2026-11-29",
+      "readcube": {
+        "dossier": "ID > PK ATB",
+        "tags": [
+          "#cefepim",
+          "#BLactam"
+        ],
+        "dossiers": [
+          "ID > PK ATB",
+          "ID > ICU",
+          "ID > AEs ATB"
+        ]
+      },
+      "theme": "Infectiologie"
+    },
+    {
+      "revue": "Annals of Intensive Care",
+      "type": "Article",
+      "titre": "Effect of Combined Vasopressin and Angiotensin-II Therapy in Catecholamine-Refractory Vasodilatory Shock",
+      "interet": "Association vasopressine et angiotensine II dans le choc vasoplégique réfractaire aux catécholamines.",
+      "doi": "10.1016/j.aicoj.2026.100214",
+      "date": "2026-12-02",
+      "readcube": {
+        "dossier": "PHARM > ICU > ICU pharm",
+        "tags": [
+          "#vasopressin",
+          "#angiotensin-II"
+        ],
+        "dossiers": [
+          "PHARM > ICU > ICU pharm",
+          "ID > septic shock"
+        ]
+      },
+      "theme": "Réanimation"
+    }
+  ],
+  "themes": [
+    {
+      "theme": "Pharmacie clinique",
+      "articles": [
+        {
+          "revue": "International Journal of Clinical Pharmacy",
+          "type": "Essai randomisé (suivi à 3 ans)",
+          "titre": "The Motivational Interviewing and Medication Review in Coronary Heart Disease (MIMeRiC) randomized controlled trial: three-year follow-up of hospital contacts",
+          "interet": "Suivi à long terme (recours à l'hôpital) d'une intervention pharmaceutique associant entretien motivationnel et revue de médication après un diagnostic de coronaropathie.",
+          "doi": "10.1007/s11096-026-02248-3",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm bilan medication",
+            "tags": [
+              "#adherence"
+            ],
+            "dossiers": [
+              "PHARM > clin pharm > ClinPharm bilan medication",
+              "PHARM > clin pharm > ClinPharm adherence"
+            ]
+          }
+        },
+        {
+          "revue": "British Journal of Clinical Pharmacology",
+          "type": "Étude prospective observationnelle",
+          "titre": "A hospital pharmacist‐led perioperative programme for antithrombotic management, pain control and medication safety in surgical patients: A prospective observational study",
+          "interet": "Programme périopératoire piloté par le pharmacien (antithrombotiques, antalgie, sécurité) : annulations opératoires évitées et interventions pharmaceutiques, utile pour la pharmacie clinique en chirurgie.",
+          "doi": "10.1002/bcp.70959",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm chirurgie",
+            "tags": []
+          }
+        },
+        {
+          "revue": "British Journal of Clinical Pharmacology",
+          "type": "Cas clinique",
+          "titre": "Serotonin toxicity from multi‐pathway CYP inhibition: A case of fluoxetine, bupropion and grapefruit juice interaction",
+          "interet": "Syndrome sérotoninergique par inhibition de plusieurs voies du CYP (fluoxétine, bupropion, jus de pamplemousse) : rappel pour l'analyse des interactions.",
+          "doi": "10.1002/bcp.70948",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > DDI",
+            "tags": [
+              "#fluoxetine",
+              "#bupropion",
+              "#DDI"
+            ]
+          }
+        },
+        {
+          "revue": "European Journal of Hospital Pharmacy",
+          "type": "Cas clinique",
+          "titre": "Delayed amiodarone-induced thyrotoxicosis in the context of substantial weight loss after introduction of a glucagon-like peptide-1 receptor agonist",
+          "interet": "Thyrotoxicose à l'amiodarone retardée, survenue lors d'une perte de poids importante sous agoniste du GLP-1 : situation à surveiller en validation.",
+          "doi": "10.1136/ejhpharm-2026-005392",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "PHARM > z miscellaneous pharm",
+            "tags": [
+              "#amiodarone"
+            ]
+          }
+        },
+        {
+          "revue": "Journal de Pharmacie Clinique",
+          "type": "Étude de faisabilité",
+          "titre": "Feasibility of a clinical pharmacy process in an adult psychiatric admission unit",
+          "interet": "Mise en place d'un processus de pharmacie clinique dans une unité d'admission de psychiatrie adulte.",
+          "doi": "10.1684/jpc.2026.0714",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm médecine",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Journal de Pharmacie Clinique",
+          "type": "Guide pratique",
+          "titre": "Automated dose dispensing in hospitals: A practical guide to designing and qualifying information systems - Part 2/2",
+          "interet": "Conception et qualification des systèmes d'information pour la dispensation automatisée des doses à l'hôpital (2e partie).",
+          "doi": "10.1684/jpc.2026.0711",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "PHARM > Logistic",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Lancet",
+          "type": "Essai randomisé",
+          "titre": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial",
+          "interet": "Kétamine périopératoire pour prévenir la douleur chronique post-chirurgicale : grand essai multicentrique utile pour les protocoles d'analgésie en chirurgie.",
+          "doi": "10.1016/s0140-6736(26)01764-2",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > ClinPharm chirurgie",
+            "tags": [
+              "#ketamine"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Oncologie",
+      "articles": [
+        {
+          "revue": "Cancer Chemotherapy and Pharmacology",
+          "type": "Simulation pharmacocinétique",
+          "titre": "The active metabolite N-desmethyl-imatinib adds little to imatinib forgiveness of missed doses: a pharmacokinetic simulation in chronic myeloid leukemia",
+          "interet": "Pardon des oublis de doses d'imatinib dans la LMC et rôle du métabolite actif : argument concret pour l'éducation à l'observance en HDJ thérapies orales.",
+          "doi": "10.1007/s00280-026-04977-8",
+          "date": "2026-12-05",
+          "readcube": {
+            "dossier": "ONCO > oral therapy > PK oral",
+            "tags": [
+              "#imatinib",
+              "#oncOral",
+              "#adherence"
+            ],
+            "dossiers": [
+              "ONCO > oral therapy > PK oral",
+              "ONCO > haematol",
+              "PHARM > clin pharm > ClinPharm adherence"
+            ]
+          }
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Développement d'un processus",
+          "titre": "Development of a medication review process for ambulatory older adults with cancer",
+          "interet": "Construction d'une revue de médication structurée pour les sujets âgés suivis en ambulatoire pour un cancer, en complément de l'évaluation gériatrique.",
+          "doi": "10.1177/10781552261505494",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > consult onco",
+            "tags": [],
+            "dossiers": [
+              "PHARM > clin pharm > consult onco",
+              "PHARM > clin pharm > ClinPharm sujet âgé"
+            ]
+          }
+        },
+        {
+          "revue": "Cancer Chemotherapy and Pharmacology",
+          "type": "Cohorte",
+          "titre": "Adverse event-driven therapeutic drug monitoring of lorlatinib: exposure and clinical outcomes following dose reduction",
+          "interet": "Suivi thérapeutique pharmacologique du lorlatinib après réduction de dose pour toxicité : exposition et devenir clinique.",
+          "doi": "10.1007/s00280-026-04984-9",
+          "date": "2026-12-05",
+          "readcube": {
+            "dossier": "ONCO > TDM",
+            "tags": [
+              "#lorlatinib",
+              "#oncOral"
+            ],
+            "dossiers": [
+              "ONCO > TDM",
+              "ONCO > NSCLC"
+            ]
+          }
+        },
+        {
+          "revue": "Cancer Chemotherapy and Pharmacology",
+          "type": "Étude pharmacocinétique",
+          "titre": "CSF-tissue discordance of sotorasib exposure in resected KRAS G12C NSCLC brain metastases",
+          "interet": "Discordance entre exposition au sotorasib dans le LCR et dans le tissu de métastases cérébrales réséquées de CBNPC KRAS G12C.",
+          "doi": "10.1007/s00280-026-04988-5",
+          "date": "2026-12-05",
+          "readcube": {
+            "dossier": "ONCO > oral therapy > PK oral",
+            "tags": [
+              "#sotorasib",
+              "#oncOral"
+            ],
+            "dossiers": [
+              "ONCO > oral therapy > PK oral",
+              "ONCO > NSCLC"
+            ]
+          }
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Revue systématique et méta-analyse",
+          "titre": "Adherence to oral anticancer drugs in India and its variation by measurement method and definition: A systematic review and meta-analysis",
+          "interet": "Adhésion aux anticancéreux oraux et influence de la méthode de mesure et de la définition retenues.",
+          "doi": "10.1177/10781552261513729",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "ONCO > oral therapy > gestion oral therap",
+            "tags": [
+              "#adherence",
+              "#oncOral"
+            ]
+          }
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Article",
+          "titre": "Antibody-drug conjugates and drug interactions: Same payload, different guidance",
+          "interet": "Conjugués anticorps-médicament et interactions : mêmes charges utiles, recommandations différentes selon les RCP.",
+          "doi": "10.1177/10781552261513713",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "PHARM > clin pharm > DDI",
+            "tags": [
+              "#DDI"
+            ]
+          }
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Étude clinique",
+          "titre": "Impact of a titrated infusion protocol on paclitaxel hypersensitivity reactions and treatment continuation",
+          "interet": "Protocole de perfusion titrée du paclitaxel : impact sur les réactions d'hypersensibilité et la poursuite du traitement, transposable en UCPC.",
+          "doi": "10.1177/10781552261511585",
+          "date": "2026-12-05",
+          "readcube": {
+            "dossier": "ONCO > AEs onco > infusion reaction",
+            "tags": [
+              "#cytotox"
+            ]
+          }
+        },
+        {
+          "revue": "Cancer Chemotherapy and Pharmacology",
+          "type": "Série de cas",
+          "titre": "Hypersensitivity reactions to PD-1 inhibitors: a case series of rapid desensitization and individualized re-administration strategies",
+          "interet": "Désensibilisation rapide et stratégies de réadministration après réaction d'hypersensibilité aux anti-PD-1.",
+          "doi": "10.1007/s00280-026-05000-w",
+          "date": "2026-12-05",
+          "readcube": {
+            "dossier": "ONCO > AEs onco > infusion reaction",
+            "tags": [
+              "#allergy"
+            ],
+            "dossiers": [
+              "ONCO > AEs onco > infusion reaction",
+              "ONCO > AEs onco > ICI AE"
+            ]
+          }
+        },
+        {
+          "revue": "Cancer Chemotherapy and Pharmacology",
+          "type": "Étude clinique",
+          "titre": "Proportional fixed-volume zolbetuximab administration: feasibility and clinical determinants of infusion-associated nausea and vomiting (IANV) in advanced gastric cancer",
+          "interet": "Administration du zolbétuximab à volume fixe proportionnel : faisabilité et déterminants des nausées-vomissements liés à la perfusion.",
+          "doi": "10.1007/s00280-026-04999-2",
+          "date": "2026-12-05",
+          "readcube": {
+            "dossier": "ONCO > gastric gastroesophageal",
+            "tags": [
+              "#zolbetuximab"
+            ],
+            "dossiers": [
+              "ONCO > gastric gastroesophageal",
+              "ONCO > AEs onco > digestive AEs onco"
+            ]
+          }
+        },
+        {
+          "revue": "Cancer Chemotherapy and Pharmacology",
+          "type": "Cas clinique",
+          "titre": "Pharmacokinetics of etoposide during continuous hemodialysis in an anuric patient",
+          "interet": "Pharmacocinétique de l'étoposide sous hémodialyse continue chez un patient anurique : aide à l'adaptation de dose.",
+          "doi": "10.1007/s00280-026-04972-z",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "ONCO > z_miscellaneous onco",
+            "tags": [
+              "#cytotox"
+            ]
+          }
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Étude de stabilité",
+          "titre": "A stability study of ruxolitinib suspensions in a new high acyl gellan gum based vehicle",
+          "interet": "Stabilité d'une suspension buvable de ruxolitinib (enfants, troubles de la déglutition).",
+          "doi": "10.1177/10781552261506354",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "PHARM > stability / compatibility",
+            "tags": [
+              "#ruxolitinib",
+              "#stability"
+            ]
+          }
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Revue",
+          "titre": "Non-ICANS neurotoxicity in CAR-T cell therapy: Mechanisms, monitoring gaps, and implications for expanding indications",
+          "interet": "Neurotoxicités des CAR-T en dehors de l'ICANS : mécanismes et lacunes de surveillance.",
+          "doi": "10.1177/10781552261510095",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "ONCO > AEs onco > z miscellaneous AE onco",
+            "tags": [
+              "#CAR-T"
+            ],
+            "dossiers": [
+              "ONCO > AEs onco > z miscellaneous AE onco",
+              "ONCO > haematol"
+            ]
+          }
+        },
+        {
+          "revue": "Critical Care Medicine",
+          "type": "Article",
+          "titre": "Cardiotoxicity After Chimeric Antigen Receptor T-Cell Therapy: A Potential Contributor to Critical Illness Beyond Cytokine Release Syndrome and Immune Effector Cell-Associated Neurotoxicity Syndrome",
+          "interet": "Cardiotoxicité après CAR-T, au-delà du syndrome de relargage cytokinique et de l'ICANS.",
+          "doi": "10.1097/ccm.0000000000007333",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "ONCO > AEs onco > cardiac",
+            "tags": [
+              "#CAR-T"
+            ]
+          }
+        },
+        {
+          "revue": "International Journal of Clinical Pharmacy",
+          "type": "Étude d'impact budgétaire",
+          "titre": "Budget impact of the regulatory shift from weight-based to flat dosing of PD-1 inhibitors: a Portuguese multicentre real-world simulation study",
+          "interet": "Surcoût du passage à la dose fixe des anti-PD-1 chez les patients de faible poids : argument médico-économique (dose banding, arrondis).",
+          "doi": "10.1007/s11096-026-02237-6",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "ONCO > $$$",
+            "tags": [],
+            "dossiers": [
+              "ONCO > $$$",
+              "PHARM > UCPC"
+            ]
+          }
+        },
+        {
+          "revue": "NEJM",
+          "type": "Essai clinique",
+          "titre": "Daraxonrasib for RAS -Mutant Non–Small-Cell Lung Cancer",
+          "interet": "Daraxonrasib dans le CBNPC avec mutation RAS : nouvelle thérapie orale ciblée à connaître.",
+          "doi": "10.1056/nejmc2612934",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "ONCO > NSCLC",
+            "tags": [
+              "#daraxonrasib",
+              "#oncOral"
+            ]
+          }
+        },
+        {
+          "revue": "Lancet",
+          "type": "Essai randomisé de phase 3 (analyse intermédiaire)",
+          "titre": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China",
+          "interet": "SYS6010 contre chimiothérapie après résistance aux ITK de l'EGFR dans le CBNPC muté EGFR.",
+          "doi": "10.1016/s0140-6736(26)02337-8",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "ONCO > NSCLC",
+            "tags": [
+              "#SYS6010",
+              "#cytotox"
+            ]
+          }
+        },
+        {
+          "revue": "Lancet",
+          "type": "Essai randomisé de phase 3",
+          "titre": "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial",
+          "interet": "Risvutatug rézétécan contre topotécan dans le CBPC en rechute.",
+          "doi": "10.1016/s0140-6736(26)02194-x",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "ONCO > SCLC",
+            "tags": [
+              "#risvutatug-rezetecan",
+              "#cytotox"
+            ]
+          }
+        },
+        {
+          "revue": "NEJM",
+          "type": "Essai clinique",
+          "titre": "Talquetamab–Daratumumab in Relapsed or Refractory Myeloma",
+          "interet": "Association talquétamab-daratumumab dans le myélome en rechute ou réfractaire.",
+          "doi": "10.1056/nejmc2612091",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "ONCO > MM",
+            "tags": [
+              "#talquetamab",
+              "#daratumumab"
+            ]
+          }
+        },
+        {
+          "revue": "Journal of Clinical Oncology",
+          "type": "Revue systématique",
+          "titre": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing",
+          "interet": "Séquence radiothérapie et hormonothérapie dans le cancer du sein précoce : tolérance et ordre d'administration.",
+          "doi": "10.1200/jco-26-00256",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "ONCO > breast",
+            "tags": []
+          }
+        },
+        {
+          "revue": "NEJM",
+          "type": "Revue",
+          "titre": "Comprehensive Cancer Pain Management",
+          "interet": "Prise en charge globale de la douleur du cancer : référence pour les soins oncologiques de support.",
+          "doi": "10.1056/nejmra2514107",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "ONCO > AEs onco > pain",
+            "tags": [],
+            "dossiers": [
+              "ONCO > AEs onco > pain",
+              "ONCO > soins support"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Infectiologie",
+      "articles": [
+        {
+          "revue": "Lancet Infectious Diseases",
+          "type": "Essai randomisé de non-infériorité",
+          "titre": "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum β-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial",
+          "interet": "Céfmétazole contre méropénème dans les bactériémies à E. coli BLSE : alternative d'épargne des carbapénèmes.",
+          "doi": "10.1016/s1473-3099(26)00532-3",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "ID > BSI",
+            "tags": [
+              "#cefmetazole",
+              "#meropenem"
+            ],
+            "dossiers": [
+              "ID > BSI",
+              "ID > BMR"
+            ]
+          }
+        },
+        {
+          "revue": "JAMA",
+          "type": "Essai randomisé de non-infériorité",
+          "titre": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis",
+          "interet": "Céfépime-zidébactam contre méropénème dans les IU compliquées et pyélonéphrites : nouvelle molécule contre les BGN multirésistants.",
+          "doi": "10.1001/jama.2026.22301",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "ID > UTI > cUTI",
+            "tags": [
+              "#cefepime-zidebactam",
+              "#meropenem"
+            ],
+            "dossiers": [
+              "ID > UTI > cUTI",
+              "ID > BMR"
+            ]
+          }
+        },
+        {
+          "revue": "International Journal of Antimicrobial Agents",
+          "type": "Étude multicentrique",
+          "titre": "Evaluation of PEN-FAST Score Utilization in Inpatient Penicillin Allergy Delabeling: The Multicenter EvuPen Study",
+          "interet": "Utilisation du score PEN-FAST pour lever l'étiquette d'allergie à la pénicilline chez les patients hospitalisés.",
+          "doi": "10.1016/j.ijantimicag.2026.108101",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "ID > BU ATB > Allergy",
+            "tags": [
+              "#allergy",
+              "#BLactam"
+            ]
+          }
+        },
+        {
+          "revue": "Pharmacotherapy",
+          "type": "Étude observationnelle",
+          "titre": "Cefepime Pharmacodynamic Target Attainment and Neurotoxicity Thresholds in Critical Illness",
+          "interet": "Atteinte des cibles PK/PD et seuils de neurotoxicité du céfépime en réanimation selon les posologies recommandées.",
+          "doi": "10.1002/phar.70226",
+          "date": "2026-11-29",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#cefepim",
+              "#BLactam"
+            ],
+            "dossiers": [
+              "ID > PK ATB",
+              "ID > ICU",
+              "ID > AEs ATB"
+            ]
+          }
+        },
+        {
+          "revue": "Pharmacotherapy",
+          "type": "Développement et validation d'un score",
+          "titre": "Development and External Validation of a Clinical Risk Score for Amikacin‐Associated Acute Kidney Injury: A Multivariable Model With Decision Curve Analysis",
+          "interet": "Score de risque d'insuffisance rénale aiguë sous amikacine, au-delà des seuils de résiduelle fixes.",
+          "doi": "10.1002/phar.70225",
+          "date": "2026-11-29",
+          "readcube": {
+            "dossier": "ID > AEs ATB",
+            "tags": [
+              "#amikacine"
+            ],
+            "dossiers": [
+              "ID > AEs ATB",
+              "ID > PK ATB"
+            ]
+          }
+        },
+        {
+          "revue": "British Journal of Clinical Pharmacology",
+          "type": "Étude rétrospective",
+          "titre": "Evaluation of PK/PD target attainment for meropenem therapy—a retrospective observational study",
+          "interet": "Atteinte des cibles PK/PD du méropénème avec le protocole local et apport du suivi thérapeutique pharmacologique.",
+          "doi": "10.1002/bcp.70936",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#meropenem",
+              "#BLactam"
+            ]
+          }
+        },
+        {
+          "revue": "International Journal of Antimicrobial Agents",
+          "type": "Étude PK/PD",
+          "titre": "Meropenem/vaborbactam dosing by continuous infusion may optimize aggressive joint PK/PD target attainment against KPC-producing Enterobacterales infections in critically ill patients",
+          "interet": "Méropénème-vaborbactam en perfusion continue contre les entérobactéries KPC chez le patient de réanimation.",
+          "doi": "10.1016/j.ijantimicag.2026.108093",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#meropenem-vaborbactam"
+            ],
+            "dossiers": [
+              "ID > PK ATB",
+              "ID > BMR"
+            ]
+          }
+        },
+        {
+          "revue": "International Journal of Antimicrobial Agents",
+          "type": "Étude prospective multicentrique",
+          "titre": "The steady-state post-infusion concentration (C0.5h) as an exploratory marker of nephrotoxicity in critically ill patients receiving Colistin: A Prospective Multicenter Study",
+          "interet": "Concentration post-perfusion de colistine comme marqueur exploratoire de néphrotoxicité en réanimation.",
+          "doi": "10.1016/j.ijantimicag.2026.108090",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#colistin"
+            ],
+            "dossiers": [
+              "ID > PK ATB",
+              "ID > AEs ATB"
+            ]
+          }
+        },
+        {
+          "revue": "International Journal of Antimicrobial Agents",
+          "type": "Étude observationnelle",
+          "titre": "Levofloxacin-Associated Drug-Induced Liver Injury in Hospitalized Children",
+          "interet": "Atteintes hépatiques médicamenteuses à la lévofloxacine chez l'enfant hospitalisé.",
+          "doi": "10.1016/j.ijantimicag.2026.108088",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "ID > AEs ATB",
+            "tags": [
+              "#levofloxacin"
+            ]
+          }
+        },
+        {
+          "revue": "Antimicrobial Agents and Chemotherapy",
+          "type": "Pharmacocinétique de population",
+          "titre": "Population pharmacokinetics and ethnic sensitivity of cefiderocol in Chinese adults, with PK/PD and exposure-response assessment in Chinese patients with complicated urinary tract infections",
+          "interet": "PK de population du céfidérocol et validation des posologies (IU compliquées).",
+          "doi": "10.1128/aac.00818-26",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "ID > PK ATB",
+            "tags": [
+              "#cefiderocol"
+            ]
+          }
+        },
+        {
+          "revue": "Clinical Microbiology and Infection",
+          "type": "Revue narrative",
+          "titre": "Antifungal stewardship: current landscape, emerging challenges and future directions - a narrative review and proposed metrics framework",
+          "interet": "Bon usage des antifongiques : état des lieux et proposition d'indicateurs de suivi.",
+          "doi": "10.1016/j.cmi.2026.11.035",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "ID > BU ATB > BU ATF",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Clinical Infectious Diseases",
+          "type": "Cohorte",
+          "titre": "NATURE-US: The Natural History of Antifungal Therapy Failure in Invasive Candidiasis in the United States (MSG-16)",
+          "interet": "Échecs du traitement antifongique dans les candidoses invasives : fréquence, causes et prise en charge.",
+          "doi": "10.1093/cid/ciag769",
+          "date": "2026-12-05",
+          "readcube": {
+            "dossier": "ID > myco > candidiasis",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Antimicrobial Agents and Chemotherapy",
+          "type": "Revue",
+          "titre": "Echinocandins in the prevention and treatment of Pneumocystis jirovecii pneumonia: a reappraisal of current evidence",
+          "interet": "Place des échinocandines en prévention et traitement de la pneumocystose.",
+          "doi": "10.1128/aac.00955-26",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "ID > myco > z_miscellaneous myco",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Clinical Microbiology and Infection",
+          "type": "Étude diagnostique",
+          "titre": "Predictors of urine culture positivity in women with suspected uncomplicated urinary tract infection: the role of symptoms and urine dipsticks.",
+          "interet": "Valeur des symptômes et de la bandelette urinaire pour prédire une uroculture positive dans la cystite simple de la femme.",
+          "doi": "10.1016/j.cmi.2026.11.038",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "ID > UTI > cystitis",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Clinical Microbiology and Infection",
+          "type": "Revue",
+          "titre": "Heterogeneity of Gram-positive bacteremia: Implications for management and research in Staphylococcus aureus and vancomycin-resistant Enterococcus bacteremia",
+          "interet": "Hétérogénéité des bactériémies à Gram positif (S. aureus, ERV) : implications pour la prise en charge.",
+          "doi": "10.1016/j.cmi.2026.11.036",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "ID > BSI",
+            "tags": []
+          }
+        },
+        {
+          "revue": "NEJM",
+          "type": "Article",
+          "titre": "The Case for Shorter Antibiotic Therapy in Orthopedic Infections",
+          "interet": "Plaidoyer pour des antibiothérapies plus courtes dans les infections ostéo-articulaires.",
+          "doi": "10.1056/nejme2614319",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "ID > IOI",
+            "tags": [
+              "#ATBduration"
+            ]
+          }
+        },
+        {
+          "revue": "British Journal of Clinical Pharmacology",
+          "type": "Étude pharmacocinétique",
+          "titre": "Drug–drug interactions assessment with oestrogen‐based gender‐affirming hormone therapy and bictegravir/emtricitabine/tenofovir alafenamide plasma concentrations in transgender women with HIV",
+          "interet": "Interactions entre hormonothérapie d'affirmation de genre à base d'œstrogènes et bictégravir/emtricitabine/ténofovir alafénamide.",
+          "doi": "10.1002/bcp.70949",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "ID > HIV",
+            "tags": [
+              "#bictegravir",
+              "#DDI"
+            ],
+            "dossiers": [
+              "ID > HIV",
+              "PHARM > clin pharm > DDI"
+            ]
+          }
+        },
+        {
+          "revue": "British Journal of Clinical Pharmacology",
+          "type": "Revue de la portée",
+          "titre": "Prescribing cascades in people living with HIV: A scoping review of the evidence and knowledge gaps",
+          "interet": "Cascades de prescription chez les personnes vivant avec le VIH : utile pour les bilans de médication.",
+          "doi": "10.1002/bcp.70934",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "ID > HIV",
+            "tags": [
+              "#deprescribing"
+            ],
+            "dossiers": [
+              "ID > HIV",
+              "PHARM > clin pharm > ClinPharm deprescription"
+            ]
+          }
+        },
+        {
+          "revue": "Clinical Infectious Diseases",
+          "type": "Cohorte en vie réelle",
+          "titre": "High rates of virologic resuppression after prolonged treatment interruption among people with HIV restarting Bictegravir/Emtricitabine/Tenofovir Alafenamide: a real-world cohort study",
+          "interet": "Reprise de bictégravir/emtricitabine/ténofovir alafénamide après interruption prolongée : taux élevés de nouvelle indétectabilité.",
+          "doi": "10.1093/cid/ciag772",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "ID > HIV",
+            "tags": [
+              "#bictegravir"
+            ]
+          }
+        },
+        {
+          "revue": "JAMA",
+          "type": "Recommandations",
+          "titre": "Antiretroviral Drugs for Treatment of HIV Infection in Adults",
+          "interet": "Recommandations actualisées sur les antirétroviraux chez l'adulte vivant avec le VIH.",
+          "doi": "10.1001/jama.2026.19722",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "ID > HIV",
+            "tags": [
+              "#guidelines"
+            ]
+          }
+        },
+        {
+          "revue": "JAMA",
+          "type": "Recommandations",
+          "titre": "Biomedical Prevention of HIV and Sexually Transmitted Infections",
+          "interet": "Prévention biomédicale du VIH et des IST (PrEP, PEP, vaccins, doxy-PEP).",
+          "doi": "10.1001/jama.2026.19750",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "ID > IST",
+            "tags": [
+              "#guidelines"
+            ],
+            "dossiers": [
+              "ID > IST",
+              "ID > HIV"
+            ]
+          }
+        },
+        {
+          "revue": "JAMA",
+          "type": "Synthèse de recommandations",
+          "titre": "Treatment of Pulmonary Tuberculosis",
+          "interet": "Synthèse des recommandations ATS/IDSA 2025 sur le traitement de la tuberculose sensible et résistante.",
+          "doi": "10.1001/jama.2026.21776",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "ID > respiratory",
+            "tags": [
+              "#guidelines"
+            ]
+          }
+        },
+        {
+          "revue": "Clinical Infectious Diseases",
+          "type": "Essai de phase 3b",
+          "titre": "A Single Adolescent Dose of 4CMenB Effectively Boosts Immune Responses up to 19 Years after Priming in Infancy: Results from a Phase 3b, Open-Label, Multicenter Study",
+          "interet": "Rappel 4CMenB à l'adolescence après primovaccination dans l'enfance.",
+          "doi": "10.1093/cid/ciag756",
+          "date": "2026-12-06",
+          "readcube": {
+            "dossier": "ID > vaccines",
+            "tags": []
+          }
+        },
+        {
+          "revue": "JAMA",
+          "type": "Article",
+          "titre": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age",
+          "interet": "Vaccination HPV débutée à 9-10 ans plutôt qu'à 11-12 ans.",
+          "doi": "10.1001/jama.2026.25893",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "ID > vaccines",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Clinical Microbiology and Infection",
+          "type": "Étude diagnostique exploratoire",
+          "titre": "Cycle threshold values from point-of-care PCR as predictor of Influenza A contagiousness: An exploratory accuracy study using viral culture as reference",
+          "interet": "Valeur du Ct de PCR au lit du patient pour prédire la contagiosité de la grippe A.",
+          "doi": "10.1016/j.cmi.2026.11.040",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "ID > respiratory > influenzae",
+            "tags": []
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Réanimation",
+      "articles": [
+        {
+          "revue": "Annals of Intensive Care",
+          "type": "Article",
+          "titre": "Effect of Combined Vasopressin and Angiotensin-II Therapy in Catecholamine-Refractory Vasodilatory Shock",
+          "interet": "Association vasopressine et angiotensine II dans le choc vasoplégique réfractaire aux catécholamines.",
+          "doi": "10.1016/j.aicoj.2026.100214",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "PHARM > ICU > ICU pharm",
+            "tags": [
+              "#vasopressin",
+              "#angiotensin-II"
+            ],
+            "dossiers": [
+              "PHARM > ICU > ICU pharm",
+              "ID > septic shock"
+            ]
+          }
+        },
+        {
+          "revue": "Critical Care Medicine",
+          "type": "Article",
+          "titre": "Magnesium Supplementation and Atrial Arrhythmias in Critical Illness: Physiological Plausibility Versus Observational Evidence",
+          "interet": "Supplémentation en magnésium et arythmies atriales en réanimation : plausibilité physiologique et données observationnelles.",
+          "doi": "10.1097/ccm.0000000000007329",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "PHARM > ICU > ICU pharm",
+            "tags": [
+              "#magnesium"
+            ]
+          }
+        },
+        {
+          "revue": "Annals of Intensive Care",
+          "type": "Revue",
+          "titre": "Hemodynamics during veno-arterial ECMO: from physiology to clinical practice",
+          "interet": "Hémodynamique sous ECMO veino-artérielle, de la physiologie à la pratique.",
+          "doi": "10.1016/j.aicoj.2026.100212",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "PHARM > ICU",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Chest",
+          "type": "Cohorte multicentrique",
+          "titre": "Time-updated Next-day Prediction of Major Bleeding During Early Extracorporeal Membrane Oxygenation: A Multicenter Cohort Study",
+          "interet": "Prédiction quotidienne du risque hémorragique majeur en début d'ECMO.",
+          "doi": "10.1016/j.chest.2026.11.031",
+          "date": "2026-12-04",
+          "readcube": {
+            "dossier": "PHARM > ICU",
+            "tags": [],
+            "dossiers": [
+              "PHARM > ICU",
+              "PHARM > hemostasis"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "theme": "Transversal",
+      "articles": [
+        {
+          "revue": "International Journal of Clinical Pharmacy",
+          "type": "Étude de validation",
+          "titre": "Validation of an execution-based AI agent for automated adverse drug reaction report review and WHO-UMC causality assessment: a head-to-head comparison with clinical pharmacists and structured bias analysis",
+          "interet": "Agent d'IA pour l'analyse des déclarations d'effets indésirables et l'imputabilité OMS-UMC, comparé aux pharmaciens cliniciens.",
+          "doi": "10.1007/s11096-026-02242-9",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "IA",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Clinical Microbiology and Infection",
+          "type": "Article",
+          "titre": "Bringing microbiological expertise closer to preanalytical decisions with large language models",
+          "interet": "Grands modèles de langage pour rapprocher l'expertise microbiologique des décisions préanalytiques.",
+          "doi": "10.1016/j.cmi.2026.11.034",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "IA",
+            "tags": [],
+            "dossiers": [
+              "IA",
+              "ID > microbiology"
+            ]
+          }
+        },
+        {
+          "revue": "Annals of Intensive Care",
+          "type": "Validation externe",
+          "titre": "Temporal and external validation of a deep learning–based early warning system for clinical deterioration in general ward patients at two tertiary hospitals",
+          "interet": "Système d'alerte précoce par apprentissage profond pour la dégradation clinique en service de médecine.",
+          "doi": "10.1016/j.aicoj.2026.100216",
+          "date": "2026-12-01",
+          "readcube": {
+            "dossier": "IA",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Lancet",
+          "type": "Essai randomisé",
+          "titre": "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial",
+          "interet": "IRM de dépistage complémentaire chez des femmes à haut risque identifiées par IA (ScreenTrustMRI).",
+          "doi": "10.1016/s0140-6736(26)01728-9",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "ONCO > IA Onco",
+            "tags": [],
+            "dossiers": [
+              "ONCO > IA Onco",
+              "ONCO > breast"
+            ]
+          }
+        },
+        {
+          "revue": "Lancet",
+          "type": "Article",
+          "titre": "The future of medical research: human-inspired, AI-conducted",
+          "interet": "Avenir de la recherche médicale conduite par l'IA : réflexion utile pour le COPIL IA et le CPP.",
+          "doi": "10.1016/s0140-6736(26)02144-6",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "IA",
+            "tags": [],
+            "dossiers": [
+              "IA",
+              "PHARM > CPP"
+            ]
+          }
+        },
+        {
+          "revue": "Journal de Pharmacie Clinique",
+          "type": "Article",
+          "titre": "Standardized management of drug shortages at a university hospital: an approach based on clinical impact",
+          "interet": "Gestion standardisée des ruptures d'approvisionnement selon leur impact clinique dans un CHU.",
+          "doi": "10.1684/jpc.2026.0713",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "PHARM > Logistic",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Lancet Infectious Diseases",
+          "type": "Article",
+          "titre": "Clinical implications of antimicrobial resistance in armed conflicts",
+          "interet": "Conséquences cliniques de l'antibiorésistance dans les conflits armés : intérêt pour la médecine de catastrophe et les SSE.",
+          "doi": "10.1016/s1473-3099(26)00534-7",
+          "date": "2026-12-05",
+          "readcube": {
+            "dossier": "ID > BMR",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Journal of Oncology Pharmacy Practice",
+          "type": "Enquête",
+          "titre": "The hidden burden of drug management in non-profit clinical trials in pediatric hematology-oncology: Results of a survey across centers of the AIEOP network",
+          "interet": "Charge de la gestion des médicaments expérimentaux dans les essais académiques en onco-hématologie pédiatrique.",
+          "doi": "10.1177/10781552261512228",
+          "date": "2026-11-30",
+          "readcube": {
+            "dossier": "PHARM > CPP",
+            "tags": []
+          }
+        },
+        {
+          "revue": "Journal of Clinical Oncology",
+          "type": "Article",
+          "titre": "When Are Randomized Controlled Trials Not Required in Oncology?",
+          "interet": "Quand un essai randomisé n'est-il pas nécessaire en oncologie ? Réflexion méthodologique utile au CPP.",
+          "doi": "10.1200/jco-26-02006",
+          "date": "2026-12-02",
+          "readcube": {
+            "dossier": "PHARM > CPP",
+            "tags": []
+          }
+        },
+        {
+          "revue": "International Journal of Clinical Pharmacy",
+          "type": "Méta-recherche",
+          "titre": "Primary outcome specification and trial registration in randomized trials of antimicrobial therapy for adult pneumonia: a meta-research study",
+          "interet": "Définition du critère principal et enregistrement des essais d'antibiothérapie dans la pneumonie de l'adulte.",
+          "doi": "10.1007/s11096-026-02249-2",
+          "date": "2026-12-03",
+          "readcube": {
+            "dossier": "PHARM > CPP",
+            "tags": [],
+            "dossiers": [
+              "PHARM > CPP",
+              "ID > respiratory > CAP"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "revues": [
+    {
+      "revue": "Pharmacotherapy",
+      "paru": 4,
+      "retenu": 2
+    },
+    {
+      "revue": "International Journal of Clinical Pharmacy",
+      "paru": 11,
+      "retenu": 4
+    },
+    {
+      "revue": "British Journal of Clinical Pharmacology",
+      "paru": 11,
+      "retenu": 5
+    },
+    {
+      "revue": "Journal of Clinical Pharmacy and Therapeutics",
+      "paru": 1,
+      "retenu": 0
+    },
+    {
+      "revue": "JAPhA",
+      "paru": null,
+      "retenu": 0,
+      "note": "Crossref inaccessible pour cette revue cette semaine"
+    },
+    {
+      "revue": "European Journal of Hospital Pharmacy",
+      "paru": 1,
+      "retenu": 1
+    },
+    {
+      "revue": "Annales Pharmaceutiques Françaises",
+      "paru": 0,
+      "retenu": 0,
+      "note": "Aucun élément déposé dans Crossref sur la période"
+    },
+    {
+      "revue": "Le Pharmacien Clinicien",
+      "paru": 0,
+      "retenu": 0,
+      "note": "Aucun élément déposé dans Crossref sur la période"
+    },
+    {
+      "revue": "Journal de Pharmacie Clinique",
+      "paru": 3,
+      "retenu": 3
+    },
+    {
+      "revue": "Cancer Chemotherapy and Pharmacology",
+      "paru": 9,
+      "retenu": 6
+    },
+    {
+      "revue": "Journal of Oncology Pharmacy Practice",
+      "paru": 7,
+      "retenu": 7
+    },
+    {
+      "revue": "Nature Reviews Cancer",
+      "paru": 4,
+      "retenu": 0
+    },
+    {
+      "revue": "Lancet Oncology",
+      "paru": null,
+      "retenu": 0,
+      "note": "Crossref inaccessible pour cette revue cette semaine"
+    },
+    {
+      "revue": "Journal of Clinical Oncology",
+      "paru": 12,
+      "retenu": 2
+    },
+    {
+      "revue": "JAMA Oncology",
+      "paru": null,
+      "retenu": 0,
+      "note": "Crossref inaccessible pour cette revue cette semaine"
+    },
+    {
+      "revue": "Annals of Oncology",
+      "paru": 8,
+      "retenu": 0
+    },
+    {
+      "revue": "Lancet Infectious Diseases",
+      "paru": 10,
+      "retenu": 2
+    },
+    {
+      "revue": "Clinical Infectious Diseases",
+      "paru": 5,
+      "retenu": 3
+    },
+    {
+      "revue": "Clinical Microbiology and Infection",
+      "paru": 6,
+      "retenu": 5
+    },
+    {
+      "revue": "Journal of Antimicrobial Chemotherapy",
+      "paru": 1,
+      "retenu": 0
+    },
+    {
+      "revue": "International Journal of Antimicrobial Agents",
+      "paru": 13,
+      "retenu": 4
+    },
+    {
+      "revue": "Antimicrobial Agents and Chemotherapy",
+      "paru": 6,
+      "retenu": 2
+    },
+    {
+      "revue": "Infectious Diseases Now",
+      "paru": 1,
+      "retenu": 0
+    },
+    {
+      "revue": "AJRCCM",
+      "paru": 8,
+      "retenu": 0
+    },
+    {
+      "revue": "Intensive Care Medicine",
+      "paru": 6,
+      "retenu": 0
+    },
+    {
+      "revue": "Critical Care Medicine",
+      "paru": 5,
+      "retenu": 2
+    },
+    {
+      "revue": "Chest",
+      "paru": 9,
+      "retenu": 1
+    },
+    {
+      "revue": "Resuscitation",
+      "paru": 3,
+      "retenu": 0
+    },
+    {
+      "revue": "Annals of Intensive Care",
+      "paru": 10,
+      "retenu": 3
+    },
+    {
+      "revue": "Critical Care",
+      "paru": null,
+      "retenu": 0,
+      "note": "Crossref inaccessible pour cette revue cette semaine"
+    },
+    {
+      "revue": "Médecine Intensive Réanimation",
+      "paru": 0,
+      "retenu": 0,
+      "note": "Aucun élément déposé dans Crossref sur la période"
+    },
+    {
+      "revue": "NEJM",
+      "paru": 16,
+      "retenu": 4
+    },
+    {
+      "revue": "Lancet",
+      "paru": 33,
+      "retenu": 5
+    },
+    {
+      "revue": "JAMA",
+      "paru": 44,
+      "retenu": 5
+    }
+  ]
+}
