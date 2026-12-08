@@ -5,7 +5,8 @@ La page `veille/index.html` affiche les fichiers de `veille/data/` ; il n'y a ri
 ## Chaque lundi
 
 1. Période : du lundi précédent au dimanche (7 jours). Nom du fichier : `data/AAAA-MM-JJ.json` (date du lundi de publication).
-2. Récupérer les articles de chaque revue ci-dessous via l'API Crossref (métadonnées déposées par les éditeurs) :
+2. Lire les métadonnées de la semaine dans `brut/AAAA-MM-JJ.json`. Ce fichier est déposé chaque lundi vers 4 h (heure de Paris) par la GitHub Action « Veille – collecte Crossref » (`.github/workflows/veille-crossref.yml`, script `collecte/crossref.py`), qu'on peut aussi lancer à la main depuis l'onglet Actions (Run workflow, date du lundi). Ne pas interroger Crossref ou un autre site depuis la tâche planifiée : ces accès y sont bloqués. Si le fichier manque, ne rien publier et signaler que la collecte n'a pas tourné.
+   Pour mémoire, la collecte procède ainsi (la liste des revues du script doit rester alignée sur le tableau ci-dessous) :
    `https://api.crossref.org/journals/<ISSN>/works?filter=from-created-date:<lundi précédent>,until-created-date:<dimanche>&rows=200&select=title,DOI,created,type,abstract&sort=created&order=desc`
    - Si 0 résultat, essayer l'autre ISSN ; vérifier que les résultats appartiennent bien à la revue.
    - Pour les revues sans ISSN fiable, utiliser le préfixe DOI : `https://api.crossref.org/prefixes/<préfixe>/works?filter=from-created-date:...&rows=1000&select=title,DOI,created` puis garder les DOI contenant le motif indiqué.
