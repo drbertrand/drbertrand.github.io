@@ -1,0 +1,41 @@
+name: Veille – collecte Crossref
+
+# Chaque lundi tôt (avant la tâche planifiée de 7 h 53, heure de Paris),
+# récupère les métadonnées Crossref de la semaine écoulée pour les revues
+# de veille/CONSIGNES.md et les dépose dans veille/brut/AAAA-MM-JJ.json.
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Lundi de publication (AAAA-MM-JJ), vide = aujourd'hui"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille-crossref
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collecte Crossref
+        run: python3 veille/collecte/crossref.py "${{ github.event.inputs.date }}"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veille/brut
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -m "Veille : collecte Crossref brute ($(ls -t veille/brut | head -1))"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
