@@ -1,10 +1,14 @@
 name: Veille – collecte Crossref
 
-# Chaque lundi tôt (avant la tâche planifiée de 7 h 53, heure de Paris),
-# récupère les métadonnées Crossref de la semaine écoulée pour les revues
-# de veille/CONSIGNES.md et les dépose dans veille/brut/AAAA-MM-JJ.json.
+# Récupère les métadonnées Crossref de la semaine écoulée pour les revues
+# de veille/CONSIGNES.md et les dépose dans veille/brut/AAAA-MM-JJ.json
+# (date du lundi de publication), avant la tâche planifiée du lundi 7 h 53.
+# GitHub peut retarder de plusieurs heures les déclenchements programmés :
+# premier passage dimanche vers 23 h (heure de Paris), second passage lundi
+# vers 4 h qui complète le fichier avec les articles de la fin de dimanche.
 on:
   schedule:
+    - cron: "41 21 * * 0"
     - cron: "17 3 * * 1"
   workflow_dispatch:
     inputs:
@@ -30,7 +34,12 @@ jobs:
         with:
           python-version: "3.12"
       - name: Collecte Crossref
-        run: python3 veille/collecte/crossref.py "${{ github.event.inputs.date }}"
+        run: |
+          D="${{ github.event.inputs.date }}"
+          # Sans date : lundi du jour s'il est lundi, sinon lundi suivant (cas du passage du dimanche soir)
+          if [ -z "$D" ]; then D=$(TZ=Europe/Paris date -d monday +%F); fi
+          echo "Lundi de publication : $D"
+          python3 veille/collecte/crossref.py "$D"
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
