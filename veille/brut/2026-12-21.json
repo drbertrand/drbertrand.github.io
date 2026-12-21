@@ -4,7 +4,7 @@
   "du": "2026-12-14",
   "au": "2026-12-20"
  },
- "collecte_le": "2026-12-21T00:43:30+00:00",
+ "collecte_le": "2026-12-21T10:48:42+00:00",
  "source": "api.crossref.org (filtre from-created-date / until-created-date)",
  "revues": [
   {
@@ -721,15 +721,6 @@
      "resume": ""
     },
     {
-     "doi": "10.1001/jamaoncol.2026.5212",
-     "titre": "Confounding in NSCLC Meta-Analysis Trials",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "JAMA Oncology",
-     "resume": ""
-    },
-    {
      "doi": "10.1001/jamaoncol.2026.5791",
      "titre": "Change to Open Access Status",
      "type": "journal-article",
@@ -741,6 +732,15 @@
     {
      "doi": "10.1001/jamaoncol.2026.5215",
      "titre": "Confounding in NSCLC Meta-Analysis Trials—Reply",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "JAMA Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jamaoncol.2026.5212",
+     "titre": "Confounding in NSCLC Meta-Analysis Trials",
      "type": "journal-article",
      "date": "2026-12-17",
      "created": "2026-12-17",
@@ -802,15 +802,6 @@
      "resume": ""
     },
     {
-     "doi": "10.1016/s0923-7534(26)08746-6",
-     "titre": "Editorial Board",
-     "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
-     "revue_crossref": "Annals of Oncology",
-     "resume": ""
-    },
-    {
      "doi": "10.1016/s0923-7534(26)08745-4",
      "titre": "Table of Contents",
      "type": "journal-article",
@@ -822,6 +813,15 @@
     {
      "doi": "10.1016/j.annonc.2026.10.100",
      "titre": "Reply to the Letter to the Editor: “Age 35 in SOFT: prognostic boundary, treatment-effect modifier, or surrogate of clinical risk?” by Kumar et al.",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "Annals of Oncology",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0923-7534(26)08746-6",
+     "titre": "Editorial Board",
      "type": "journal-article",
      "date": "2026-12-16",
      "created": "2026-12-16",
@@ -1269,8 +1269,8 @@
      "resume": ""
     },
     {
-     "doi": "10.1093/ajrccm/aamag674",
-     "titre": "Refining antibiotic timing measures in sepsis",
+     "doi": "10.1093/ajrccm/aamag648",
+     "titre": "Increased IL-13 expression associates with small airway remodeling in COPD",
      "type": "journal-article",
      "date": "2026-12-14",
      "created": "2026-12-14",
@@ -1278,8 +1278,8 @@
      "resume": ""
     },
     {
-     "doi": "10.1093/ajrccm/aamag648",
-     "titre": "Increased IL-13 expression associates with small airway remodeling in COPD",
+     "doi": "10.1093/ajrccm/aamag674",
+     "titre": "Refining antibiotic timing measures in sepsis",
      "type": "journal-article",
      "date": "2026-12-14",
      "created": "2026-12-14",
@@ -1727,80 +1727,8 @@
    "total": 15,
    "items": [
     {
-     "doi": "10.1056/nejmicm2608494",
-     "titre": "Phyllodes Tumor of the Breast",
-     "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
-     "revue_crossref": "New England Journal of Medicine",
-     "resume": ""
-    },
-    {
-     "doi": "10.1056/nejmoa2612603",
-     "titre": "Sevabertinib and Acquired Resistance in HER2 -Mutant Non–Small-Cell Lung Cancer",
-     "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
-     "revue_crossref": "New England Journal of Medicine",
-     "resume": ""
-    },
-    {
-     "doi": "10.1056/nejmc2613618",
-     "titre": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia",
-     "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
-     "revue_crossref": "New England Journal of Medicine",
-     "resume": ""
-    },
-    {
-     "doi": "10.1056/nejmc2612076",
-     "titre": "Finerenone in Persons with Chronic Kidney Disease without Diabetes",
-     "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
-     "revue_crossref": "New England Journal of Medicine",
-     "resume": ""
-    },
-    {
      "doi": "10.1056/nejmc2612296",
      "titre": "Weekly Survodutide Treatment of Adults with Obesity",
-     "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
-     "revue_crossref": "New England Journal of Medicine",
-     "resume": ""
-    },
-    {
-     "doi": "10.1056/nejmcpc2603187",
-     "titre": "Case 36-2026: A 70-Year-Old Man with Hypertension and Acute Kidney Injury",
-     "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
-     "revue_crossref": "New England Journal of Medicine",
-     "resume": ""
-    },
-    {
-     "doi": "10.1056/nejmc2610882",
-     "titre": "Hepatopathic Brain Arteriovenous Malformations",
-     "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
-     "revue_crossref": "New England Journal of Medicine",
-     "resume": ""
-    },
-    {
-     "doi": "10.1056/nejmcp2609888",
-     "titre": "Polyendocrine Metabolic Ovarian Syndrome",
-     "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
-     "revue_crossref": "New England Journal of Medicine",
-     "resume": ""
-    },
-    {
-     "doi": "10.1056/nejmicm2607708",
-     "titre": "Skin Findings in Classic Ehlers–Danlos Syndrome",
      "type": "journal-article",
      "date": "2026-12-16",
      "created": "2026-12-16",
@@ -1828,6 +1756,78 @@
     {
      "doi": "10.1056/nejme2610380",
      "titre": "Interpreting Aficamten in Nonobstructive Hypertrophic Cardiomyopathy — Should the “P” in P Value Stand for “Patient”?",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmicm2608494",
+     "titre": "Phyllodes Tumor of the Breast",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmicm2607708",
+     "titre": "Skin Findings in Classic Ehlers–Danlos Syndrome",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmcpc2603187",
+     "titre": "Case 36-2026: A 70-Year-Old Man with Hypertension and Acute Kidney Injury",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmcp2609888",
+     "titre": "Polyendocrine Metabolic Ovarian Syndrome",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmc2613618",
+     "titre": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmc2612076",
+     "titre": "Finerenone in Persons with Chronic Kidney Disease without Diabetes",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmoa2612603",
+     "titre": "Sevabertinib and Acquired Resistance in HER2 -Mutant Non–Small-Cell Lung Cancer",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "New England Journal of Medicine",
+     "resume": ""
+    },
+    {
+     "doi": "10.1056/nejmc2610882",
+     "titre": "Hepatopathic Brain Arteriovenous Malformations",
      "type": "journal-article",
      "date": "2026-12-16",
      "created": "2026-12-16",
@@ -1898,53 +1898,17 @@
      "resume": ""
     },
     {
-     "doi": "10.1016/s0140-6736(26)02587-0",
-     "titre": "Department of Error",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02577-8",
-     "titre": "Offline: Life in Tokyo",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02590-0",
-     "titre": "Iran facing huge mental health burden",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02452-9",
-     "titre": "Medical science leaders should not amplify the sales pitch",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02551-1",
-     "titre": "Addressing misconceptions in nuclear risk assessment – Authors' reply",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02101-x",
+     "doi": "10.1016/s0140-6736(26)02102-1",
      "titre": "The RACER-Knee trial: precision and clinical outcomes",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02510-9",
+     "titre": "2026 Wakley Prize: learning to belong",
      "type": "journal-article",
      "date": "2026-12-17",
      "created": "2026-12-17",
@@ -1961,53 +1925,26 @@
      "resume": ""
     },
     {
+     "doi": "10.1016/s0140-6736(26)02577-8",
+     "titre": "Offline: Life in Tokyo",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02587-0",
+     "titre": "Department of Error",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
      "doi": "10.1016/s0140-6736(26)02444-x",
      "titre": "Results of the COAST and ShORe trials of sozinibercept (OPT-302)",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02450-5",
-     "titre": "Repayment for a vein",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02102-1",
-     "titre": "The RACER-Knee trial: precision and clinical outcomes",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02553-5",
-     "titre": "Highlights 2026: health and humanity in focus",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02100-8",
-     "titre": "Addressing misconceptions in nuclear risk assessment",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
-     "doi": "10.1016/s0140-6736(26)02540-7",
-     "titre": "Preservation of muscle mass during weight loss: a new era of obesity pharmacotherapies?",
      "type": "journal-article",
      "date": "2026-12-17",
      "created": "2026-12-17",
@@ -2051,15 +1988,6 @@
      "resume": ""
     },
     {
-     "doi": "10.1016/s0140-6736(26)02368-8",
-     "titre": "Medical neutrality: the courage to think",
-     "type": "journal-article",
-     "date": "2026-12-17",
-     "created": "2026-12-17",
-     "revue_crossref": "The Lancet",
-     "resume": ""
-    },
-    {
      "doi": "10.1016/s0140-6736(26)02588-2",
      "titre": "Department of Error",
      "type": "journal-article",
@@ -2069,8 +1997,8 @@
      "resume": ""
     },
     {
-     "doi": "10.1016/s0140-6736(26)02510-9",
-     "titre": "2026 Wakley Prize: learning to belong",
+     "doi": "10.1016/s0140-6736(26)02540-7",
+     "titre": "Preservation of muscle mass during weight loss: a new era of obesity pharmacotherapies?",
      "type": "journal-article",
      "date": "2026-12-17",
      "created": "2026-12-17",
@@ -2078,17 +2006,80 @@
      "resume": ""
     },
     {
-     "doi": "10.1016/s0140-6736(26)02283-x",
-     "titre": "Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial",
+     "doi": "10.1016/s0140-6736(26)02100-8",
+     "titre": "Addressing misconceptions in nuclear risk assessment",
      "type": "journal-article",
-     "date": "2026-12-16",
-     "created": "2026-12-16",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
      "revue_crossref": "The Lancet",
      "resume": ""
     },
     {
-     "doi": "10.1016/s0140-6736(26)02448-7",
-     "titre": "Oseltamivir for critically ill patients with influenza: a quandary, not a verdict",
+     "doi": "10.1016/s0140-6736(26)02553-5",
+     "titre": "Highlights 2026: health and humanity in focus",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02452-9",
+     "titre": "Medical science leaders should not amplify the sales pitch",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02551-1",
+     "titre": "Addressing misconceptions in nuclear risk assessment – Authors' reply",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02101-x",
+     "titre": "The RACER-Knee trial: precision and clinical outcomes",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02368-8",
+     "titre": "Medical neutrality: the courage to think",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02590-0",
+     "titre": "Iran facing huge mental health burden",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02450-5",
+     "titre": "Repayment for a vein",
+     "type": "journal-article",
+     "date": "2026-12-17",
+     "created": "2026-12-17",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02249-x",
+     "titre": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
      "type": "journal-article",
      "date": "2026-12-16",
      "created": "2026-12-16",
@@ -2105,8 +2096,17 @@
      "resume": ""
     },
     {
-     "doi": "10.1016/s0140-6736(26)02249-x",
-     "titre": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
+     "doi": "10.1016/s0140-6736(26)02448-7",
+     "titre": "Oseltamivir for critically ill patients with influenza: a quandary, not a verdict",
+     "type": "journal-article",
+     "date": "2026-12-16",
+     "created": "2026-12-16",
+     "revue_crossref": "The Lancet",
+     "resume": ""
+    },
+    {
+     "doi": "10.1016/s0140-6736(26)02283-x",
+     "titre": "Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial",
      "type": "journal-article",
      "date": "2026-12-16",
      "created": "2026-12-16",
@@ -2222,15 +2222,6 @@
      "resume": ""
     },
     {
-     "doi": "10.1001/jama.2026.26134",
-     "titre": "USDA and HHS Advance School Nutrition Changes",
-     "type": "journal-article",
-     "date": "2026-12-18",
-     "created": "2026-12-18",
-     "revue_crossref": "JAMA",
-     "resume": ""
-    },
-    {
      "doi": "10.1001/jama.2026.26133",
      "titre": "Reported Dengue Cases Have Surged Worldwide Since 1990",
      "type": "journal-article",
@@ -2251,6 +2242,15 @@
     {
      "doi": "10.1001/jama.2026.26131",
      "titre": "Agent Orange Exposure Linked to Parkinson Disease in US Veterans",
+     "type": "journal-article",
+     "date": "2026-12-18",
+     "created": "2026-12-18",
+     "revue_crossref": "JAMA",
+     "resume": ""
+    },
+    {
+     "doi": "10.1001/jama.2026.26134",
+     "titre": "USDA and HHS Advance School Nutrition Changes",
      "type": "journal-article",
      "date": "2026-12-18",
      "created": "2026-12-18",
